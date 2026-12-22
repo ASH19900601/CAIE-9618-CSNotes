@@ -1,0 +1,415 @@
+Q2
+1 A computer program makes use of data validation routines and verification of data input.
+(a) Complete these two sentences about data validation and verification.
+1. ___ checks that the data entered is reasonable. One example is
+___ .
+2. ___ checks that the data entered is the same as the original. One
+example is ___ .
+[4]
+(b) The program is installed on a computer system that has security measures in place to protect
+its data.
+Complete the following table.
+Security measure Description
+___ Data are written on two or more disks simultaneously.
+___ Encryption
+___ A copy of the data is taken and stored in another location.
+[3]
+Q3
+2 Kal teaches Computer Science and uses different devices when teaching his students.
+(a) Tick (✓) one or more boxes on each row to indicate whether each device is an input device,
+an output device, or both.
+Device Input Output
+LCD monitor
+Microphone
+Keyboard
+Touchscreen
+[2]
+(b) Kal has built a 3D printer to show students how it works.
+(i) The steps 1 to 9 describe the basic internal operation of a 3D printer.
+The following five statements are used to complete the sequence of steps.
+A A stepper motor moves the nozzle into position
+B A fan cools the layer
+C The software splits the object into slices
+D The nozzle extrudes the molten plastic
+E The data about the slices is sent to the printer
+Write one of the letters A, B, C, D or E in the appropriate step to complete the sequence.
+1. The object is designed using Computer Aided Design (CAD) software
+2. ___
+3. ___
+4. The solid plastic is melted and transferred to the nozzle
+5. ___
+6. ___
+7. The steps 5 to 6 are repeated until the layer is complete
+8. ___
+9. The steps 4 to 8 are repeated for each subsequent layer
+[4]
+Q4
+(ii) The 3D printer has both RAM and ROM.
+Describe the purpose of RAM and ROM in a 3D printer.
+RAM ___
+ROM ___
+[4]
+Q5
+3 Lana creates a website. The web pages of the website contain JavaScript and PHP code.
+(a) Describe the purpose of the following JavaScript statement.
+document.getElementById("text 2").innerHTML = 10 + 2;
+___ [2]
+(b) Describe the purpose of the following JavaScript code.
+function calculateValue(value1, value2){}
+___ [2]
+(c) Describe the purpose of the following PHP code.
+$number1 = 2;
+echo $number1 ** 3;
+___ [2]
+Q6
+4 A digital camera takes a bitmap image. The image is 2000 pixels wide by 1000 pixels high with a
+colour depth of 24-bits.
+(a) Calculate an estimate of the file size for the image. Give your answer in megabytes. Show
+your working.
+Working ___
+Answer ___ MB
+[3]
+(b) A second image is taken, this time in black and white. It has the same number of pixels, but
+the file size is smaller.
+Explain why the file size is smaller.
+___ [2]
+(c) The digital camera allows a user to add text to an image. The text is encoded as ASCII
+values.
+The table shows the ASCII denary values for five characters.
+Character ASCII denary value
+a 97
+b 98
+c 99
+d 100
+e 101
+(i) Give the 8-bit binary value for the ASCII character ‘b’.
+___ [1]
+Q7
+(ii) Complete the table by writing the ASCII denary value for the character ‘t’ and its
+hexadecimal equivalent.
+Character t
+ASCII denary value
+Hexadecimal value
+[2]
+Q8
+5 (a) A logic circuit is given:
+A
+X
+B
+C
+Complete the following truth table for the logic circuit.
+Working space A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q9
+(b) Identify one logic gate not used in the logic circuit in part (a).
+Draw the symbol for this logic gate and complete its truth table.
+Logic gate: ___
+Symbol:
+Truth table: Input
+Output
+A B
+0 0
+0 1
+1 0
+1 1
+[3]
+Q10
+6 A processor has one general purpose register, the Accumulator (ACC), and an Index Register
+(IX).
+(a) The table gives three assembly language instructions for loading data into the ACC. It also
+identifies the addressing mode used for each instruction.
+Instruction Addressing mode
+A LDM #193 Immediate
+B LDD 193 Direct
+C LDX 193 Indexed
+(i) State the contents of the Accumulator after each of the instructions A, B and C are run.
+A ___
+B ___
+C ___
+[3]
+(ii) Name two other addressing modes.
+1 ___
+2 ___
+[2]
+(b) The ACC is a general purpose register. The IX is a special purpose register.
+Identify two other special purpose registers used in the fetch-execute cycle and describe
+their role in the cycle.
+Register 1 ___
+Role ___
+Register 2 ___
+Role ___
+[4]
+Q12
+7 A driving school teaches people how to drive cars. The school has a relational database,
+DRIVING_SCHOOL, to store information about instructors, students, lessons and the cars used by
+instructors.
+INSTRUCTOR(InstructorID, FirstName, LastName, DateOfBirth, Level)
+CAR(Registration, Make, Model, EngineSize)
+INSTRUCTOR_CAR(InstructorID, Registration)
+STUDENT(StudentID, FirstName, LastName, DateOfBirth, Address1)
+LESSON(LessonID, StudentID, InstructorID, LessonDate, LessonTime)
+(a) Give two benefits to the driving school of using a relational database instead of a flat file.
+1 ___
+2 ___
+[2]
+(b) Complete the entity-relationship diagram for the database DRIVING_SCHOOL.
+INSTRUCTOR INSTRUCTOR_CAR
+LESSON CAR
+STUDENT
+[4]
+Q13
+(c) The table shows some sample data for the table INSTRUCTOR.
+InstructorID FirstName LastName DateOfBirth Level
+Ins01 Jayden Han 05/06/1974 1
+Ins02 Freda Choi 06/02/1978 2
+Ins03 Kelly Kim 01/12/1966 1
+Ins04 Santana Thompson 09/09/1985 3
+Complete the Data Definition Language (DDL) statement to create the table INSTRUCTOR.
+___ TABLE INSTRUCTOR(
+InstructorID VARCHAR(5),
+FirstName VARCHAR(15),
+LastName VARCHAR(15),
+DateOfBirth DATE,
+Level ___ ,
+___ (InstructorID)
+);
+[3]
+(d) The table STUDENT needs an additional field to store the student’s telephone number, for
+example 012-3456.
+Write a Data Definition Language (DDL) statement to add the new field to the table STUDENT.
+___ [2]
+(e) Write a Data Manipulation Language (DML) statement to return the date and time of all future
+lessons booked with the instructor whose InstructorID is Ins01.
+___ [4]
+Q14
+8 Bart plays computer games on his stand-alone games console.
+The games console has an operating system.
+(a) Describe the tasks performed by the operating system to manage the main memory in the
+games console.
+___ [4]
+(b) The computer games are written in a high-level language. Bart does not need a compiler or
+an interpreter to run the games he buys for his console.
+Explain why the games run without the need for a compiler or an interpreter.
+___ [2]
+(c) When Bart is at work, he connects his work laptop to his employer’s Local Area Network
+(LAN). The LAN has both a router and a gateway.
+Give two similarities and one difference between a router and a gateway.
+Similarity 1 ___
+Similarity 2 ___
+Difference ___
+[3]
+Q15
+9 Utility programs are examples of system software.
+(a) Complete the table by writing the name of the utility program for each description.
+Description Utility program
+Reorganises files on a disk to improve efficiency
+Scans a hard disk to identify bad sectors
+Prepares a hard disk for first use
+[3]
+(b) File compression is one example of a utility program.
+Tick (✓) one box on each row to indicate whether the action is an example of lossy
+compression or lossless compression.
+Action Lossy Lossless
+Reducing the resolution of an image
+Using run-length encoding on a text file
+Reducing the sampling rate of a sound file
+[1]
+M3
+1(a) 1 mark for each correctly completed term. 4
+Validation checks that the data entered is reasonable. One example is a
+presence check.
+Verification checks that the data entered is the same as the original. One
+example is double entry.
+1(b) 1 mark for each correct entry 3
+Security measure Description
+Disk mirroring Data are written on two or more disks simultaneously.
+Contents are scrambled so they cannot be
+Encryption
+understood without a decryption key
+A copy of the data is taken and stored in another
+Backup
+location
+2(a) 1 mark for first three rows, 1 mark for the touchscreen being both. 2
+Device Input Output
+LCD Monitor 
+Microphone 
+Keyboard 
+Touchscreen  
+M4
+2(b)(i) 1 mark for 1 correct entry 4
+2 marks for 2 correct entries
+3 marks for 3 correct entries
+4 marks for 5 correct entries
+1 The object is designed using Computer Aided Design (CAD) software
+2 C (The software splits the object into slices)
+3 E (The data about the slices is sent to the printer)
+4 The solid plastic is melted and transferred to the nozzle
+5 A (A stepper motor moves the nozzle into position)
+6 D (The nozzle extrudes the molten plastic)
+7 The steps 5 to 6 repeat until the layer is complete
+8 B (A fan cools the layer)
+9 The steps 4 to 8 are repeated for each subsequent layer
+2(b)(ii) 1 mark per bullet point. Max 3 for RAM, max 2 for ROM 4
+RAM
+• Stores currently running parts of the 3D printer software
+• Stores the data about the layers being printed // contents of buffer
+• Stores current progress of printing
+• Stores the data about the printer, e.g. Plastic levels, nozzle position
+ROM
+• Stores the operating software for the 3D printer // OS for the 3D printer
+• Stores the boot-up/start-up instructions for the 3D printer
+3(a) 1 mark per bullet point 2
+• Outputs 12 // the result of 10 + 2
+• In the object with the name "text 2"
+3(b) 1 mark per bullet point 2
+• Declares a function called calculateValue
+• ... which takes two values as parameters
+M5
+3(c) 1 mark per bullet point to max 2 2
+• Assigns the value 2 to the variable $number1
+• Outputs to the screen
+• the result of $number1 to the power of 3
+4(a) 1 mark per bullet point 3
+• 2000 * 1000 * 24 = 48 000 000 bits
+• 48 000 000 / 8 / 1024 / 1024
+• = 6 MB or 5.7 MB
+4(b) 1 mark per bullet point to max 2 2
+• Only 1 bit needed to store the colour of each pixel ...
+• ... so number of pixels * bit depth is 2000 * 1000 * 1 (rather than 2000 *
+1000 * 24)
+• ... so the calculation (in part 4(a)) results in smaller figure for file size
+4(c)(i) 0110 0010 1
+4(c)(ii) 1 mark for each correct line 2
+Character t
+ASCII denary value 116
+Hexadecimal value 74
+M6
+5(a) 1 mark for each pair of correct answers (shaded) 4
+A B C Working space X
+0 0 0 0
+0 0 1 1
+0 1 0 1
+0 1 1 0
+1 0 0 1
+1 0 1 1
+1 1 0 0
+1 1 1 0
+M7
+5(b) 1 mark for name, 1 mark for symbol, 1 mark for truth table 3
+• NAND
+Input
+Output
+A B
+0 0 1
+0 1 1
+1 0 1
+1 1 0
+• NOR
+Input
+Output
+A B
+0 0 1
+0 1 0
+1 0 0
+1 1 0
+6(a)(i) 1 mark for each correct answer 3
+A: The number 193
+B: The data in memory location 193
+C: The data in the memory location found by adding the contents of the IX to
+193
+6(a)(ii) 1 mark each correct answer 2
+• Indirect
+• Relative
+M8
+6(b) 1 mark for correctly naming register, 1 mark for appropriate role 4
+• Program counter // PC
+• Stores the address of the next instruction to be fetched
+• Memory address register // MAR
+• Stores the address where data/instruction is to be read from or saved to
+• Memory data register // MDR
+• Stores data that is about to be written to memory // Stores data that has
+just been read from memory
+• Current instruction register // CIR
+• Stores the instruction that is currently being decoded/executed
+7(a) 1 mark per bullet point to max 2 2
+• Reduced data redundancy
+• Reduced data dependency
+• Improved data integrity
+• Improved data privacy
+• Program-data independence
+• Ability to create ad hoc queries
+7(b) 1 mark for each correct link 4
+INSTRUCTOR INSTRUCTOR_CAR
+LESSON CAR
+STUDENT
+M9
+7(c) 1 mark for each correctly completed statement 3
+• CREATE (line 1)
+• INTEGER (line 6)
+• PRIMARY KEY (line 7)
+CREATE TABLE INSTRUCTOR(
+InstructorID VARCHAR(5),
+FirstName VARCHAR(15),
+LastName VARCHAR(15),
+DateOfBirth DATE,
+Level INTEGER,
+PRIMARY KEY (InstructorID)
+);
+7(d) 1 mark per bullet point 2
+• Alter table student
+• Add an appropriate identifier with suitable data type
+ALTER TABLE STUDENT
+ADD TelNum VARCHAR;
+7(e) 1 mark per bullet point 4
+• Select lesson date and lesson time
+• From table LESSON
+• Where InstructorID = “Ins01”
+• And lesson date is greater than today’s date
+SELECT LessonDate, LessonTime
+FROM LESSON
+WHERE InstructorID = "Ins01"
+AND LessonDate > #######;
+8(a) 1 mark per bullet point to max 4 4
+• Reads/writes data to/from RAM
+• … e.g. current data/instructions from a game so the CPU can access it
+• Allocates virtual memory
+• … when there is insufficient RAM to run a program/game
+• Allocates RAM to optimise performance
+• Paging
+• Segmentation
+M10
+8(b) 1 mark per bullet point to max 2 2
+• Software will have been built using a compiler // the software is pre-
+compiled
+• Software is an executable file // the game is already in machine code //
+the game is already set-up to run on the console
+• Source code is not provided so does not need compiling/interpreting
+8(c) 1 mark for each similarity, max 2 3
+• Both devices regulate network traffic between two networks // connect
+two networks
+• Both receive packets from a network and both forward packets onto a
+network
+1 mark for a difference
+• A Router connects two networks using the same protocol, a Gateway can
+connect two networks using different protocols
+9(a) 1 mark for each correctly identified utility program 3
+Description Utility program
+Reorganises files on a disk to improve
+Defragmentation software
+efficiency
+Scans a hard disk to identify bad Disk contents analysis / repair
+sectors software
+Prepares a hard disk for first use Disk formatter
+9(b) 1 mark for 3 correct answers 1
+Action Lossy Lossless
+Reducing the resolution of an image 
+Using run-length encoding on a text file 
+Reducing the sampling rate of a sound file 

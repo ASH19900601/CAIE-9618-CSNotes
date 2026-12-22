@@ -1,0 +1,46 @@
++80 w25-13 2(a) [3] 判断 找 F139、1600 万种振幅、IPv4、256 色、IPv6、65000 各自的最少位数
+3 marks for 6 correct ticks 2 mark for 4 or 5 correct ticks 1 mark for 2 or 3 correct ticks Example of data Number of bits 4 8 16 24 32 64 128 the hexadecimal ✓ value F139 16 000 000 unique ✓ amplitude values an IPv4 address ✓ 256 unique colours ✓ an IPv6 address ✓ the denary value ✓ 65 000
+152 w21-11 7(a)(i) [2] 解释 Bobby 用不同 sample rate 重录同一声音，说明为何采样率高时更接近原声
+1 mark per bullet point • Smaller time gaps between the samples • Makes the digital sound wave more accurate • Smaller quantisation errors
+153 w21-11 7(a)(ii) [2] 解释 解释提高 sample rate 为何增大同一录音的文件大小
+1 mark per bullet point • More samples/data are taken/recorded • … so more bits are stored altogether
+154 w22-11 1(d)(i) [1] 定义 说明录音时 sampling rate 的含义
+the number of samples taken per unit time / per second
+155 w22-11 1(d)(ii) [2] 解释 解释提高 sampling resolution 如何影响录制的声音文件
+1 mark for each bullet point (max 2): • increases the number of bits per sample // larger range of values • which means that the file size increases • makes the sound file more accurate //digital waveform closer to original (analogue) waveform • smaller quantisation errors
+156 w22-12 6(b)(i) [2] 解释 解释提高 sampling rate 对录音准确性的影响
+1 mark for each bullet point (max 2): • improves the accuracy of the sound file • ... because (digital) waveform more closely resembles the analogue waveform • quantization errors are reduced • increases the amount of detail stored
+157 w22-12 6(b)(ii) [2] 解释 解释降低 sampling resolution 对录音文件大小的影响
+1 mark for each bullet point: • decreases the file size of the sound file • ... because fewer bits are used to store each sample
+158 w22-13 1(a) [2] 判断 判断采样率 40→60 kHz、时长翻倍和位深 24→16 对准确度的影响
+1 mark for one or two correct ticks, 2 marks for three correct ticks. Accuracy Accuracy Accuracy Action increases decreases does not change Change the sampling rate from ✓ 40 kHz to 60 kHz. Change the duration of the recording from 20 minutes to 40 ✓ minutes. Change the sampling resolution ✓ from 24 bits to 16 bits.
+159 w22-13 1(b) [2] 计算 50 kHz、16 位，录音 20 分钟，求 MB 并写过程
+1 mark for answer; 1 mark for working. Working: Size = 50KHz * (20  60) * 16 bits = 50 000 * 1200 * 16 bits // 50 000 *1200 * 2 bytes = 960 000 000 bits = 120 000 000 bytes = 120 000 kilobytes = 120 megabytes Answer = 120 megabytes
+160 s23-13 3(c)(i) [3] 描述 说明视频里的声音如何在计算机中表示
+1 mark each  The amplitude is recorded a set number of times a second  Each (instance of an) amplitude is given a corresponding binary number  The binary number (of each amplitude) is saved in sequence
+161 s23-13 3(c)(ii) [4] 解释 分别解释提高采样率和采样分辨率为何令录音更精确
+1 mark each; max 2 for rate and max 2 for resolution Sampling rate  There are smaller 'gaps' in the sound wave // sound is recorded more often  Digital waveform is closer to the analogue waveform  The quantisation errors are smaller Sampling resolution  There are more bits per sample // a wider range of amplitudes can be stored  Each binary amplitude/note (in the digital recording) is closer to the analogue amplitude/note  Digital waveform is closer to the analogue waveform  The quantisation errors are smaller
+162 w23-12 6(b) [3] 解释 采样分辨率变化如何影响录音准确度
+1 mark for each bullet point (max 3) Increase sampling resolution • … the number of bits used for each sample is increased • … there will be more values available to represent each sample // more amplitudes can be represented • ... each binary amplitude/note in the digital recording is closer to the analogue amplitude/note • … quantisation errors are reduced • … the digital soundwave is closer to the original analogue soundwave Decrease sampling resolution • … the number of bits used for each sample is decreased • … there will be fewer values available to represent each sample // fewer amplitudes can be stored • ... each binary amplitude/note in the digital recording is further from the analogue amplitude/note • … quantisation errors are increased • … the digital soundwave is less like the original analogue soundwave
+163 w23-13 1(a) [1] 定义 定义 analogue data
+1 mark for: • data values that are continuously changing // variable // any value
+164 w23-13 1(b) [2] 配对 匹配 sampling、sampling rate、sampling resolution
+1 mark for 1 correct line 2 marks for 3 correct lines Term Description sampling the number of samples taken per second taking measurements at sampling rate regular intervals and storing the values the number of bits used to sampling resolution store each sample Answer
+165 s24-11 2(d) [3] 应用 门铃麦克风采样率由 44.1 提到 88.2 kHz，对性能有何影响
+1 mark each to max 3:  Data transmission to user’s smartphone will take longer  … because there is more data to transmit  The secondary storage device will fill faster  … fewer videos will be able to be stored long-term // videos are overwritten more often
+166 w24-13 6(c)(i) [2] 描述 模拟声波怎样转为数字数据
+1 mark for each bullet point (max 2) • Value/magnitude/size of the analogue sound wave is measured a set number of times each second/time / at set intervals • Each sample/reading/measurement is given the binary number and stored in sequence
+167 s25-13 1(b) [3] 填表 给出单位时间测幅次数、每次测量占用位数及原声波类型
+1 mark for each correct term: Description Sound term the number of times the amplitude is measured Sampling rate per time interval the number of bits used to store each Sampling resolution amplitude measurement the type of sound wave before it is recorded by Analogue a computer
+168 w25-13 1(a) [3] 配对 对录音时长增加、采样率提高、采样分辨率降低各连两种影响
+1 mark for each correctly connected change box, max 3 marks the file size gets bigger increase the duration of the recording no change in the file size the file size gets smaller increase the sampling rate the accuracy of the sound file improves no change to the accuracy of the sound file decrease the sampling resolution the accuracy of the sound file worsens
+169 s26-12 4(a) [1] 定义 解释声音采样率 44.1 kHz
+1 mark for: • The sound wave is measured 44100 times each second // 44100 samples are taken every second GUIDE Accept appropriate alternative words for measured including ‘sampled’ Accept 44.1 thousand instead of 44100
+170 s26-12 4(b) [3] 比较 比较每次采样用 2 bytes 和 8 bits 对录音及文件的影响
+1 mark each to max 3 • The resolution of 2 bytes (16 bits) will have more bits per sample • … which will result in a larger file size • … but the digital sound will be more accurate to original • … because a greater range/more exact amplitudes can be recorded • … with smaller quantisation errors Answer GUIDE Must be clear which resolution is being described Allow reverse arguments e.g. The resolution of 8 bits will have fewer bits per sample … which will result in a smaller file size etc. Guidance
+171 s26-13 3(a) [1] 定义 说明声音采样分辨率 2 bytes 的含义
+1 mark for: Each sample is stored as a 16-bit binary number // there are 2^16 / 65536 different amplitudes that can be recorded GUIDE Accept 2 bytes Or any equivalent.
++194 w24-13 6(c)(ii) [2] 描述 描述一种对声音有损压缩的方法
+1 mark for each correct point and 1 mark for matching expansion e.g. • Decrease sample rate • … fewer samples/readings/measurements stored per second // fewer bits per second stored • Decrease sample resolution • … fewer bits per sample/reading/measurement // each sample has fewer bits • Sound outside of set/human hearing range is removed • … fewer measurements are stored / decreases the number of possible binary values so fewer bits are stored Answer
++198 w25-12 6(a) [1] 判断 降低采样率压缩声音属于哪类，说明原因
+1 mark for correct answer Type of compression: lossy Justification: There will be fewer samples per second, so data will be permanently lost // There will be fewer samples per second, so the original sound cannot be re- created

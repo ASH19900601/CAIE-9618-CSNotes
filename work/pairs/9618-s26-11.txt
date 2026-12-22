@@ -1,0 +1,555 @@
+QP2
+1 A computer can store numbers and text in binary.
+(a) The computer uses the UNICODE character set.
+(i) Complete the table by calculating the missing values.
+character denary binary hexadecimal
+0001 1110 1001 1E9
+@ 64 40
+Ώ 911 0011 1000 1111
+0001 0101 1101 0110 15D6
+[4]
+working space ___
+(ii) Identify one other character set and explain how it is different from UNICODE.
+character set ___
+differences ___
+[3]
+QP3
+(b) The computer also uses two’s complement.
+Convert the 8-bit two’s complement binary integer 01101011 into denary.
+___ [1]
+(c) Show how the denary number 30 is subtracted from the binary number 01101011 using
+binary subtraction.
+Show your working.
+___ [2]
+(d) Identify two differences between binary prefixes and decimal prefixes.
+1 ___
+2 ___
+[2]
+QP4
+2 A computer programmer uses language translators. Two types of translator are an interpreter and
+a compiler.
+(a) Explain why language translators are needed when programming.
+___ [2]
+(b) Describe two benefits of using an interpreter instead of a compiler when developing
+a program.
+1 ___
+2 ___
+[4]
+(c) Identify one other type of translator.
+___ [1]
+QP5
+(d) The completed computer program is distributed under a licence.
+Complete the table by writing the name of each software licence that is described.
+software licence description
+The software is released on a trial period. After the trial
+period ends, a fee may be required to continue using
+the software.
+The software is purchased for a fee. There is no access to
+the source code.
+The software is released with the source code. The
+software can be changed and distributed with the changes
+under the same licence restrictions.
+[3]
+QP6
+3 The following table shows part of the instruction set for a processor. The processor has two
+registers: the Accumulator (ACC) and an Index Register (IX).
+instruction
+explanation
+opcode operand
+LDM #n Immediate addressing. Load the number n to ACC
+Direct addressing. Load the contents of the location at the
+LDD <address>
+given address to ACC
+INC <register> Add 1 to the contents of the register (ACC or IX)
+STO <address> Store the contents of ACC at the given address
+ADD #n / Bn / &n Add the number n to the ACC
+ADD <address> Add the contents of the given address to the ACC
+DEC <register> Subtract 1 from the contents of the register (ACC or IX)
+END Return control to the operating system
+<address> can be an absolute or symbolic address
+# denotes a denary number, e.g. #123
+B denotes a binary number, e.g. B01001010
+& denotes a hexadecimal number, e.g. &4A
+The current contents of memory are:
+address data
+100 200
+101 205
+102 100
+103 50
+…
+200 101
+201 100
+202 20
+203 13
+204 220
+205 30
+QP7
+(a) Complete the table to identify the data that will be stored in the accumulator after each set of
+instructions has been executed.
+accumulator current data set of instructions new accumulator data
+ADD B00000010
+B11001010
+INC ACC
+LDM #200
+#100
+ADD 200
+LDD 103
+#103 DEC ACC
+DEC ACC
+[3]
+QP8
+(b) The instruction set also contains the following instructions:
+instruction
+explanation
+opcode operand
+Bitwise AND operation of the contents of ACC with
+AND #n / Bn / &n
+the operand
+Bitwise AND operation of the contents of ACC with the
+AND <address>
+contents of <address>
+Bitwise XOR operation of the contents of ACC with
+XOR #n / Bn / &n
+the operand
+Bitwise XOR operation of the contents of ACC with the
+XOR <address>
+contents of <address>
+Bitwise OR operation of the contents of ACC with
+OR #n / Bn / &n
+the operand
+Bitwise OR operation of the contents of ACC with the
+OR <address>
+contents of <address>
+Bits in ACC are shifted logically n places to the left. Zeros
+LSL #n
+are introduced on the right hand end
+Bits in ACC are shifted logically n places to the right.
+LSR #n
+Zeros are introduced on the left hand end
+Bits in ACC are shifted n places to the left using a
+CSL #n
+cyclic shift
+Bits in ACC are shifted n places to the right using a
+CSR #n
+cyclic shift
+Bits in ACC are shifted n places to the left using an
+ASL #n
+arithmetic shift
+Bits in ACC are shifted n places to the right using an
+ASR #n
+arithmetic shift
+<address> can be an absolute or symbolic address
+# denotes a denary number, e.g. #123
+B denotes a binary number, e.g. B01001010
+& denotes a hexadecimal number, e.g. &4A
+(i) Write the bit manipulation instruction that will set the ACC to &0
+___ [2]
+QP9
+(ii) The ACC currently contains the following binary value.
+0 0 1 1 0 1 0 1
+Write the result after the instruction LSR #3 is run.
+[1]
+(c) Immediate, relative and direct are three modes of addressing used in assembly
+language programming.
+Identify and describe one additional mode of addressing used in assembly
+language programming.
+Include an example of an instruction that uses your selected mode of addressing in
+your answer.
+mode of addressing ___
+description with example ___
+[3]
+QP10
+4 A shop allows customers to pay to borrow toys. The shop uses a database to record information
+about the customers and the toys they have borrowed.
+CUSTOMER(CustomerID, ContactFirstName, Phone)
+TOY(ToyID, ToyName, CostPerDay)
+TOY_INSTANCE(UniqueToyID, ToyID, Quality)
+BORROW(BorrowID, CustomerID, UniqueToyID, StartDate, NumberDays)
+(a) Complete the table by describing the relationship between each pair of tables. Include the
+primary key(s) and foreign key(s) and how these create each relationship.
+pair of tables description of relationship
+CUSTOMER ___
+and BORROW
+TOY_INSTANCE ___
+and TOY
+[4]
+(b) Write a Structured Query Language (SQL) script to return the total number of days of all toys
+borrowed by each customer. The customer ID and first name for each customer also need to
+be returned.
+The result needs to include a suitable field name for the total number of days.
+___ [4]
+QP11
+(c) The table BORROW needs amending to include an additional field.
+(i) The field will store whether the toy has been returned and will store either Yes or No.
+Write an SQL script to include the additional field in the table BORROW.
+___ [2]
+(ii) The toy that was borrowed with the borrow ID A2226 has been returned.
+Write an SQL script to amend the record and store that the toy has been returned.
+___ [3]
+(d) When data is entered into the database it is validated and verified.
+(i) Explain how validation and verification support data integrity within a database.
+___ [4]
+(ii) Give one reason why data may still be incorrect even after it passes validation
+and verification.
+___ [1]
+QP12
+5 A school needs to create a new logo. The logo can be created as a bitmap image or a
+vector graphic.
+(a) Explain how a bitmap image is encoded in a computer.
+___ [3]
+(b) Complete the description of a vector graphic by writing the missing terms.
+A ___ is an individual element of an image, for example: a line,
+a square.
+A ___ is an attribute of one part of the image, for example:
+a line colour, the width of a line.
+A ___ is all of the elements that are included in the
+vector graphic.
+[3]
+(c) Tick (3) one box to identify whether a bitmap image or a vector graphic will be most
+appropriate for the school logo.
+Justify your choice.
+tick (3)
+bitmap image
+vector graphic
+justification ___
+___ [3]
+QP13
+6 (a) Write the logic expressions for the following logic circuit.
+B
+Y
+C
+D
+Z
+E
+Y = ___
+Z = ___
+[2]
+(b) Create and complete the truth table for a two-input NAND gate.
+[2]
+QP14
+7 A networked computer game competition takes place in a school.
+The game is hosted on a server on the school LAN (local area network). Each competitor logs on
+using their own computer.
+(a) The game runs as a thin-client.
+Give two characteristics of a thin-client system.
+1 ___
+2 ___
+[2]
+(b) One part of the school’s LAN is a wired bus topology.
+(i) Explain how data is transmitted between two nodes in a bus topology using Ethernet.
+___ [5]
+(ii) Give two drawbacks of using a bus topology.
+1 ___
+2 ___
+[2]
+QP15
+(c) Each of the school’s computers has a static private IP address.
+(i) State what is meant by a static private IP address.
+___ [1]
+(ii) The school’s network uses subnetting.
+Give three benefits of using subnetting in a network.
+1 ___
+2 ___
+3 ___
+[3]
+QP16
+
+
+1(a)(i) [4] M5: 1 mark for each correct value
+Character Denary Binary Hexadecimal
+489 0001 1110 1001 1E9
+@ 64 0100 0000 40
+Ώ 911 0011 1000 1111 38F
+ᗖ 5590 0001 0101 1101 0110 15D6
+GUIDE Correct answers only
+1(a)(ii) [3] M5: 1 mark for the identification
+• ASCII
+1 mark for each difference to max 2
+• There are fewer bits per character // ASCII has 7/8 bits per character, UNICODE has
+many more
+• Fewer different characters can be represented // ASCII only represents the Latin
+alphabet
+• ASCII Cannot be expanded indefinitely
+GUIDE Accept extended ASCII, or
+any other valid character
+set.
+English Language BOD
+1(b) [1] M5: 107
+GUIDE Correct answer only
+1(c) [2] M6: 1 mark for correct working
+• showing/working binary subtraction
+1 mark for correct answer
+• 0100 1101
+Method 1: Change +30 to -30 and add Method 2: Direct Subtraction
+30 in binary: 0001 1110 0110 1011
+–0001 1110
+Flip bits: 1110 0001 0100 1101
++0000 0001 11 1 Carries
+Add the 1: 1110 0010
+Add –30: 0110 1011
+1110 0010
+(1) 0100 1101
+GUIDE No marks for converting to
+denary and back
+Method 1:
+Direct subtraction
+Needs to show the carries
+for the working mark
+Method 2:
+Change +30 to –30 and
+add
+Needs to show the
+conversion and the
+addition
+1(d) [2] M6: 1 mark each
+• Binary is in powers of 2 whilst decimal is in powers of 10
+• Any example of values e.g. Kibibyte is 1024 bytes whilst Kilobyte is 1000 bytes
+GUIDE Do not allow:
+Decimal uses the digits
+0,1,2,3,4,5,6,7,8,9 binary
+only uses the digits 0 and
+1
+The question asks about
+binary and denary
+prefixes
+MP2: Binary is mebibyte,
+denary is megabyte is ok,
+binary is mebibyte, denary
+is kilobyte is not
+2(a) [2] M7: 1 mark each to max 2
+• To convert a high-level language to a low-level language/assembly/machine code
+• Computers use machine code and programmers use high-level languages
+• To allow the computer to process the coded statements
+GUIDE Accept human language
+for HLL in MP2
+MP3: Read is NE
+2(b) [4] M7: 1 mark for each benefit and 1 mark for an appropriate expansion to max 4 (2  2)
+For example:
+• Amend the code or debug in real time
+• and see the changes immediately instead of having to recompile
+• Stops as soon as an error is encountered
+• so the position of the error can be easily seen
+• Only one error is displayed at a time // no dependent errors generated
+• individual errors are easier to identify/debug/fix
+• Incomplete code can be tested/run
+• so the program does not need to be complete to see if it works/see the output
+2(c) [1] M7: 1 mark for a correct answer
+Assembler
+GUIDE Correct answer only
+2(d) [3] M8: 1 mark for each correct licence
+Software licence Description
+Shareware The software is released on a trial period. After the trial
+period ends, a fee may be required to continue using the
+software.
+Commercial // proprietary The software is purchased for a fee. There is no access to
+the source code.
+Open source initiative // The software is released with the source code. The
+free software software can be changed and distributed with the changes
+under the same licence restrictions.
+GUIDE Do not accept copyleft for
+open source
+Do not accept freeware for
+open source
+3(a) [3] M9: 1 mark for each correct row
+accumulator current set of instructions new accumulator data
+data
+B11001010 ADD B00000010 B11001101
+INC ACC
+#100 LDM #200 #301
+ADD 200
+#103 LDD 103 #48
+DEC ACC
+DEC ACC
+GUIDE Correct answers only
+3(b)(i) [2] M9: 1 mark for AND
+1 mark for #0 // &0 // B00000000
+Answer: AND B00000000 // AND &0 // AND #0
+GUIDE Accept correct shift
+instructions
+Bit manipulation so no load
+commands
+3(b)(ii) [1] M9: 1 mark for the correct answer
+0000 0110
+GUIDE Correct answer only
+3(c) [3] M10: 1 mark for a correct name
+1 mark for a matching description
+1 mark for a reasonable example
+• Indirect
+• the operand stores the address where the data is found // the data is held in the address
+stored in the given address
+• example: LDI 23 loads the data in the address stored in address 23
+• Indexed
+• the address is calculated by adding the operand to the contents of the index register
+• example: LDX 20 adds 20 to the contents of the index register to calculate the address
+GUIDE Do not accept Immediate,
+relative, direct, absolute,
+symbolic.
+4(a) [4] M11: 1 mark for each correct point
+• CUSTOMER BORROW is a one-to-many relationship // 1:M
+• TOY_INSTANCE to TOY is a many-to-one relationship // M:1
+• Identifying the correct Primary Key and matching Foreign Key in both relationships
+• Stating how the keys form the relationship
+4(b) [4] M11: 1 mark for each correct point
+• Selecting the contact name, customer ID and totalling the number of days - needs all 3
+• Using an appropriate name
+• Linking or joining the correct tables
+• Grouping the results
+Example 1:
+SELECT CUSTOMER.ContactFirstName, CUSTOMER.CustomerID,
+SUM(NumberDays) MP1
+AS TotalDays MP2
+FROM BORROW, CUSTOMER
+WHERE CUSTOMER.CustomerID = BORROW.CustomerID MP3
+GROUP BY CUSTOMER.CustomerID; MP4
+Example 2:
+SELECT CUSTOMER.ContactFirstName, CUSTOMER.CustomerID,
+SUM(NumberDays) MP1
+AS TotalDays MP2
+FROM BORROW, INNER JOIN CUSTOMER
+ON CUSTOMER.CustomerID = BORROW.CustomerID MP3
+GROUP BY CUSTOMER.CustomerID; MP4
+GUIDE CustomerID needs the
+table reference
+Accept any correct method
+of joining the tables, but no
+mix and match between
+methods
+4(c)(i) [2] M12: 1 mark for each correct statement
+• Altering the correct table
+• Adding an appropriately named field with an appropriate data type
+ALTER TABLE BORROW
+ADD Returned BOOLEAN; accept VARCHAR/CHAR(3)/BOOL
+GUIDE Award just 1 mark if
+statements are in the
+wrong order or if there are
+any additional statements
+Accept any sensible field
+name
+4(c)(ii) [3] M12: 1 mark for each correct statement
+• Updating the correct table
+• Setting the additional field to the correct data data type must match 4(c)(i)
+• Where clause
+Example:
+UPDATE BORROW
+SET Returned = "Yes"
+WHERE BorrowID = "A2226";
+GUIDE Award a maximum of 2
+marks if statements are in
+the wrong order or if there
+are any additional
+statements
+4(d)(i) [4] M12: 1 mark for each correct point to max 4
+• Validation only ensures that data meets certain criteria
+• Validation prevents the input of inappropriate data
+• Verification makes sure that the data that is entered matches the original data / the data
+that was intended to be entered
+• Verification prevents data being accidentally changed from the original
+• Any example of validation/verification in practice e.g. entering a password twice
+GUIDE Accept a type of validation
+for MP1 BOD or a type of
+verification for MP3 BOD
+but not for both
+4(d)(ii) [1] M12: 1 mark for a correct answer
+• The original data was incorrect
+// the same wrong data was entered twice, and the wrong data was also valid
+// by example
+GUIDE User error is TV
+5(a) [3] M13: 1 mark for each point to max 3
+• The image is made of pixels
+• Each pixel has one colour
+• Each colour has a unique binary code
+• The code for the colour of each pixel is stored in sequence / order
+5(b) [3] M13: 1 mark for each correct term
+• drawing object
+• property
+• drawing list
+A drawing object is an individual element of an image, for example: a line, a square.
+A property is an attribute of one part of the image, for example: a line colour, the width of a
+line.
+A drawing list is all of the elements that are included in the vector graphic.
+5(c) [3] M14: No mark for the choice.
+1 mark for each point for a matching justification to max 3
+Bitmap image:
+• The logo might include something like a photograph
+• Bitmaps can be more detailed/precise/high quality
+• which may be more attractive/appealing on documents
+• Bitmaps can be edited more precisely
+• in case changes need to be made to the logo in future
+Vector graphic:
+• A logo should be made of simple shapes which are calculated mathematically
+• A vector graphic logo can be resized without pixelation
+• so, it could be used on different documents without losing quality
+• The file size is smaller than a bitmap image
+• so, the logo will not use excessive file storage if used in many documents
+GUIDE Justification must match
+the candidate’s choice. No
+mix and match.
+Accept any sensible
+justification of their choice
+Accept other examples
+such as tee shirts for
+documents in MP3 and
+MP8
+6(a) [2] M15: 1 mark for each correct answer
+Y = NOT (B OR NOT C)
+Z = E NOR (NOT C XOR D)
+GUIDE Accept any recognized
+notation
+Accept Y = B NOR NOT C
+6(b) [2] M15: 1 mark for drawing a truth table with correct inputs
+1 mark for the correct outputs in the NAND column
+Input 1 Input 2 NAND
+0 0 1
+0 1 1
+1 0 1
+1 1 0
+GUIDE Ignore extra columns for
+working
+7(a) [2] M16: 1 mark for each point to max 2
+• Data is not stored on the client computer // all data is stored on the server
+• The client computer is reliant on access to server
+• The client computer is heavily reliant on the network connection
+• The client computer requires few local resources, for example, memory / processing
+power / storage
+• The client computer performs minimal functions / processes
+7(b)(i) [5] M16: 1 mark for each point to max 5
+Bus:
+• Both nodes are connected to a bus/cable
+• Data is broadcast on the cable
+• but is only accepted by the intended recipient
+Ethernet:
+• Uses the IP/MAC addresses of the two nodes
+• Ethernet transmits data as frames
+• Ethernet uses Carrier Sense Multi-Access / Collision Detection / CSMA/CD
+• The transmitting node listens to see if the line is free and only submits data when the line
+is free
+• The node waits a random time if a collision is detected and then tries to send again
+GUIDE Award a maximum of 4
+marks if only Ethernet
+referenced
+7(b)(ii) [2] M16: 1 mark for each point to max 2
+• Bus networks are inefficient with a large number of nodes
+• because only one transmission can be on the line at once
+• Bus networks are inefficient with large numbers of simultaneous data transmissions
+• because of the need for nodes to wait for the line to be free
+• Bus networks are not easily scalable
+• If the bus/cable goes down the whole/part of the network is unusable
+• Transmissions are broadcast to all nodes, so could be privacy/confidentiality/security
+issues
+GUIDE The answer spaces are
+numbered, so mark the
+first answer in each space
+7(c)(i) [1] M17: 1 mark for a complete answer
+• It does not change and it is only visible/accessible within the network/LAN
+GUIDE The answer needs both
+static and private
+7(c)(ii) [3] M17: 1 mark for each point to max 3
+For example:
+• Subnetting splits a larger network into smaller/more manageable parts
+• The network has increased efficiency – just faster is NE
+• Congestion is reduced // fewer collisions happen
+• Security is improved
+• It can be more straightforward to isolate faults
+• Easier to scale a network with subnets
+GUIDE Accept any sensible
+benefit.

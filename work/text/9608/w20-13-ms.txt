@@ -1,0 +1,581 @@
+===== p.1 =====
+PMT
+
+
+
+
+Cambridge International AS & A Level
+
+
+COMPUTER SCIENCE                                                                  9608/13
+
+Paper 1 Written Paper                                                October/November 2020
+
+MARK SCHEME
+
+Maximum Mark: 75
+
+
+
+
+                                     Published
+
+
+
+
+This mark scheme is published as an aid to teachers and candidates, to indicate the requirements of the
+examination. It shows the basis on which Examiners were instructed to award marks. It does not indicate the
+details of the discussions that took place at an Examiners’ meeting before marking began, which would have
+considered the acceptability of alternative answers.
+
+Mark schemes should be read in conjunction with the question paper and the Principal Examiner Report for
+Teachers.
+
+Cambridge International will not enter into discussions about these mark schemes.
+
+Cambridge International is publishing the mark schemes for the October/November 2020 series for most
+Cambridge IGCSE™, Cambridge International A and AS Level and Cambridge Pre-U components, and some
+Cambridge O Level components.
+
+
+
+
+
+                          This document consists of 10 printed pages.
+
+© UCLES 2020                                                                  [Turn over
+
+===== p.2 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+                              Generic Marking Principles
+
+These general marking principles must be applied by all examiners when marking candidate answers.
+They should be applied alongside the specific content of the mark scheme or generic level descriptors
+for a question. Each question paper and mark scheme will also comply with these marking principles.
+
+
+ GENERIC MARKING PRINCIPLE 1:
+
+ Marks must be awarded in line with:
+
+ •   the specific content of the mark scheme or the generic level descriptors for the question
+ •   the specific skills defined in the mark scheme or in the generic level descriptors for the question
+ •   the standard of response required by a candidate as exemplified by the standardisation scripts.
+
+ GENERIC MARKING PRINCIPLE 2:
+
+ Marks awarded are always whole marks (not half marks, or other fractions).
+
+ GENERIC MARKING PRINCIPLE 3:
+
+ Marks must be awarded positively:
+
+ •   marks are awarded for correct/valid answers, as defined in the mark scheme. However, credit
+       is given for valid answers which go beyond the scope of the syllabus and mark scheme,
+      referring to your Team Leader as appropriate
+ •   marks are awarded when candidates clearly demonstrate what they know and can do
+ •   marks are not deducted for errors
+ •   marks are not deducted for omissions
+ •   answers should only be judged on the quality of spelling, punctuation and grammar when these
+     features are specifically assessed by the question as indicated by the mark scheme. The
+     meaning, however, should be unambiguous.
+
+ GENERIC MARKING PRINCIPLE 4:
+
+ Rules must be applied consistently, e.g. in situations where candidates have not followed
+ instructions or in the application of generic level descriptors.
+
+ GENERIC MARKING PRINCIPLE 5:
+
+ Marks should be awarded using the full range of marks defined in the mark scheme for the question
+ (however; the use of the full mark range may be limited according to the quality of the candidate
+ responses seen).
+
+ GENERIC MARKING PRINCIPLE 6:
+
+ Marks awarded are based solely on the requirements as defined in the mark scheme. Marks should
+ not be awarded with grade thresholds or grade descriptors in mind.
+
+
+
+
+
+© UCLES 2020                                     Page 2 of 10
+
+===== p.3 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    1     1 mark for each correct utility program                                      4
+
+
+                            Task                                Utility program
+
+            Rearrange the data on a disk so that files are
+              contiguous, and all free space is collected          Disk defragmenter
+              together
+
+             Prepare a disk for initial use                       Disk formatter
+
+           Reduce the size of a file                               File compression
+
+                                                       Disk contents analysis
+            Examine the disk to find any bad sectors
+                                                                                                                      / repair
+
+
+
+ Question                           Answer                             Marks
+
+    2     1 mark for each correct line                                               4
+
+                                    The number of images that are
+                                                displayed per second
+
+
+                                    The number of pixels per unit of                Progressive
+                                       measurement e.g. per inch                 encoding
+
+
+                                   Each frame is split into two fields,
+              Frame rate               the first field contains only the odd
+                                                   lines, the second field contains the
+                                               even lines
+
+                  Interlaced               Only the pixels that have changed
+                encoding                         are transmitted
+
+
+                Image              The complete frame is reproduced
+                   resolution                        in each scan of the image
+
+                                   The number of pixels in the image
+
+
+
+ Question                           Answer                             Marks
+
+    3(a)    1 mark per bullet point to max 2                                           2
+
+             •   To run / test the incomplete program
+             •   To locate individual errors in the program because the interpreter stops
+             • … and allows the programmer to correct errors in real-time
+             •   To change the program and see the effects of the changes in real-time
+
+
+
+© UCLES 2020                                     Page 3 of 10
+
+===== p.4 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    3(b)    1 mark per bullet point to max 2                                           2
+
+             •   To run / test the program multiple times without re-compiling
+             •   To produce an executable file
+             • … so that it can be distributed without the source code
+
+    3(c)    1 mark for a benefit, 1 mark for a drawback                                  2
+
+              Benefit:
+             •   Programs may be interpreted on different platforms
+
+           Drawback:
+             •   Intermediate code / program still needs to be interpreted on the user’s
+                computer, which may run slowly
+             •   Extra CPU resources may be required
+
+
+ Question                           Answer                             Marks
+
+    4(a)(i)   1 mark per bullet point                                                   2
+
+             •   To identify the laptop on the home network
+             •   To allow the router to send data to the laptop from the Internet / another
+                device on the home network
+
+    4(a)(ii)   1 mark per bullet point to max 2                                           2
+
+             •   The router has the public IP address for the home network
+             •    All data comes through the router
+             •   The laptop is not accessible / visible to the outside world
+             • … to ensure security // to protect the laptop from external threats
+
+   4(a)(iii)   1 mark per bullet point to max 3                                           3
+
+             •   IPv4 has 4 groups of digits, IPv6 has 8 groups of digits
+             •    In IPv4 each group is from 0-255, in IPv6 each group is from 0-65535
+             •   IPv4 uses a full-stop between each group, IPv6 uses a colon between
+              each group
+             •   IPv4 is 32-bit, IPv6 is 128-bit // IPv4 uses 4 bytes, IPv6 uses 16 bytes
+
+    4(b)    1 mark for identification, 1 mark for further description                         4
+
+             •   Dedicated lines / leased line services
+             •   Connection that is only used for that business/organisation // permanent
+                connection
+
+             •   Cell phone network
+             •   Send data to cell towers over mobile connection
+
+             •    Satellite
+             •   Send data to satellites in orbit
+
+
+
+
+
+© UCLES 2020                                     Page 4 of 10
+
+===== p.5 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    4(c)(i)   1 mark for each correct description                                         4
+
+
+                    PHP Code                        Description
+
+                                                      Outputs the string Hello           echo "Hello World";
+                                                    World to the browser
+
+                                                        Stores the number 22 in the           $number1 = 22;
+                                                             variable $number1
+
+                                                  Get the value assigned to
+           $newValue = $ _ GET["number"];    number and store it in the
+                                                             variable $newValue
+
+                                                      Output Hello, followed by the
+                                                        value stored in the variable           print "Hello " . $name . "<br>";
+                                            $name and then force a new
+                                                                     line break
+
+    4(c)(ii)   1 mark for a correct answer                                               1
+
+             •   Javascript
+
+    4(d)    1 mark per bullet point to max 2                                           2
+
+             •   Automatically checks for errors on receipt of data
+             •   Alerts if data has been received incorrectly // requests data to be re-sent
+             •   Provides a verification check on data
+
+
+
+
+
+© UCLES 2020                                     Page 5 of 10
+
+===== p.6 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    5(a)(i)   1 mark for each correct row                                               4
+
+
+              Letter              Action               Register transfer notation
+
+
+                  The Memory Address Register
+                  (MAR) stores an address. The
+          A    contents of this stored address are      MDR ← [[MAR]]
+                     copied to the Memory Data Register
+                   (MDR).
+
+
+                  The contents of the Program
+          B    Counter (PC) are copied to the         MAR ← [PC]
+                 Memory Address Register (MAR).
+
+
+
+                  The contents of the Memory Data
+          C    Register (MDR) are copied to the          CIR ← [MDR]
+                      Current Instruction Register (CIR).
+
+
+
+                  The contents of the Program
+          D                                PC ← [PC] + 1                    Counter (PC) are incremented.
+
+
+
+    5(a)(ii)   1 mark for B, A, C in order                                                2
+
+           1 mark for D at any point after B
+
+    5(b)    1 mark for the first three rows correct 1 mark for the last row correct              2
+
+
+                                             Address   Control    Data
+                         Statement
+                                             bus      bus      bus
+
+             Receives data from the MAR          
+
+              Carries an address or an instruction or a                 
+             value
+
+             Transmits timing signals to components           
+
+               Bidirectional                                
+
+
+
+
+
+© UCLES 2020                                     Page 6 of 10
+
+===== p.7 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    5(c)(i)   1 mark for each correct example, ignore operand                             2
+
+              Arithmetic:
+             •  ADD // INC
+
+           Data movement
+             •  STO // LDD // LDI // LDM
+
+    5(c)(ii)   1 mark for each correct shaded section                                     6
+
+              Instruction         Memory address
+             address                  ACC  900  901  902  903
+
+                                      0    0
+
+           500         2
+
+           501                   2
+
+           502        10
+
+           503              10
+
+           504        10
+
+           505                        10
+
+           506         0
+
+           507         1
+
+           508                              1
+
+           509
+
+           510
+
+           502         3
+
+           503              3
+
+           504        13
+
+           505                        13
+
+           506         1
+
+           507         2
+
+           508                              2
+
+           509
+
+           511
+
+    5(d)(i)   202                                                                  1
+
+    5(d)(ii)   –54                                                                  1
+
+   5(d)(iii)   Both nibbles are binary numbers representing denary numbers greater than 9       1
+
+
+
+
+
+© UCLES 2020                                     Page 7 of 10
+
+===== p.8 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    6(a)    1 mark for each valid point or appropriate expansion to max 2                   2
+
+              e.g.
+             •   Reduce his workload // Review his work demands
+             •   Redistribute his work
+             •   Arrange a meeting with him
+             •     ... to discuss the reasons why he is struggling
+
+    6(b)    1 mark for each valid point or appropriate expansion to max 2                   2
+
+              e.g.
+             •   Not acting in best interest of the client
+             •     ... The error could cause significant problems for the client if encountered
+             •   The product does not meet the highest possible standard
+             •   Not acting in the best interest of the development company
+             • … if the error occurs, it could lead to repercussions for the development
+              company
+
+    6(c)(i)   1 mark from                                                           1
+
+             •   Protects the intellectual property
+             •   Allows legal action against anyone else who claims it as their own
+             •   Formally / Legally identify the client as the owner of the software
+
+    6(c)(ii)   1 mark for each correct licence                                            2
+
+             •   Commercial
+             •   Shareware
+
+    6(c)(iii)   1 mark for correctly identifying a licence, 1 mark for justification                  2
+
+             •  Open Source // Free Software
+             •   Anyone can modify/copy the source code and re-distribute which is not
+               what the client wants
+
+
+ Question                           Answer                             Marks
+
+    7(a)    1 mark per bullet point to max 4                                           4
+
+             •   Each item is a drawing object
+             •   Properties of each drawing object are stored
+             • … an example of a property e.g. the position/coordinates of each drawing
+                  object
+             • … a second example of a property e.g. the line colour
+             •   Exact dimensions are not stored // a calculation for proportional size is
+                 stored
+             •   Objects are created using mathematical calculations
+
+
+
+
+
+© UCLES 2020                                     Page 8 of 10
+
+===== p.9 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    7(b)(i)   1 mark for working                                                      2
+           1 mark for correct answer
+
+           Working:
+           1024 × 2048 = 2 097 152 pixels
+          = 2 097 152 bytes (8 bits per pixel)
+          = 2 097 152 / 1024 = 2048 KB
+          = 2048 / 1024 MB
+
+           Answer: 2 MB
+
+    7(b)(ii)   1 mark for identification of method, max 2 for description for one method           3
+
+              e.g.
+             •   Reduce the colour depth
+             • … reduce the number of bits per colour
+             • … each pixel has fewer bits
+
+             •   Reducing the resolution
+             • … fewer pixels per unit measurement
+             • … fewer pixels / binary numbers are stored
+
+    8(a)    1 mark for each pair of correct answers (shaded)                              4
+
+
+          A    B    C        Working space       X
+
+             0     0     0                             1
+
+             0     0     1                             0
+
+             0     1     0                             1
+
+             0     1     1                             1
+
+             1     0     0                             0
+
+             1     0     1                             0
+
+             1     1     0                             1
+
+             1     1     1                             0
+
+
+
+
+
+© UCLES 2020                                     Page 9 of 10
+
+===== p.10 =====
+PMT
+9608/13             Cambridge International AS & A Level – Mark Scheme    October/November
+                               PUBLISHED                               2020
+
+
+ Question                           Answer                             Marks
+
+    8(b)    1 mark for correct name, 1 mark for corresponding truth table                   2
+
+             •  NAND
+          A   B   Output
+
+             0    0      1
+
+             0    1      1
+
+             1    0      1
+
+             1    1      0
+
+             •  XOR
+          A   B    Output
+
+             0    0      0
+
+             0    1      1
+
+             1    0      1
+
+             1    1      0
+
+
+
+
+
+© UCLES 2020                                    Page 10 of 10

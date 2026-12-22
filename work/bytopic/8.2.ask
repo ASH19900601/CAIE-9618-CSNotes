@@ -1,0 +1,22 @@
++738 s26-11 4(d)(i) [4] 解释 validation 与 verification 怎样维护数据库数据完整性
+846 s21-11 7(c) [3] 描述 列出 data dictionary 中存储的三项内容
+847 w21-11 5(b) [3] 应用 Javier 的每位经理负责一家或多家车店，描述如何用 access rights 防止越权访问数据库
+848 w21-12 6(b) [3] 描述 描述店长使用的 DBMS 中 data dictionary 的用途和内容
+849 s22-12 5(e) [6] 填空 从词表选词，补全 DBMS 中数据管理、结构与关系建模、搜索和开发工具的描述
+850 w22-12 5(d)(i) [2] 定义 举例描述 data dictionary 的含义
+851 w22-12 5(d)(ii) [2] 描述 描述 logical schema 的含义
+852 w22-13 2(b) [1] 定义 识别描述数据结构及其关系的 DBMS 特性
+853 w22-13 2(f) [2] 描述 描述 DBMS 中 query processor 的用途
+854 s23-11 2(a)(i) [2] 定义 定义 data dictionary 并举一个内容实例
+855 s23-11 2(a)(ii) [2] 定义 解释数据库中的 data integrity 并举实施例
+856 s23-12 2(a) [4] 填表 补齐马术学校 DBMS 的工具、特性及说明
+857 w23-12 2(b) [4] 描述 除身份认证外，DBMS 如何保障安全
+858 s24-11 6(b) [4] 描述 描述 data dictionary 与 logical schema
+859 w24-13 4(e) [3] 解释 说明 DBMS 如何支持数据完整性
+860 s25-12 5(c)(i) [4] 解释 指出 DBMS 防止未经授权访问游戏 USER 表的两种方法，分别说明如何保护数据
+861 s25-12 5(c)(ii) [2] 描述 给出 DBMS 维护 data integrity 的两种方式
+862 s25-13 6(d)(i) [3] 描述 除属性名、表名、外键和主键外，给数据字典中的三项内容
+863 s25-13 6(d)(ii) [3] 描述 设计者如何使用 DBMS 的 developer interface
+864 w25-12 4(d) [2] 描述 说明 developer interface 有什么用
+865 w25-13 5(d) [4] 应用 DBMS 如何保护顾客数据，写两种方法
+866 s26-12 3(c) [5] 填空 填写数据字典及其中两项内容、模式类型、权限和开发工具

@@ -1,0 +1,564 @@
+===== p.1 =====
+Cambridge Assessment International Education
+             Cambridge International Advanced Subsidiary and Advanced Level
+
+
+
+
+COMPUTER SCIENCE                                                                  9608/12
+
+Paper 1 Written Paper                                                      May/June 2019
+
+MARK SCHEME
+
+Maximum Mark: 75
+
+
+
+
+                                     Published
+
+
+
+
+This mark scheme is published as an aid to teachers and candidates, to indicate the requirements of the
+examination. It shows the basis on which Examiners were instructed to award marks. It does not indicate the
+details of the discussions that took place at an Examiners’ meeting before marking began, which would have
+considered the acceptability of alternative answers.
+
+Mark schemes should be read in conjunction with the question paper and the Principal Examiner Report for
+Teachers.
+
+Cambridge International will not enter into discussions about these mark schemes.
+
+Cambridge International is publishing the mark schemes for the May/June 2019 series for most
+Cambridge IGCSE™, Cambridge International A and AS Level and Cambridge Pre-U components, and
+some Cambridge O Level components.
+
+
+
+
+
+                          This document consists of 11 printed pages.
+
+© UCLES 2019                                                                  [Turn over
+
+===== p.2 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+                              Generic Marking Principles
+
+These general marking principles must be applied by all examiners when marking candidate answers.
+They should be applied alongside the specific content of the mark scheme or generic level descriptors
+for a question. Each question paper and mark scheme will also comply with these marking principles.
+
+
+ GENERIC MARKING PRINCIPLE 1:
+
+ Marks must be awarded in line with:
+
+ •   the specific content of the mark scheme or the generic level descriptors for the question
+ •   the specific skills defined in the mark scheme or in the generic level descriptors for the question
+ •   the standard of response required by a candidate as exemplified by the standardisation scripts.
+
+ GENERIC MARKING PRINCIPLE 2:
+
+ Marks awarded are always whole marks (not half marks, or other fractions).
+
+ GENERIC MARKING PRINCIPLE 3:
+
+ Marks must be awarded positively:
+
+ •   marks are awarded for correct/valid answers, as defined in the mark scheme. However, credit
+       is given for valid answers which go beyond the scope of the syllabus and mark scheme,
+      referring to your Team Leader as appropriate
+ •   marks are awarded when candidates clearly demonstrate what they know and can do
+ •   marks are not deducted for errors
+ •   marks are not deducted for omissions
+ •   answers should only be judged on the quality of spelling, punctuation and grammar when these
+     features are specifically assessed by the question as indicated by the mark scheme. The
+     meaning, however, should be unambiguous.
+
+ GENERIC MARKING PRINCIPLE 4:
+
+ Rules must be applied consistently e.g. in situations where candidates have not followed
+ instructions or in the application of generic level descriptors.
+
+ GENERIC MARKING PRINCIPLE 5:
+
+ Marks should be awarded using the full range of marks defined in the mark scheme for the question
+ (however; the use of the full mark range may be limited according to the quality of the candidate
+ responses seen).
+
+ GENERIC MARKING PRINCIPLE 6:
+
+ Marks awarded are based solely on the requirements as defined in the mark scheme. Marks should
+ not be awarded with grade thresholds or grade descriptors in mind.
+
+
+
+
+
+© UCLES 2019                                     Page 2 of 11
+
+===== p.3 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+    1(a)(i)    1 mark for any valid example                                             1
+
+               e.g. 192.168.0.1
+
+    1(a)(ii)    1 mark for correct answer                                               1
+
+           The number of IP addresses needed will exceed the number available using
+              IPv4.
+
+    1(a)(iii)   1 mark per bullet point to max 2                                          2
+
+              •   Too many digits per group
+              •   Too many groups of digits
+              •   The address is more than 32 bits / 4 bytes
+              •   Colons are used as separators
+
+    1(b)(i)    1 mark per bullet point to max 2                                          2
+
+              •   The PSTN consists of many different types of communication lines
+              •   Data is transmitted in both directions at the same time // (full) duplex
+                 data transmission
+              •   The communication passes through different switching centres
+
+    1(b)(ii)    1 mark for benefit, 1 mark for drawback                                    2
+
+              Benefit
+              •   (Probably) faster connection / communication / transmission of data
+              •   (Usually) more consistent transmission speed
+              •   Improved security
+
+           Drawback
+              •   Expensive to set-up / maintain
+              •   Disruption to the dedicated line would leave no alternative
+
+
+
+
+
+© UCLES 2019                                     Page 3 of 11
+
+===== p.4 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+     1(c)     1 mark per bullet point to max 4, max 3 for router, max 3 for gateway           4
+            Only award the repeated bullet points (1 to 5 in each section) once
+
+             Router:
+              •   Connects two (or more) networks
+              •  Can connect a network to a WAN // acts as the single access point
+               for«
+              •   Receives packets and forwards towards the destination
+              •   «using the IP address of the destination
+              •   Assigns private IP addresses
+              •   Operates between similar networks // networks using the same protocol
+              •  Can be used to segment a network
+
+            Gateway:
+              •   Connect two (or more) networks
+              •  Can connect a network to a WAN // acts as the single access point
+               for«
+              •   Receives packets and send packets towards the destination
+              •   «using the IP address of the destination
+              •   Assigns private IP addresses
+              •   Connects two dissimilar networks // networks that use different
+                  protocols
+
+     1(d)     1 mark per bullet point to max 3 for any valid answer                          3
+
+             For example:
+              •    File server
+              •    Print server
+              •   Proxy server
+              •  Web server
+              •   Application server
+
+
+ Question                           Answer                            Marks
+
+    2(a)(i)    1 mark for correct answer                                               1
+
+              •   To convert a (higher level) programming language to a different form
+
+    2(a)(ii)    1 mark per bullet point to max 2                                          2
+
+              •   Easier de-bugging
+              •  «because errors can be corrected in real time
+              •   The effect of any change made to the code can be seen immediately
+              •   Parts of the program can be tested, without all the program code being
+                   available
+
+    2(a)(iii)   1 mark for correct answer                                               1
+
+            Assembler
+
+
+
+
+
+© UCLES 2019                                     Page 4 of 11
+
+===== p.5 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+     2(b)     1 mark per bullet point to max 2                                          2
+
+              •   The code is already written so the programmer is not starting over again
+                which saves time
+              •   The code will have been used by many people so it should be already
+                  thoroughly tested and relatively error-free / won’t need re-testing
+              •   The programmer can use e.g. mathematical / graphics functions etc.
+                    that he may not know how to code
+              •  Use of named library functions can simplify the program and make it
+                  easier to read
+              •   The library routine code should conform to industry standards and
+                  therefore contribute towards a more robust program
+
+
+ Question                           Answer                            Marks
+
+     3(a)     1 mark for each error and correction                                       3
+
+              •   Line 02   should be +1 not −1 // PC ← [PC] + 1
+              •   Line 03   should be double brackets around MAR //
+                     MDR ← [[MAR]]
+              •   Line 04   should be MDR not MAR // CIR ← [MDR]
+
+     3(b)     1 mark for each group to max. 2                                          2
+
+              •   Data movement
+              •   Arithmetic operations
+              •   (Unconditional and conditional) jump instructions
+              •   Compare instructions
+              •  Modes of addressing
+
+     3(c)     1 mark per bullet                                                      8
+
+              •   Storing 0 in 401 (line 51)
+              •   Loading memory location 300, value 2 to ACC (line 52)
+              •   Adding 64 to ACC to give 66 (line 55)
+              •   Outputting B (line 56)
+              •   Load 0 (line 57), increment ACC (line 58) and store 1 in 401 (line 59)
+              •   Incrementing IX (line 60)
+              •   Loading 5 (line 52), adding 64 (line 55), outputting E (line 56) loading 1
+                      (line 57), incrementing ACC (line 58), storing 2 in 401 (line 59) and
+                 incrementing IX (line 60)
+              •   Load 0 (line 52) and end
+
+
+
+
+
+© UCLES 2019                                     Page 5 of 11
+
+===== p.6 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+Instruction                   Memory address
+        ACC                                                    IX   OUTPUT
+ address        300   301   302   303   400   401
+               2     5     0     4    64          0
+   50     0
+   51                                        0                   [1]
+   52     2                                                      [1]
+   53
+   54
+   55     66                                                     [1]
+   56                                                     B      [1]
+   57     0
+                                                                 [1]
+   58     1
+   59                                        1
+   60                                              1             [1]
+   61
+   52     5
+   53
+
+   54
+   55     69
+   56                                                     E      [1]
+   57     1
+   58     2
+   59                                        2
+
+   60                                              2
+   61
+   52     0
+   53
+                                                                 [1]
+   54
+   62
+
+
+
+
+
+© UCLES 2019                                     Page 6 of 11
+
+===== p.7 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+
+ Question                           Answer                            Marks
+
+    3(d)(i)    1 mark for correct answer                                               1
+
+               0100 0001
+
+    3(d)(ii)    1 mark for correct answer                                               1
+
+               41
+
+    3(d)(iii)   1 mark for correct answer                                               1
+
+               0044
+
+
+ Question                           Answer                            Marks
+
+    4(a)(i)    1 mark per bullet point to max 3                                          3
+
+              •   The microphone has a diaphragm / ribbon (accept equivalent)
+              •   The incoming sound waves cause vibrations (of the diaphragm)
+              •   «causing a coil to move past a magnet (dynamic microphone) //
+                changing the capacitance (condenser microphone) // deforms the
+                    crystal (crystal microphone) etc.
+              •  An electrical signal is produced
+
+    4(a)(ii)    1 mark per bullet to max 3                                               3
+
+              •   The revolving drum is initially given an electrical charge
+              •  A laser beam (bounces off moving mirrors) scans back and forth across
+                  the drum
+              •   ...discharging certain points (i.e. ‘drawing’ the letters and images to be
+                   printed as a pattern of electrical charges)
+              •   The drum is coated with oppositely charged toner (which only sticks to
+                charged areas)
+              •   The drum rolls over electro-statically charged paper // Electro-statically
+                charged paper is fed (towards the drum)
+              •   The ‘pattern’ on the drum is transferred to the paper
+              •   The paper is passed through the fuser to seal the image
+              •   The electrical charge is removed from the drum // the excess toner is
+                   collected
+
+     4(b)     1 mark per bullet to max 2                                               2
+
+              •   Stores all the scan lines for an entire frame // displays / records all the
+                frame data at the same time // not split into fields
+              •   Complete frames are displayed in sequence
+              •   The rate of picture display is the same as the frame rate.
+
+
+
+
+
+© UCLES 2019                                     Page 7 of 11
+
+===== p.8 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+     4(c)     1 mark per bullet to max 4                                               4
+
+              •  DRAM has to be refreshed / charged and SRAM does not require a
+                  refresh
+              •  DRAM uses a single transistor and capacitor and SRAM uses more
+                 than one transistor
+              •  DRAM stores each bit as a charge and in SRAM each bit is stored
+                 using a flip-flop/latch
+              •  DRAM requires higher power consumption under low levels of access,
+                 (which is significant when used in battery-powered devices because it
+                  requires more circuitry for refreshing) // SRAM uses less power (no
+               need to refresh)
+              •  DRAM less expensive to purchase (requires fewer transistors) // SRAM
+                       is more expensive to buy (as it requires more transistors)
+              •  DRAM has slower access time/speed (because it needs to be
+                  refreshed) // SRAM has faster access times
+              •  DRAM can have higher storage/bit/data density // SRAM has lower
+                   storage/bit/data density
+              •  DRAM used in main memory and SRAM used in cache memory
+
+    4(d)(i)    1 mark for correct answer                                               1
+
+            Formal or legal recognition of ownership of the program // Formal or legal
+                restriction / permissions on use of the program // The intellectual property
+               rights to the program
+
+    4(d)(ii)    1 mark per bullet point                                                  2
+
+              •  She does not wish to release the source code
+              •  She does not want anyone to be able to edit / modify / share the source
+                code/program
+              •  She wants to make money from the program
+
+
+
+
+
+© UCLES 2019                                     Page 8 of 11
+
+===== p.9 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+    4(d)(iii)   1 mark for a name and a description of each licence to max 2                   2
+
+            Commercial Software
+              •   The program is purchased for a fee
+              •     It restricts the number of users/possible time period for use // Limited
+               number of installations allowed // Software key needed to install
+              •   Source code not provided // source code protected / cannot be edited
+              •   Anyone can purchase/download if agree to the terms
+
+            Shareware
+              •   The program is free for a trial period // The (free) program may have
+                    limited functionality // Need to purchase / enter details after trial
+              •   Users do not have access to the source code // source code may not be
+                  edited
+              •   Users may re-distribute the software.
+
+            Freeware
+              •   There is no charge for the software
+              •   The software could still be copyrighted
+              •  She can set her own restrictions on what a user can do with the
+               program
+
+
+ Question                           Answer                            Marks
+
+    5(a)(i)    1 mark for correct answer                                               1
+
+            Repeated / duplicated data
+
+    5(a)(ii)    1 mark per bullet point                                                  3
+
+              •   Because each record/piece of data is stored once and is referenced by
+               a (primary) key
+              •   Because data is stored in individual tables
+              •  «and the tables are linked by relationships
+              •   By the proper use of Primary and Foreign keys
+              •   By enforcing referential integrity
+              •   By going through the normalisation process
+
+    5(b)(i)    1 mark per bullet point                                                  2
+
+              •   Security ensures that data is safe from unauthorised access // safe from
+                  loss
+              •    Integrity ensures that data is accurate / consistent / up to date
+
+
+
+
+
+© UCLES 2019                                     Page 9 of 11
+
+===== p.10 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+    5(b)(ii)    1 mark for naming, 1 mark for description                                   4
+
+             For example:
+              •   Access rights // User accounts
+              •   Restrict actions (e.g. read / read-write) of specific users // unauthorised
+                 users cannot access the database
+
+              •   Views
+              •   Restrict which parts of the database specific users can see
+
+              •   Password // Biometrics // PIN code
+              •   Prevents unauthorised access
+
+              •   Automatic Backup
+              •   Create regular copies of data in case of loss
+
+              •   Encryption
+              •   Data is incomprehensible to unauthorised users
+
+    5(b)(iii)   1 mark per bullet                                                      2
+
+              •   Query Processor
+              •   Developer Interface
+
+
+ Question                           Answer                            Marks
+
+     6(a)     1 mark per gate     The OR gates may be re-sequenced                     5
+
+
+
+
+
+               Alternatively: 3-input OR gate
+           1 mark for first three gates, and 2 marks for 3-input OR gate
+
+
+
+
+
+© UCLES 2019                                    Page 10 of 11
+
+===== p.11 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2019
+                               PUBLISHED
+
+
+ Question                           Answer                            Marks
+
+     6(b)     1 mark for each pair of rows (shaded)                                      4
+
+
+            A      B      C        Working Space        X
+
+                0        0        0                               0
+
+                0        0        1                               0
+
+                0        1        0                               1
+
+                0        1        1                               0
+
+                1        0        0                               1
+
+                1        0        1                               1
+
+                1        1        0                               1
+
+                1        1        1                               1
+
+
+
+
+
+© UCLES 2019                                    Page 11 of 11

@@ -1,0 +1,440 @@
+QP2
+1 (a) Draw one line from each image representation term to its correct definition.
+Term Definition
+The number of pixels wide by the number of Pixel pixels high
+The smallest identifiable component of an Bit depth image
+Stores data about the image file, e.g. file Image resolution format, number of bits per pixel, file size
+The number of bits used to represent each File header colour
+[3]
+(b) The following section of a bitmap image is 10 pixels wide and 5 pixels high. In this example,
+each colour is represented by a letter, e.g. B is blue.
+B B B B B B B B B B
+Y Y P Y Y Y P Y Y Y
+R R M R P K T T R R
+B O P Y Y Y P G P P
+R O R P P P R R R R
+The complete image can have up to 256 colours.
+(i) Identify the smallest number of bits that can be used to represent each colour in the
+complete bitmap image.
+___ [1]
+QP3
+(ii) Calculate an estimate for the file size of the section of the bitmap image shown, giving
+your answer in bytes. Use your answer from part (b)(i).
+Show your working.
+Working ___
+Answer ___ bytes
+[2]
+(c) Describe how changing the colour depth of an image affects its file size.
+___ [2]
+(d) The first row of pixels in the image from part (b) is shown:
+B B B B B B B B B B
+Explain how this row of pixels can be compressed using lossless compression.
+___ [2]
+QP4
+2 A car has several features.
+(a) One feature is a lane detection system. This system monitors the lines on either side of the
+lane. If the car gets too close to one line, the system automatically moves the car away from
+the line.
+Explain why the lane detection system is an example of an embedded system.
+___ [2]
+(b) Two other features:
+• record the number of miles travelled in the current journey, from when the engine is
+turned on to when it is turned off
+• record the total number of miles the car has travelled since it was built.
+Identify the data that will be stored in the primary and secondary storage of the car for these
+two features.
+Primary ___
+Secondary ___
+[2]
+(c) The car has a resistive touchscreen for the user to select options.
+Tick (3) one box in each row to show whether each statement about a resistive touchscreen
+is true or false.
+Statement True False
+The screen always has five different layers
+A processor determines the horizontal and
+vertical coordinates of the point of contact
+The touchscreen will work if any object
+touches the screen
+[1]
+QP5
+3 The table shows part of the instruction set for a processor. The processor has one general purpose
+register, the Accumulator (ACC).
+Instruction
+Explanation
+Opcode Operand
+AND #n Bitwise AND operation of the contents of ACC with the operand
+Bitwise AND operation of the contents of ACC with the contents
+AND <address> of <address>
+XOR #n Bitwise XOR operation of the contents of ACC with the operand
+Bitwise XOR operation of the contents of ACC with the contents
+XOR <address> of <address>
+OR #n Bitwise OR operation of the contents of ACC with the operand
+Bitwise OR operation of the contents of ACC with the contents of
+OR <address> <address>
+<address> can be an absolute or a symbolic address
+# denotes a denary number, e.g. #123
+(a) The ACC currently contains the following positive binary integer:
+0 1 1 0 0 1 0 1
+Write the bit manipulation instruction that would change the binary integer in ACC to:
+1 1 1 1 1 1 1 1
+Opcode ___ Operand ___
+[2]
+(b) The ACC currently contains the following positive binary integer:
+0 1 1 0 0 1 0 1
+Write the bit manipulation instruction that would change the binary integer in ACC to:
+1 0 0 1 1 0 1 0
+Opcode ___ Operand ___
+[2]
+QP6
+(c) Convert the following positive binary integer into hexadecimal.
+0 1 1 1 1 1 1 0
+___ [1]
+(d) A three-place logical shift to the left is performed on the following positive binary integer.
+Show the result of this logical shift.
+0 1 1 1 1 1 1 0
+___ [1]
+(e) Convert the denary numbers 127 and 12 to 8-bit binary and then perform the subtraction
+12 − 127 in binary.
+Show your working.
+127 in binary ___
+12 in binary ___
+12 − 127 in binary ___
+[3]
+QP7
+4 A school stores personal data about its staff and students on its computer system.
+(a) Explain why the school needs to keep both its data and its computer system secure from
+unauthorised access.
+Data ___
+Computer system ___
+[2]
+(b) Complete the table by identifying two security threats to the data on a computer.
+Describe each threat.
+Give a different prevention method for each threat.
+Prevention Threat Description method
+___ ___ ___
+___ ___ ___
+___ ___ ___
+___ ___ ___
+[6]
+(c) Data is encrypted when it is transmitted within the school network, or externally such as over
+the internet.
+Describe what is meant by encryption and explain why it is used.
+___ [2]
+QP8
+5 A database, FILMS, stores information about films and actors.
+Part of the database is shown:
+ACTOR(ActorID, FirstName, LastName, DateOfBirth)
+FILM_FACT(FilmID, FilmTitle, ReleaseDate, Category)
+FILM_ACTOR(ActorID, FilmID)
+(a) Complete the entity-relationship (E-R) diagram.
+ACTOR FILM_FACT
+FILM_ACTOR
+[2]
+(b) A composite primary key consists of two or more attributes that together form the primary key.
+Explain why the table FILM_ACTOR has a composite primary key.
+___ [2]
+QP9
+(c) Complete the SQL script to return the IDs of all the actors in the film with the title Cinderella.
+SELECT ___
+FROM FILM_ACTOR
+INNER JOIN ___
+ON FILM_FACT.FilmID = ___
+WHERE FILM_FACT.FilmTitle = ___ ;
+[4]
+(d) Write an SQL script to count the number of films that were released in January 2022.
+___ [3]
+QP10
+(e) A Database Management System (DBMS) is used to create and manipulate the database.
+Complete the descriptions of the features and tools found in a DBMS using the given terms.
+Not all terms will be used.
+Boolean data dictionary data redundancy field names
+input interface logical schema normalisation
+operating system output primary keys query
+structure
+A DBMS provides data management. This includes the development of a
+___ that stores information about the data stored, such as
+___ and ___ .
+The ___ uses methods, such as an E-R diagram, to show the
+structure of the database and its relationships.
+The ___ processor allows a user to perform searches to find
+specific data. The DBMS also provides a developer ___ that
+allows the user to create tables, forms and reports.
+[6]
+QP11
+6 A programmer uses language translators when writing and testing a program.
+(a) Describe the operation of a compiler.
+___ [2]
+(b) Describe the operation of an interpreter.
+___ [2]
+(c) Explain how a programmer can make use of a typical Integrated Development Environment
+(IDE) when writing and testing a program.
+Writing ___
+Testing ___
+[4]
+QP12
+7 Complete the truth table for the following logic expression:
+X = (A XOR B) AND NOT C
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[2]
+8 Describe one application of Artificial Intelligence (AI).
+___ [3]
+QP13
+9 (a) The following incomplete table contains four network devices and their descriptions.
+Complete the table by writing the missing devices and missing descriptions.
+Device Description
+Receives and sends data between two networks operating on the ___ same protocol
+___ Wireless
+Network ___ Interface Card
+(WNIC) ___
+Restores the digital signal so it can be transmitted over greater ___ distances
+Wireless Access ___ Point (WAP)
+[4]
+(b) Describe three differences between fibre-optic cables and copper cables.
+1 ___
+2 ___
+3 ___
+[3]
+QP14
+(c) Ethernet uses Carrier Sense Multiple Access/Collision Detection (CSMA/CD).
+Describe CSMA/CD.
+___ [4]
+QP15
+
+QP16
+
+
+MS3
+1(a) 1 mark for 1 correct line 3
+2 marks for 2 or 3 correct lines
+3 marks for all 4 correct lines
+Term Definition
+The number of pixels
+Pixel wide by the number of
+pixels high
+The smallest identifiable
+Bit depth
+component of an image
+Stores data about the
+image file, e.g. file
+Image resolution
+format, number of bits
+per pixel, file size
+The number of bits used
+File header
+to represent each colour
+1(b)(i) 8 1
+1(b)(ii) 1 mark for working 2
+ 10 * 5 * 8 (bits) / 8 // = 50 (pixels) * 8 (bits) / 8
+1 mark for answer
+ 50 (bytes)
+1(c) 1 mark per point 2
+ Increasing the colour depth results in increased file size // Decreasing
+the colour depth results in smaller file size
+ Increasing the colour depth means more bits per pixel and hence more
+data stored // Decreasing the colour depth means fewer bits per pixel
+and hence less data stored
+1(d) 1 mark per point 2
+ Use run-length encoding // RLE
+ Record the colour Blue, and the number of times it occurs 10
+MS4
+2(a) 1 mark per point to max 2 2
+ The lane detection system is built into / integrated into the car
+ The lane detection system only performs one task
+ The lane detection system is not easily changed/updated by the car
+owner
+2(b) 1 mark for primary 2
+ e.g. Miles travelled in the current journey, before the engine is turned off
+1 mark for secondary
+ e.g. Total miles travelled since the car was built // miles for most recent
+journey after engine switched off
+2(c) 1 mark for all correct ticks 1
+Statement True False
+The screen always has five different layers 
+A processor determines the horizontal and
+
+vertical coordinates of the point of contact
+The touchscreen will work if any object
+
+touches the screen
+3(a) 1 mark for correct opcode and 1 mark for corresponding operand 2
+OR #255 // OR #154 // XOR #154
+e.g.
+ OR...
+ ... #255
+3(b) 1 mark for correct opcode and 1 mark for corresponding operand 2
+XOR #255
+e.g.
+ XOR...
+ ... #255
+3(c) 7E 1
+3(d) 11110000 1
+MS5
+3(e) 1 mark per point 3
+ Correct conversion to binary 01111111 (127) and 00001100 (12)
+ Working e.g. turning 01111111 into two's complement 10000001
+ Answer: 1000 1101
+4(a) 1 mark per point, max 1 for data and max 1 for computer system 2
+Data
+ Data needs protecting from someone amending / deleting or taking it
+Computer System
+ Computer system need protecting to stop people for example, installing
+malware or damaging the system
+4(b) 1 mark for each correct threat, matching description and prevention 6
+e.g.
+Threat Description Prevention method
+Virus Malicious software that Anti-virus / Firewall /
+replicates itself and can corrupt Anti-malware
+data
+Hacker Unauthorised access to the Firewall / strong or
+computer with malicious intent biometric passwords / user
+permissions
+4(c) 1 mark per point to max 2 2
+ Data is turned into cipher text // Data is encoded
+ Used so that it cannot be understood if intercepted without the
+decryption key
+MS6
+5(a) 1 mark for each correct relationship 2
+ACTOR FILM_FACT
+FILM_ACTOR
+5(b) 1 mark per point 2
+ Neither key uniquely identifies each tuple by itself
+ One actor cannot appear in the same film twice so together they are
+unique
+5(c) 1 mark per correct entry 4
+SELECT FILM_ACTOR.ActorID / ActorID
+FROM FILM_ACTOR
+INNER JOIN FILM_FACT
+ON FILM_FACT.FilmID = FILM_ACTOR.FilmID
+WHERE FILM_FACT.FilmTitle = "Cinderella" ;
+5(d) 1 mark per point 3
+ COUNT and correct fieldname
+ SELECT and FROM statements, including the table name in FROM
+ WHERE statement
+e.g.
+SELECT COUNT(FilmID)
+FROM FILM_FACT
+WHERE ReleaseDate >= #01/01/2022# AND ReleaseDate <=
+#31/01/2022#;
+// WHERE ReleaseDate BETWEEN #01/01/2022# AND
+#31/01/2022#;
+// WHERE ReleaseDate = “January 2022”;
+MS7
+5(e) 1 mark for each correctly completed term 6
+ data dictionary
+ field names // primary keys
+ primary keys //field names
+ logical schema
+ query
+ interface
+A DBMS provides data management. This includes the development of a
+data dictionary that stores information about the data stored, such as field
+names and primary keys.
+The logical schema uses methods such as an E-R diagram to show the
+structure of the database and its relationships.
+The query processor allows a user to perform searches to find specific data.
+The DBMS also provides a developer interface that allows the user to
+create tables, forms and reports.
+6(a) 1 mark per point to max 2 2
+e.g.
+ Attempts to translate the whole source code
+ Creates a separate error report at the end of the translation process
+ If translation successful / no errors creates an executable file
+6(b) 1 mark per point to max 2 2
+e.g.
+ Reads each line then translates it and executes it
+ Stops when an error is encountered // displays errors where it finds
+them
+6(c) 1 mark per point, max 2 for writing, max 2 for testing 4
+Writing e.g.
+ Enter code into an editor
+ Pretty printing to identify key terms
+ Context-sensitive prompts to help complete statements
+ Expand and collapse code blocks
+ Auto-complete to suggest what to type next
+ Auto-formatting to indent code blocks
+ Dynamic syntax checking
+Testing e.g.
+ Single stepping to run the code line by line
+ Breakpoints to stop the code at set points to check values
+ Report window to see how variables change
+MS8
+7 1 mark for first 4 rows, 1 mark for second 4 rows (shaded) 2
+A B C Working space X
+0 0 0 0
+0 0 1 0
+0 1 0 1
+0 1 1 0
+1 0 0 1
+1 0 1 0
+1 1 0 0
+1 1 1 0
+8 1 mark for identification of an application 3
+Max 2 marks for relevant description
+e.g.
+ Police identifying wanted people
+ Uses image recognition
+ ... to identify features/characteristics/items in an image
+ Natural language interfaces
+ Use speech recognition to identify words that are spoken
+ ... and adapts to learn regional accents
+ Self-driving cars
+ Detects its position on the road and within the traffic
+ Follows a route // Collision avoidance // Self-parking etc.
+ Spoken Interfaces
+ Use natural language processing
+ ... to take a sentence and work out its meaning
+ Game playing
+ Models characters in a computer game
+ ... to allow computer characters to react according to the player's
+movements
+MS9
+9(a) 1 mark for each completed name or description 4
+Device Description
+Receives and sends data between two networks
+Router
+operating on the same protocol
+Wireless
+Hardware component that allows a device to connect to
+Network
+a wireless network // Provides a MAC address to the
+Interface Card
+device to identify it on the wireless network
+(WNIC)
+Restores the digital signal so it can be transmitted over
+Repeater
+greater distances
+Wireless Hardware component that provides radio
+Access Point communication from the central device to nodes on the
+(WAP) network (and vice versa)
+9(b) 1 mark for each difference 3
+e.g.
+ Fibre optic data is transmitted using light, copper cable through
+electrical signals
+ Fibre optic has higher bandwidth than copper cable // Fibre optic has
+higher transmission rates than copper cable
+ Fibre optic has smaller risk of (noise) interference than copper cable
+ Fibre optic can be used over longer distances than copper cable before
+repeaters are needed
+ Fibre optic is much more difficult to hack into than copper cable
+ Fibre optic is more prone to damage than copper cable
+9(c) 1 mark per point to max 4 4
+ A workstation / node (wishing to transmit) listens to the communication
+channel
+ …data is only sent when the channel is free // ... if channel is free data
+is sent
+ Because there is more than one computer connected to the same
+transmission medium
+ ... two workstations can start to transmit at the same time, causing a
+collision
+ If a collision happens, the workstations send a (jamming) signal / abort
+transmission
+ …and each waits a random amount of time before attempting to resend

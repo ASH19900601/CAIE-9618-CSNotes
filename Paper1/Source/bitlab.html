@@ -1,0 +1,19 @@
+<div class="lab"><strong>移位自测</strong> <small>自拟练习 · 非 MS</small>
+<div class="live"><label>八位初值 <input id="start8" value="10011110" maxlength="8" inputmode="numeric" size="9"></label> <label>移几位 <select id="move8"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label> <button type="button" id="swap8">换方向</button></div>
+<div class="bits8" id="box8" aria-live="polite"></div><div id="info8"></div></div>
+<style>.lab{background:#f3f7fc;padding:13px 16px;margin-top:14px;border:1px solid #cbdaea}.lab strong{color:#294e86}.lab small{font-size:13px}.live{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin:10px 0;font-size:14px}.live input,.live select,.live button{padding:4px 8px}.live input{font-family:Consolas,monospace}.bits8>div{display:grid;grid-template-columns:1.9fr repeat(8,1fr);align-items:center;gap:4px;margin:5px 0;font-size:14px}.bits8 i{background:white;border:1px solid #ccdaea;font:600 17px/1.7 Consolas,monospace;text-align:center;color:#183055;border-radius:3px}.bits8 .moved8{background:#d8e9ff;color:#254e8b}.bits8 .added8{background:#ffead5;color:#904800}#info8{font-size:13px;color:#4c6075;margin-top:8px}@media(max-width:480px){.bits8>div{font-size:12px;grid-template-columns:58px repeat(8,1fr);gap:2px}.lab{padding:9px}.live{gap:6px}}</style>
+<script>
+(function(){
+const get=id=>document.getElementById(id);let right=true;
+function show(){
+const x=get('start8').value,n=Number(get('move8').value);
+if(!/^[01]{8}$/.test(x)){get('box8').textContent='输入恰好八个 0 或 1。';get('info8').textContent='';return}
+const dir=right?'右移':'左移',r=right?x.slice(0,8-n):x.slice(n),out=right?x.slice(-n):x.slice(0,n);
+function print(t,s,style){let z='<div><span>'+t+'</span>';for(let j=0;j<8;j++){let active=right?j<n:j>=8-n;z+='<i class="'+(active?style:'')+'">'+s[j]+'</i>'}return z+'</div>'}
+function val(t,pad,style){return print(t+dir,right?pad+r:r+pad,style)}
+get('box8').innerHTML=print('原始值',x,'')+val('逻辑','0'.repeat(n),'added8')+val('算术',(right?x[0]:'0').repeat(n),'added8')+val('循环',out,'moved8');
+get('info8').textContent=dir+' '+n+' 位。橙色为补入位，蓝色为绕回的原位。'+(!right&&new Set(x.slice(0,n+1)).size>1?'本例补码左移超出八位有符号范围。':'')
+}
+get('start8').oninput=show;get('move8').onchange=show;get('swap8').onclick=()=>{right=!right;show()};show()
+})();
+</script>

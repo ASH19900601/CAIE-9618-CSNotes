@@ -1,0 +1,464 @@
+Q2
+1 An adventure sports company has a website.
+(a) Customers can book courses using an online booking form. The booking form contains a
+number of fields.
+The following table gives a description of the validation for each field.
+Write the validation type for each validation description in the table.
+Field Validation description Validation type
+Name A name must be entered
+Date of Birth Entered as dd/mm/yyyy
+Telephone Number A limit of 15 characters can be entered
+Only values between 1 and 5 can be Experience Level entered
+[4]
+(b) (i) Validation is one way to protect the integrity of input data.
+Identify one other method to protect the integrity of input data.
+___ [1]
+(ii) The data input will be transferred to a central server.
+Identify two measures to protect the integrity of the data during transfer.
+1 ___
+2 ___
+[2]
+Q3
+2 Consider the following logic circuit:
+A
+Q
+B
+C
+(a) Complete the truth table for the logic circuit.
+Working space
+A B C Q
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+(b) Identify four logic gates used in the logic circuit above.
+1 ___
+2 ___
+3 ___
+4 ___
+[1]
+Q4
+3 The following table shows part of the instruction set for a processor. The processor has one
+general purpose register, the Accumulator (ACC), and an Index Register (IX).
+Instruction
+Explanation
+Op code Operand
+Indexed addressing. Form the address from <address> +
+LDX <address> the contents of the index register. Copy the contents of this
+calculated address to ACC.
+LDR #n Immediate addressing. Load the number n to IX.
+DEC <register> Subtract 1 from the contents of the register (ACC or IX).
+JMP <address> Jump to the given address.
+Compare the contents of ACC with the contents of
+CMP <address> <address>.
+Following a compare instruction, jump to <address> if the JPE <address> compare was True.
+Output to the screen the character whose ASCII value is
+OUT stored in ACC.
+END Return control to the operating system.
+The current contents of the main memory and selected values from the ASCII character set are:
+Address Instruction ASCII code table (selected codes only)
+75 LDR #2 ASCII code Character
+76 LDX 180 36 $
+77 CMP #0 40 (
+78 JPE 82 41 )
+79 OUT 43 +
+80 DEC IX 69 E
+81 JMP 76 70 F
+82 END 71 G
+…
+180 0
+181 41
+182 71
+183 40
+184 70
+185 43
+186 69
+Q5
+(a) Complete a trace table for the execution of the program.
+Memory address Instruction IX ACC Output
+address 180 181 182 183 184 185 186
+0 41 71 40 70 43 69
+[5]
+Q6
+(b) Identify two modes of addressing that are not used in the assembly language program given.
+1 ___
+2 ___
+[2]
+(c) Each instruction in the assembly language program is encoded in 16 bits (8-bit op code
+followed by an 8-bit operand).
+(i) The instruction LDX 234 has the operand 234.
+Convert the operand 234 into 8-bit binary.
+[1]
+(ii) Convert the denary value 234 into hexadecimal.
+___ [1]
+(iii) The contents of memory address 190 represent a two’s complement binary integer.
+Address
+190 1 1 0 1 1 0 0 1
+Convert the value in memory address 190 into denary.
+___ [1]
+(d) The fetch-execute (FE) cycle is shown in register transfer notation.
+Complete the FE cycle using register transfer notation.
+___ [PC] ←
+PC ___ + 1 ←
+MDR [[MAR]] ←
+___ [MDR] ←
+[3]
+Q7
+4 An operating system (OS) is installed on a computer.
+(a) The OS performs a number of different tasks such as device management and error detection
+and recovery.
+(i) State three device management tasks the OS performs.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) State three error detection and recovery management tasks the OS performs.
+1 ___
+2 ___
+3 ___
+[3]
+(iii) State two tasks, other than device management and error detection and recovery
+management that are carried out by an OS.
+1 ___
+2 ___
+[2]
+Q8
+(b) Utility programs are installed on a new computer.
+(i) The following table lists six programs.
+Tick (3) one box in each row to identify whether the program is a utility program or not a
+utility program.
+Program Utility Not utility
+Language translator
+Backup
+Integrated Development
+Environment (IDE)
+Graphics
+Defragmenter
+Spreadsheet
+[2]
+(ii) Identify two other utility programs.
+1 ___
+2 ___
+[2]
+Q9
+5 A web page staff.html contains the following HTML and PHP code.
+01 <html>
+02 <body>
+03 <p><b>Current Staff</b></p>
+04
+05 <?php
+06 echo "<h1>Staff list</h1>";
+07 echo "<p>";
+08
+09 $first_name="Jason";
+10 $last_name="Chan";
+11
+12 $result = $first_name." ".$last_name;
+13 echo $result;
+14 ?>
+15
+16 </body>
+17 </html>
+(a) Give the identifier of two variables used in the PHP code.
+1 ___
+2 ___
+[2]
+(b) The PHP code produces multiple outputs.
+Give all the line numbers where the PHP code produces an output.
+___ [1]
+(c) Describe the purpose of line 12 of the code.
+___ [2]
+Q10
+6 (a) A customer completes a booking form on a web page and clicks a submit button to submit the
+form.
+The following sequence (1 to 6) describes the steps that take place when the form is
+submitted.
+1 ___
+2 The form data is transmitted to the web server
+3 ___
+4 ___
+5 The HTML code is returned to the browser
+6 ___
+Write one of the letters A to D in each row (1, 3, 4 and 6) to complete the sequence.
+A The browser displays the web page
+B Server-side code is processed
+C Client-side code is processed
+D The web server produces the HTML code
+[3]
+(b) The web page 9608.html is accessed from the URL:
+https://www.cambridgeinternational.org/9608.html
+An employee of the company states, “A Domain Name and an IP address are exactly the
+same thing”.
+State whether this statement is true or false and justify your choice.
+___ [3]
+Q11
+7 Patrick is writing a new software application. He is using a compiler to develop the software
+application.
+(a) Describe the drawbacks of using a compiler instead of an interpreter.
+___ [3]
+(b) Patrick has completed the application. He needs to choose whether to distribute the software
+application using an open source licence or a commercial licence.
+Describe open source and commercial software licensing.
+Open source ___
+Commercial ___
+[4]
+(c) Patrick works for a company that has a code of conduct for its employees.
+Explain the reasons why the company needs a professional code of conduct.
+___ [3]
+Q12
+8 A charity has a relational database, CHARITY_PROJECT.
+The database has three tables to store information about the charity’s employees, the projects
+and the project teams.
+EMPLOYEE(EmployeeID, FirstName, LastName, Salary, DOB)
+PROJECT(ProjectID, Name, Location, ProjectStartDate)
+PROJECT_TEAM(EmployeeID, ProjectID, JoinedProjectDate)
+(a) Complete the entity relationship (E-R) diagram to show the relationships between these
+tables.
+EMPLOYEE PROJECT
+PROJECT_TEAM
+[2]
+(b) Explain how primary and foreign keys are used to link the tables in CHARITY_PROJECT.
+___ [4]
+Q13
+(c) The database needs to store the gender of each employee (either M for Male or F for Female).
+Write a Data Definition Language (DDL) statement to add the attribute Gender to the
+EMPLOYEE table.
+___ [2]
+(d) Part of the EMPLOYEE table is shown:
+EmployeeID FirstName LastName Salary DOB Gender
+001 Jasmine Chen 25 000 25/12/2000 F
+002 Kenton Archer 20 000 01/04/1993 M
+003 Michael Roux 10 000 10/03/1990 M
+004 Conrad Slavorski 15 000 30/03/1989 M
+Each employee is paid a salary in dollars ($).
+Write a Data Manipulation Language (DML) statement to return the first name, last name and
+salary of all employees that are paid more than $17 500.
+___ [3]
+Q14
+9 A website streams music and videos.
+(a) Two descriptions about how sound is encoded and represented on a computer are given.
+Give the correct term for each description.
+(i) “The number of samples taken per unit time”
+Term ___ [1]
+(ii) “The number of bits used to encode each sample”
+Term ___ [1]
+(b) Videos on the website are compressed. Compression algorithms can use spatial redundancy
+or temporal redundancy.
+Describe spatial redundancy and temporal redundancy.
+Spatial ___
+Temporal ___
+[4]
+M3
+1(a) 1 mark for each validation type 4
+Field Validation description Validation type
+Name A name must be entered Presence check
+Date of birth Entered as dd/mm/yyyy Format check
+Telephone A limit of 15 characters can be
+Length check
+number entered
+Experience Only values between 1 and 5
+Range check
+level can be entered
+1(b)(i) Verification // by example 1
+1(b)(ii) 1 mark per bullet point: 2
+• Parity
+• Checksum
+2(a) 1 mark per pair of outputs (shaded) 4
+A B C Working space Q
+0 0 0 0
+0 0 1 1
+0 1 0 1
+0 1 1 1
+1 0 0 1
+1 0 1 1
+1 1 0 1
+1 1 1 1
+2(b) 1 mark for all four: 1
+NOT
+NAND
+OR
+XOR
+M4
+3(a) 1 mark per shaded section 5
+Memory Address IX ACC Output Address Instruction
+180 181 182 183 184 185 186
+0 41 71 40 70 43 69
+75 2
+76 71
+77
+78
+79 G
+80 1
+81
+76 41
+77
+78
+79 )
+80 0
+81
+76 0
+77
+78
+82
+3(b) 1 mark per bullet point max 2 marks 2
+• Direct
+• Indirect
+• Relative
+3(c)(i) 1110 1010 1
+M5
+3(c)(ii) EA 1
+3(c)(iii) –39 1
+3(d) 1 mark for each correctly completed item 3
+MAR ← [PC]
+PC ← [PC] + 1
+MDR ← [[MAR]]
+CIR ← [MDR]
+4(a)(i) 1 mark per bullet point to max 3 3
+• Install/manage device drivers
+• Control of hardware usage by processes // allocation of devices to
+processes // inter process communication
+• Device detection
+• Power Management
+• Keep track of device status (free or busy)
+• Buffer management
+4(a)(ii) 1 mark per bullet point to max 3 3
+• Deals with interrupts
+• Deal with run time errors generated by software
+• Deal with hardware faults
+• Error diagnostic messages
+• Deadlock detection and recovery
+• Safe-mode boot-up routines
+• System shutdown
+• Saves system restore points
+4(a)(iii) 1 mark per bullet point to max 2 2
+• Process / task/resource management
+• Main memory management
+• File/secondary storage management
+• Security management
+• Provision of a software platform/environment on which other programs
+can be run
+• Interrupt handling
+• Provision of a user interface
+NOT
+• Peripheral/hardware/device management
+• Error detection and recovery management
+M6
+4(b)(i) 1 mark for first 3 rows 2
+1 mark for last 3 rows
+Program Utility Not utility
+Language translator 
+Backup 
+Integrated Development
+
+Environment (IDE)
+Graphics 
+Defragmenter 
+Spreadsheet 
+4(b)(ii) 1 mark per bullet point to max 2 2
+e.g.
+• Virus checker // anti-malware
+• Disk formatter
+• Disk contents analysis/disk repair
+• System clean-up
+• File compression
+• Firewall
+• Encryption
+5(a) 1 mark for each bullet point to max 2 2
+• $first_name
+• $last_name
+• $result
+5(b) 1 mark for all 3 1
+06
+07
+13
+5(c) 1 mark per bullet point 2
+• Concatenate the contents of $first_name and $last_name with a
+space in the middle...
+• …and store in $result
+M7
+6(a) 1 mark per bullet point 3
+• C in correct position
+• B and D in correct positions
+• A in correct position
+1 C // The client-side code is processed
+2 The form data is transmitted to the web server
+3 B // The server-side code is processed
+4 D // The web server produces the HTML code
+5 The HTML code is returned to the browser
+6 A // The browser displays the web page
+6(b) 1 mark per bullet point for justification to max 3 3
+• IP address is (physical) address of the server
+• A domain name is a memorable form for an IP address
+• cambridgeinternational.org is the domain name
+• An example of an IP address is 198.162.2.1
+• Each domain name is linked to an IP address
+• A Domain Name Server/Service (DNS) is used to translate a domain
+name into its corresponding IP address
+• Domain name does not change but IP address could change (dynamic)
+• IP address can be used to address server directly,
+• The domain name needs translation before server can be assessed
+7(a) 1 mark per bullet point to max 3 3
+• The program will not run if there are any errors
+• The program must be recompiled after every change // cannot correct
+errors in real-time
+• Part-programs cannot be tested
+• One error may result in other false errors being reported
+M8
+7(b) 1 mark per bullet point, max 2 marks per licence 4
+Open Source
+• The (source) code is distributed with the software
+• users can modify the software
+• The software is (usually) free of cost
+• Users must redistribute the modified software under the same terms
+Commercial
+• The software is (usually) purchased for a cost
+• A licence defines how it can be used
+• The source code is not distributed // users cannot change the software
+7(c) 1 mark per bullet point to max 3 3
+e.g.
+• To identify what employees can do
+• To identify what employees cannot do
+• To identify the repercussions of employees performing activities they
+should not
+• To identify the company's/employee's responsibilities
+• To identify the company's values/missions
+• To identify what behaviour/events/activities can be measured against
+• To identify how they will comply with legislation
+8(a) 1 mark for each correct join 2
+8(b) 1 mark per bullet point 4
+• EmployeeID is the Primary Key in EMPLOYEE
+• …links to EmployeeID which is the Foreign Key in PROJECTTEAM
+• ProjectID is the Primary Key in PROJECT
+• …links to ProjectID which is the Foreign Key in PROJECTTEAM
+M9
+8(c) 1 mark per bullet point 2
+• ALTER TABLE EMPLOYEE
+• ADD Gender CHAR(1)
+Example:
+ALTER TABLE EMPLOYEE
+ADD Gender CHAR(1);
+8(d) 1 mark per bullet point 3
+• SELECT FirstName, LastName, Salary
+• FROM EMPLOYEE
+• WHERE Salary > 17 500
+Example:
+SELECT FirstName, LastName, Salary
+FROM EMPLOYEE
+WHERE Salary > 17 500;
+9(a)(i) Sampling rate 1
+9(a)(ii) Sampling resolution // bit depth 1
+9(b) 1 mark per bullet point, max 2 for each 4
+Spatial Redundancy
+• Intra-frame // Redundancy within a frame
+• Pixels in a single video frame have the same value
+• A description of an appropriate compression method e.g. RLE
+Temporal Redundancy
+• Inter-frame // Redundancy between frames
+• Pixels in a sequence of consecutive video frames have the same
+value in the same location
+• …records only the differences between the frames

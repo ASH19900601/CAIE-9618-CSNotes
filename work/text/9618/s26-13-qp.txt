@@ -1,0 +1,860 @@
+===== p.1 =====
+* 0000800000001 *              DFD
+
+
+
+
+
+    ,             ,
+
+
+
+   Cambridge International AS & A Level
+
+
+
+
+
+      ¬P. 4mHuOªE]z5W
+
+      ¬KWrX¤tw^~]5
+
+      ¥e¥u¥Ue¥Eu¥U
+
+
+
+
+
+*
+1    COMPUTER SCIENCE                                                          9618/138
+4
+6      Paper 1 Theory Fundamentals                                                 May/June 2026
+8
+4                                                                             1 hour 30 minutes
+2
+0     You must answer on the question paper.
+7
+8
+*     No additional materials are needed.
+
+
+      INSTRUCTIONS
+      ●   Answer all questions.
+      ●   Use a black or dark blue pen.
+      ●   Write your name, centre number and candidate number in the boxes at the top of the page.
+      ●   Write your answer to each question in the space provided.
+      ●  Do not use an erasable pen. Do not use correction fluid or tape.
+      ●  Do not write on any bar codes.
+      ●   You may use an HB pencil for any diagrams, graphs or rough working.
+      ●   Calculators must not be used in this paper.
+
+
+
+      INFORMATION
+      ●   The total mark for this paper is 75.
+      ●   The number of marks for each question or part question is shown in brackets [  ].
+      ●  No marks will be awarded for using brand names of software packages or hardware.
+
+
+
+
+
+                              This document has 16 pages. Any blank pages are indicated.
+
+
+
+      DC (WW/CGW) 363105/2
+      © Cambridge University Press & Assessment 2026                                                   [Turn over
+
+===== p.2 =====
+* 0000800000002 *              DFD
+
+                                        2
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+1   Validation and verification can be used to protect the integrity of data.                                                                                      THIS
+    Complete the description of methods of ensuring data integrity by writing the missing terms.                IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+       ................................................................................. is a method of verification where the data is                  NOT
+                                                                                                                                     DO
+    entered by a user and then manually compared to the original data to make sure that they are
+
+    the same.
+   A verification method used during data transfer calculates a value from the data                                                                                            MARGIN
+                                                                                                                                                                                                                                                                          THIS
+    which is transferred with the data. The receiver performs the same calculation                                 IN
+
+    and compares the result with the value transferred.                                                                                                                                                                                                                                                                                                                                            WRITE
+    This method of verification is ................................................................................. .                                          NOT
+                                                                                                                                     DO
+
+    There are several methods of data validation. .................................................................................
+    check compares the data entered to a list of possible values that can be entered. If the data is                                        MARGIN
+    not one of these values it is rejected.
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+       ................................................................................. check can be used to make sure data                                               WRITE
+    entered has the correct combination of letters, numbers and symbols. For example, a code may                 NOT
+                                                                                                                                     DO
+    need to be two capital letters, one number followed by one symbol.
+
+
+
+       ................................................................................. check is used to make sure the correct
+     quantity of characters has been entered. For example, a name must be more than one character                              MARGIN
+                                                                                                                                                                                                                                                                          THIS    and less than or equal to 100 characters.
+                                                                                                                                     IN
+                                                                                                                       [5]
+                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÎĊ®Ġ´íÈõÏĪÅĊàü·þ×                                                                                           DO
+                                                                                                                                                                                  ĬËÕñÕĨøđÕöüÂãģºº­Ă
+                                                                                                                                                                                  ĥõõĕµõåµµĥµąąµąÕµÕ
+
+===== p.3 =====
+* 0000800000003 *              DFD
+
+                                               3
+
+     ,             ,MARGIN
+THIS      2    (a)  Complete the truth table for the given logic circuit.
+IN
+WRITE        X
+NOT
+DO                                                                  A
+
+
+
+         Y
+MARGIN
+THIS
+IN                                                                  B
+WRITE
+NOT        Z
+DO
+
+
+
+                                            working space             X  Y  Z                                        A     B
+MARGIN
+                0   0   0
+THIS
+IN
+                0   0   1
+WRITE
+NOT               0   1   0
+DO
+                0   1   1
+
+
+                1   0   0
+MARGIN               1   0   1
+THIS
+IN               1   1   0
+WRITE               1   1   1
+NOT
+                                                                                                                                 [2]DO
+
+
+              (b)  State two logic gates that are not in the circuit in 2(a).
+
+                             .............................................................................................................................................  [1]MARGIN
+THIS
+IN
+WRITE
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26                               [Turn overNOT
+DO                                                                                                                                                                                                                           ĬÐĊ®Ġ´íÈõÏĪÅĊàú·þ×
+                                                                                                                                                                                                                                    ĬËÖòÍĢüġäĄąć÷ěĞº½Ă
+                                                                                                                                                                                                                                    ĥõąÕõĕÅÕåĕĥąąÕĥĕåÕ
+
+===== p.4 =====
+* 0000800000004 *              DFD
+
+                                        4
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+3  An animation is a sequence of bitmap images with a sound recording played at the same time.                         THIS
+     (a) The sound is recorded with a sampling resolution of 2 bytes.                                                IN
+                                                                                                                                                                                                                                                                                                                                            WRITE         State what is meant by a sampling resolution of 2 bytes.
+                                                                                                                                                                                                       NOT
+               ...................................................................................................................................................         DO
+
+               .............................................................................................................................................  [1]
+
+
+
+     (b)   (i)  Explain how the data for the bitmapped images are encoded.                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                       ...........................................................................................................................................                  THIS
+                                                                                                                                     IN
+                       ...........................................................................................................................................                       WRITE
+                       ...........................................................................................................................................
+                                                                                                                                                                                                       NOT
+                       ...........................................................................................................................................         DO
+
+                       ...........................................................................................................................................
+                       .....................................................................................................................................  [3]                           MARGIN
+             (ii)  The bitmap images have a bit depth of 2 bytes. Each image is 2048 pixels wide by
+           1536 pixels high. One second of video contains eight individual bitmap images.                                        THIS
+                                                                                                                                     IN
+            There is no sound recording in this part of the video.                                                                                                                                   WRITE
+             Calculate an estimate for the file size of one second of the video in mebibytes (MiB).                    NOT
+          Show all of your working.
+                                                                                                                                     DO
+
+             working: .............................................................................................................................
+
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................                           MARGIN
+                                                                                                                                                                                                                                                                          THIS                       ...........................................................................................................................................
+                                                                                                                                     IN
+
+            answer ......................................................... MiB                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                       [2]
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÎĊ®Ġ´íÈõÏĪÅĊÞü·Ā×                                                                                           DO
+                                                                                                                                                                                  ĬËÖóÍĬĊĨ×þþĀÕ·ÀêµĂ
+                                                                                                                                                                                  ĥÅÕÕµĕÅõÅµĕąÅÕÅĕµÕ
+
+===== p.5 =====
+* 0000800000005 *              DFD
+
+                                               5
+
+     ,             ,MARGIN
+THIS             (c) Theinternetsoundto publicand imagescloud storage.are compressed independently before being transmitted over the
+IN
+
+                          (i)  Explain the different ways that lossless compression can be used to compress theWRITE                   images and the sound file.
+NOT
+DO                 image file ...........................................................................................................................
+
+                                     ...........................................................................................................................................
+MARGIN                                  ......................................................................................................................................................................................................................................................................................
+THIS
+IN                 sound file ...........................................................................................................................
+
+                                     ...........................................................................................................................................WRITE
+NOT                                  ...........................................................................................................................................
+DO
+                                     ...........................................................................................................................................
+                                                                                                                                 [4]
+MARGIN                       (ii)  State what is meant by a public cloud.
+                                     ...........................................................................................................................................
+THIS
+IN                                  .....................................................................................................................................  [1]
+WRITE                       (iii)  Give two benefits to the animation creator of using public cloud storage for
+NOT                    the animation.
+DO
+                  1  ........................................................................................................................................
+
+                                     ...........................................................................................................................................
+
+                  2  ........................................................................................................................................MARGIN
+THIS                                  ...........................................................................................................................................                                                                                                                                 [2]
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26                               [Turn overNOT
+DO                                                                                                                                                                                                                           ĬÐĊ®Ġ´íÈõÏĪÅĊÞú·Ā×
+                                                                                                                                                                                                                                    ĬËÕôÕĞĆĘâüóÉā¿ĜêÅĂ
+                                                                                                                                                                                                                                    ĥÅåĕõõåĕÕÅÅąÅµåÕåÕ
+
+===== p.6 =====
+* 0000800000006 *              DFD
+
+                                        6
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+4  A database needs designing for a school library.                                                                                                                                          THIS
+    The library stores data about books including the author, title, category and number of pages.              IN
+                                                                                                                                                                                                                                                                                                                                            WRITE    The library will also store data about the students and the books they have borrowed. The data
+    needs to include the student’s name and student’s class.                                                                                        NOT
+                                                                                                                                     DO
+    Books are borrowed for 14 days. A book is late if it has not been returned within the 14 days. The
+    database needs to store whether the book is late, or not late.
+
+     (a)        Create             a 3-table                        design                                      for                                   the
+                                              library database normalised to Third Normal Form (3NF).                                            MARGIN        Give             your                    table design                                     in                                 the                                      format:
+                                                                                                                                                                                                                                                                          THIS
+       TableName(Field1, Field2, Field3, …)                                                              IN
+
+      A primary key is underlined with a solid line.                                                                                                                                                                                                                                                                                                                                            WRITE
+      A foreign key is underlined with a broken line.                                                                                                    NOT
+                                                                                                                                     DO
+          table 1 .......................................................................................................................................
+
+               ...................................................................................................................................................
+
+               ...................................................................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+          table 2 .......................................................................................................................................                  THIS
+                                                                                                                                     IN
+               ...................................................................................................................................................                       WRITE
+               ...................................................................................................................................................              NOT
+                                                                                                                                     DO
+          table 3 .......................................................................................................................................
+
+               ...................................................................................................................................................
+
+               ...................................................................................................................................................                                                                                                                       [6]                           MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+     (b)  Explain the reasons why the library database should enforce referential integrity.
+                                                                                                                                                                                                                                                                                                                                            WRITE
+               ...................................................................................................................................................
+                                                                                                                                                                                                       NOT
+               ...................................................................................................................................................         DO
+
+               ...................................................................................................................................................
+               .............................................................................................................................................  [2]                           MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÒĊ®Ġ´íÈõÏĪÅĊßú¶þ×                                                                                           DO
+                                                                                                                                                                                  ĬËÖôÚĨĞĎêïĂ´ġ·ùĂµĂ
+                                                                                                                                                                                  ĥĕąĕõÕåµĕåĥąąµąĕõÕ
+
+===== p.7 =====
+* 0000800000007 *              DFD
+
+                                               7
+
+     ,             ,MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN                                            Turn over
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26                               [Turn overNOT
+DO                                                                                                                                                                                                                           ĬÔĊ®Ġ´íÈõÏĪÅĊßü¶þ×
+                                                                                                                                                                                                                                    ĬËÕóÒĢĢĞÏĉïõµ¿ÝĂÅĂ
+                                                                                                                                                                                                                                    ĥĕõÕµµÅÕąÕµąąÕĥÕĥÕ
+
+===== p.8 =====
+* 0000800000008 *              DFD
+
+                                        8
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+     (c) The             school                          is also                            creating                             a database                                                   to store                                                    data about the                                                                 departments,                                                                                  the                                                                                                          staff                                                                           and                           THIS         classes                    in the                       school.                        The database                                                        is called                                          SCHOOLDATA.                                                     The                                                                database has                                                                                           four                                                                                                 tables:
+                                                                                                                                     IN
+
+       STAFF(StaffID, FirstName, FamilyName, DepartmentID)                                                                                                                                                                                                                                                                                                                                            WRITE
+       DEPARTMENT(DepartmentID, DepartmentName, DepartmentLeader)
+                                                                                                                                                                                                       NOT
+       CLASS(ClassID, YearGroup, SubjectCode)                                                                                                                                     DO
+       SUBJECT(SubjectCode, SubjectName, DepartmentID)
+
+             (i)  The table shows some sample data for SUBJECT.
+           SubjectCode          SubjectName           DepartmentID                                                                          MARGIN
+           CS1          Computer Science IGCSE      ITCS                                                                                THIS
+                                                                                                                                     IN
+           CS2          Computer Science IAS-level  ITCS
+           MA3          Mathematics IGCSE           MTS                                                                                                        WRITE
+           ME4          Media IGCSE                 ITCS                                                            NOT
+                                                                                                                                     DO
+           The Structured Query Language (SQL) scripts to create the database and the table
+          SUBJECT are shown.
+
+          01    CREATE DATA BASE SCHOOLDATA;
+          02    CREATE TABLE SUBJECT(                                                                                                                                                                                                                      MARGIN
+          03          SubjectCode VARCHAR NONULL,                                                                                                         THIS
+                                                                                                                                     IN
+          04          SubjectName VARCHAR
+          05          DepartmentID VARCHAR,                                                                                                                                                            WRITE
+          06          PRIMARY KEY (SubjectCode),                                                                                 NOT
+          07          FOREIGN KEY (DepartmentID) REFERENCES (DepartmentID)           DO
+
+          08    );
+
+           The SQL scripts contain four errors.
+            Give the line number of each error and the corrected line.                                                                                                                                           MARGIN
+                                                                                                                                                                                                                                                                          THIS
+               error line 1 ...................                                                                                                                                     IN
+
+             corrected line .....................................................................................................................                                                                                                                                                                                                                                                                                                                                            WRITE
+               error line 2 ...................                                                                                                                                   NOT
+                                                                                                                                     DO
+             corrected line .....................................................................................................................
+
+               error line 3 ...................
+
+             corrected line .....................................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+               error line 4 ...................                                                                                                                                                                               THIS
+                                                                                                                                     IN
+             corrected line .....................................................................................................................
+                                                                                                                       [4]                      WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÒĊ®Ġ´íÈõÏĪÅĊÝú¶Ā×                                                                                           DO
+                                                                                                                                                                                  ĬËÕòÒĬĔīìćøîėģÿĒ­Ă
+                                                                                                                                                                                  ĥååÕõµÅõĥõÅąÅÕÅÕõÕ
+
+===== p.9 =====
+* 0000800000009 *              DFD
+
+                                               9
+
+     ,             ,MARGIN
+THIS                       (ii)   forWritethatandepartment.SQL script to return each department’s name and the number of subject codes
+IN
+
+                  The result needs to include a suitable field name for the number of subject codes.WRITE
+NOT                  Order the results in ascending order of department name.
+DO
+                                     ...........................................................................................................................................
+
+                                     ...........................................................................................................................................
+
+                                     ...........................................................................................................................................MARGIN
+THIS                                  ...........................................................................................................................................
+IN
+WRITE                                  ...........................................................................................................................................
+                                     ...........................................................................................................................................
+NOT
+DO                                  ...........................................................................................................................................
+
+                                     .....................................................................................................................................  [5]
+MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26                               [Turn overNOT
+DO                                                                                                                                                                                                                           ĬÔĊ®Ġ´íÈõÏĪÅĊÝü¶Ā×
+                                                                                                                                                                                                                                    ĬËÖñÚĞĐěÍñĉ»ÃěÛĒ½Ă
+                                                                                                                                                                                                                                    ĥåÕĕµÕåĕõąĕąÅµåĕĥÕ
+
+===== p.10 =====
+* 0000800000010 *              DFD
+
+                                        10
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+5   A student uses                a laptop                                 for school                                    work. The laptop contains system software including an                                    THIS    Operating            System                    (OS) and                                             utility software.
+                                                                                                                                     IN
+
+     (a)  Hardware management is one key management task that the OS performs.                                                                                                                                                                                                                                                                                                                                            WRITE
+             (i)   Identify two tasks the OS performs as part of hardware management.                                               NOT
+                                                                                                                                     DO
+           1  ........................................................................................................................................
+
+           2  ........................................................................................................................................
+                                                                                                                       [2]                           MARGIN             (ii)   Identify two other key management tasks that the OS performs.
+                                                                                                                                                                                                                                                                          THIS
+           1  ........................................................................................................................................         IN
+
+           2  ........................................................................................................................................                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                       [2]
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+     (b) A disk formatter is an example of utility software.
+
+             (i)  State the purpose of utility software in a computer.
+
+                       ...........................................................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                       .....................................................................................................................................  [1]                  THIS
+                                                                                                                                     IN
+             (ii)  Describe the purpose of a disk formatter.                                                                                                                                                                      WRITE
+                       ...........................................................................................................................................              NOT
+                                                                                                                                     DO
+                       ...........................................................................................................................................
+
+                       ...........................................................................................................................................
+
+                       .....................................................................................................................................  [2]                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS     (c) The student is writing a computer program in a high-level language.
+                                                                                                                                     IN
+
+       The student imports routines from program libraries into their program.                                                                                                                                                                                                                                                                                                                                            WRITE
+             (i)  Define the term program library.                                                                                                                    NOT
+                                                                                                                                     DO
+                       ...........................................................................................................................................
+
+                       .....................................................................................................................................  [1]
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÒĊ®Ġ´íÈõÏĪÅĊàú¸þ×                                                                                           DO
+                                                                                                                                                                                  ĬËØòÛĪĜíæĀïØûġīêÅĂ
+                                                                                                                                                                                  ĥõÅĕõµĥõÅÅÅÅÅõÅÕÅÕ
+
+===== p.11 =====
+* 0000800000011 *              DFD
+
+                                                 11
+
+     ,             ,MARGIN
+THIS                       (ii)  Describenon-Dynamicone LinkbenefitLibrary.of the student using a Dynamic Link Library (DLL) instead of a
+IN
+
+                                     ...........................................................................................................................................WRITE
+NOT                                  ...........................................................................................................................................
+DO
+                                     ...........................................................................................................................................
+
+                                     .....................................................................................................................................  [2]
+MARGIN      6    (a) Draw one or more lines to match each denary number with its equivalent unsigned binary,
+THIS              hexadecimal or Binary Coded Decimal (BCD) value(s).
+IN
+               Denary number                                Equivalent unsigned value
+WRITE
+                                                             Hexadecimal:
+NOT                                                                    121
+DO
+
+
+                                                    BCD:
+                    3120
+                                                            00010101100001010001
+MARGIN
+                                                                     Binary:
+THIS                   289                                         110000110000
+IN
+WRITE                                                             Hexadecimal:
+                    22516
+NOT                                                                57F4
+DO
+
+                                                                     Binary:
+                    15851
+                                                                   11110111101011
+MARGIN                                                    BCD:
+                                                              0011000100100000THIS
+IN
+                                                                                                                                 [4]
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26                               [Turn overNOT
+DO                                                                                                                                                                                                                           ĬÔĊ®Ġ´íÈõÏĪÅĊàü¸þ×
+                                                                                                                                                                                                                                    ĬË×ñÓĠĘýÓúĂđßę¯êµĂ
+                                                                                                                                                                                                                                    ĥõµÕµÕąĕÕµĕÅÅĕåĕÕÕ
+
+===== p.12 =====
+* 0000800000012 *              DFD
+
+                                        12
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+     (b) Complete the binary addition. Show all of your working.                                                                                                             THIS
+                                                                                                                                     IN
+          1 1 0 1 0 1 0 0 1 1 1 1
+                                                                                                                                                                                                                                                                                                                                            WRITE
+        + 1 1 1 1 1 1 0 0 1 1 1 1
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+
+
+                                                                                                                       [2]
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+     (c)  Convert the two’s complement integer 011010110001 into denary.
+                                                                                                                                                                                                                                                                          THIS
+               ...................................................................................................................................................         IN
+               .............................................................................................................................................  [1]                      WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+     (d)  Tick (3) one box to identify the smallest integer that can be represented by a 16-bit two’s
+        complement integer.
+
+              0000000000000000
+                1111111111111111                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS                0111111111111110
+                                                                                                                                     IN
+
+              1000000000000000                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                       [1]
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÒĊ®Ġ´íÈõÏĪÅĊÞú¸Ā×                                                                                           DO
+                                                                                                                                                                                  ĬË×ôÓĦĦČèøĉĚýµčº½Ă
+                                                                                                                                                                                  ĥÅĥÕõÕąµµĕĥÅąĕąĕÅÕ
+
+===== p.13 =====
+* 0000800000013 *              DFD
+
+                                               13
+
+     ,             ,MARGIN
+THIS      7  A program is written in assembly language.
+IN             (a)  Complete the table by writing the name of each mode of addressing.
+WRITE
+               mode of addressing                           description
+NOT
+DO
+                                      The operand is an address where the data is stored.
+
+
+
+                                      The operand is an address that stores the address where
+                                               the data is stored.MARGIN
+THIS
+IN                                     The operand is an address. The address where the data is
+                                               stored is calculated by adding the operand to the content of
+                                               the index register.WRITE
+NOT
+DO                                     The operand is the data to be used.
+
+
+                                                                                                                                 [4]
+MARGIN            (b)  Explain how bit manipulation can be used to monitor or control a device.
+THIS
+IN                          ...................................................................................................................................................
+
+                             ...................................................................................................................................................WRITE
+NOT                          ...................................................................................................................................................
+DO
+                             ...................................................................................................................................................
+
+                             ...................................................................................................................................................
+
+                             .............................................................................................................................................  [3]MARGIN
+THIS
+IN             (c)  Identify one similarity and one difference between a right logical shift and a right
+WRITE                 arithmetic shift.
+NOT                   similarity ....................................................................................................................................
+DO
+                             ...................................................................................................................................................
+
+                  difference ..................................................................................................................................
+
+                             ...................................................................................................................................................MARGIN                                                                                                                               [2]
+THIS
+IN
+WRITE
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26                               [Turn overNOT
+DO                                                                                                                                                                                                                           ĬÔĊ®Ġ´íÈõÏĪÅĊÞü¸Ā×
+                                                                                                                                                                                                                                    ĬËØóÛĤĪüÑĂøÏÙ½Éº­Ă
+                                                                                                                                                                                                                                    ĥÅĕĕµµĥÕåĥµÅąõĥÕÕÕ
+
+===== p.14 =====
+* 0000800000014 *              DFD
+
+                                        14
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+8  A computer is used to record sound.                                                                                                                                                                      THIS
+     (a) The computer has Programmable Read Only Memory (PROM).                                             IN
+                                                                                                                                                                                                                                                                                                                                            WRITE        Complete the table by naming and describing two other types of ROM.
+                                                                                                                                                                                                       NOT
+             type of ROM                              description                                           DO
+
+
+                                                        ........................................................................................................
+
+                                                        ........................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                        ........................................................................................................                     THIS
+                                                                                                                                     IN
+                                                        ........................................................................................................                          WRITE
+                                                        ........................................................................................................                NOT
+                                                                                                                                     DO
+                                                        ........................................................................................................
+
+                                                        ........................................................................................................
+
+                                                        ........................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                       [4]
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+
+     (b) The sound is recorded using a microphone.                                                                                                                                                                                                                                                                                                                                            WRITE
+        Describe the principal operation of a microphone.                                                                                             NOT
+                                                                                                                                     DO
+               ...................................................................................................................................................
+
+               ...................................................................................................................................................
+
+               ...................................................................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+               ...................................................................................................................................................                  THIS
+                                                                                                                                     IN
+               ...................................................................................................................................................
+                                                                                                                                                                                                                                                                                                                                            WRITE
+               .............................................................................................................................................  [3]
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÎĊ®Ġ´íÈõÏĪÅĊÝûµĂ×                                                                                           DO
+                                                                                                                                                                                  ĬË×ñÚĞĕĄãĈóôõĘ½ĊµĂ
+                                                                                                                                                                                  ĥĥĕÕõÕåõÅõµąÅµÅĕąÕ
+
+===== p.15 =====
+* 0000800000015 *              DFD
+
+                                               15
+
+     ,             ,MARGIN
+THIS             (c)  dataThe computerto a bufferoutputsbefore thethe soundspeakersthroughoutputexternalthe sound.speakers. The computer transfers the
+IN
+
+                Describe the purpose of the buffer.WRITE
+NOT                          ...................................................................................................................................................
+DO
+                             ...................................................................................................................................................
+
+                             ...................................................................................................................................................
+
+                             ...................................................................................................................................................MARGIN
+THIS                          ...................................................................................................................................................
+IN
+WRITE                          .............................................................................................................................................  [3]
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+NOT
+DO
+
+MARGIN
+THIS
+IN
+WRITE
+
+       © Cambridge University Press & Assessment 2026          9618/13/M/J/26NOT
+DO                                                                                                                                                                                                                           ĬÐĊ®Ġ´íÈõÏĪÅĊÝùµĂ×
+                                                                                                                                                                                                                                    ĬËØòÒĬęôÖòþµáĠęĊÅĂ
+                                                                                                                                                                                                                                    ĥĥĥĕµµÅĕÕąĥąÅÕåÕĕÕ
+
+===== p.16 =====
+* 0000800000016 *              DFD
+
+                                        16
+
+ ,             ,                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                            BLANK PAGE                                                                                                                            THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+                                                                                                                                                                                                                                                                          THIS
+                                                                                                                                     IN
+                                                                                                                                                                                                                                                                                                                                            WRITE
+                                                                                                                                                                                                       NOT
+                                                                                                                                     DO
+
+
+
+
+
+Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every
+reasonable effort has been made by the publisher (Cambridge University Press & Assessment) to trace copyright holders, but if any items requiring clearance
+have unwittingly been included, the publisher will be pleased to make amends at the earliest possible opportunity.                                                                                                                                                                                                                                                                                                                                                                                                               MARGIN
+To avoid the issue of disclosure of answer-related information to candidates,  all copyright acknowledgements are reproduced online in our Copyright
+Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download at www.cambridgeinternational.org after the live                  THIS
+examination series.                                                                                                                      IN
+
+Cambridge International Education is the name of our awarding body and a part of Cambridge University Press & Assessment, which is a department of the
+University of Cambridge.                                                                                                                                                                                                                                                                                                                                            WRITE
+© Cambridge University Press & Assessment 2026          9618/13/M/J/26                                                                                                NOT
+                                                                                                                                                                                  ĬÎĊ®Ġ´íÈõÏĪÅĊßûµĄ×                                                                                           DO
+                                                                                                                                                                                  ĬËØóÒĢīõáðą®ăÄ»Ě­Ă
+                                                                                                                                                                                  ĥÕµĕõµÅµµåĕąąÕąÕąÕ

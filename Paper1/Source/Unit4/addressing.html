@@ -1,0 +1,8 @@
+<figure class="paths">
+<figcaption>IX = 2　<span>据 w25·12 Q3(b) 的内存表演算 · 非 MS 原文</span></figcaption>
+<div class="memline"><span>地址</span><b>98</b><b>99</b><b>100</b><b>101</b><b>102</b></div>
+<div class="memline vals"><span>内容</span><b>8</b><b>16</b><b>3</b><b>98</b><b>32</b></div>
+<div class="pathrow"><code>LDM #98</code><span>立即数 98</span><b>ACC ← 98</b></div>
+<div class="pathrow"><code>LDI 101</code><span>M[101] = 98 &nbsp; → &nbsp; M[98] = 8</span><b>ACC ← 8</b></div>
+<div class="pathrow"><code>LDX 100</code><span>100 + 2 = 102 &nbsp; → &nbsp; M[102] = 32</span><b>ACC ← 32</b></div>
+</figure>

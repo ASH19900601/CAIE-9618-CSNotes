@@ -1,0 +1,312 @@
+# 7.1a|Ethics and codes of conduct|职业伦理与行为准则|主记
+- **Ethics** is a set of moral principles.|o43
++ These principles guide behaviour and decision-making.|o43
+- They can reflect philosophical or religious beliefs.|o43
+= Showing respect and consideration for colleagues is one example.|o43
+## Code of conduct · 为什么要制定行为准则
+- State what counts as good professional practice.|752
+- Make employees aware of the standards expected of them.|752
++ Explain the consequences of their actions.|752
+- Give clear rules for dealing with particular situations.|752
+- Create a safe and respectful professional workplace.|752
+- Protect the organisation’s reputation and maintain public trust.|752
+## Responsibilities · 先确定对谁负责
+? 748|同事与公众各最多 2 分
+@ Colleagues 同事§The public 公众
+: Treat colleagues fairly and avoid discrimination. [[748]]§Protect public health, safety and welfare. [[748]]
+: Accept or give constructive criticism so technical work improves. [[748]]§Avoid putting anyone at risk. [[748]]
+: Credit contributions so colleagues feel valued and respected. [[748]]§Make honest claims about software to maintain public trust. [[748]]
+: Help and train colleagues. [[748]]§Keep the public’s data secure. [[748]]
+! 题目问行为及其意义，每边选一组完整解释。不要把两组都写给同事。|748
+? 743|主管 Aisha 为什么要公平对待团队
+= Team members feel valued and cooperate more effectively. They can contribute their best work and deliver a better product for the client.|743|4 项取 2
+# 7.1a|Professional ethical bodies|加入职业团体的意义|主记
+& 考纲第 25 页举 BCS 和 IEEE 为例。答题时从成员得到什么、别人因此知道什么来展开。
+## Benefits of membership · 有什么帮助
+- **Written ethical guidelines** give the programmer a standard to follow.|744 747 749
++ Clients and staff know which standards are being applied.|744 747 749
++ The programmer can refer to guidance when deciding how to act.|744 747 749
+- **Entry requirements** may include a professional examination.|744 747 749
++ Membership gives recognition to the programmer’s skills and knowledge.|744 747 749
++ Clients can have confidence in the member’s competence and reputation.|744 747 749
+- **Help and support** are available.|744 747 749
++ For example, the member can obtain legal advice.|744 747 749
+- **Training courses** are offered.|744 747 749
++ Members can develop skills and keep them up to date.|744 747 749
+^ 744|准则、标准、能力认可、支持、培训等，至少 4 点
+^ 747|4 组都有展开，至少 5 点
+^ 749|4 组可选，每组另有理由
+## Consequences of not joining · 反问单独按原卷选点
+- **Less access to legal advice** when facing a claim.|750
+- **Fewer professional contacts** may mean missing job opportunities.|750
+- **Less access to training**.|750
+- **Less ethical guidance** and fewer people to consult about difficult decisions.|750
++ An inappropriate decision could lead to legal proceedings.|750
+^ 750|法律、联系、培训、准则，4 类可写
+! 社交机会和错过工作来自未加入这道题。若反写成加入的好处，前三份 MS 没有单列，优先使用上框。|750
+# 7.1a|Handling problems at work|面对不熟悉的工具和未上报的错误|应用
+? 745|可说明现状，再给改进办法
+- Tell the manager honestly that the IDE is unfamiliar.|745
++ Explain how the necessary skills will be acquired.|745
+- Request training or ask to attend a course.|745
+- Ask for a mentor or observe an experienced colleague.|745
+- Research how to use the IDE independently.|745
+- Practise before starting the assigned work.|745
+? 746|说明利益受损的对象及原因，最多 2 分
+@ Interest affected 受影响的一方§Why concealing the error is unethical 为什么隐瞒有害
+: Product 产品§The unreported fault could cause the product to fail.|746
+: Client 客户§The client is let down if the delivered product does not work.|746
+: Company 公司§A fault left uncorrected now may cause further problems later.|746
+: Profession 行业§Hiding errors falls short of the behaviour expected of the profession.|746
+? o123|以零售客户为对象，任三点
+- Keep the client’s personal data private.|o123
+- Involve the client in development and communicate with them.|o123
+- Deliver a solution that meets the agreed requirements.|o123
+- Keep to the agreed schedule and budget.|o123
+- Report problems and delays promptly.|o123
+> “He should act ethically” 没有交代具体行为。把责任落到向谁报告、报告什么、隐瞒会有什么后果。
+# 7.1a|Justifying an ethical decision|判断题怎样写出理由|应用
+? o57|两种立场均可，按理由给分，最多 2 分
+@ Ethical 支持以团队名义提交§Unethical 反对省去个人署名
+: The author contributed as a team member. [[o57]]§The person who originated the idea should be identified. [[o57]]
+: Credit can therefore go to the whole team. [[o57]]§Omitting their name deprives them of recognition. [[o57]]
+: Maria is not making a false claim about the team’s work. [[o57]]§Maria has failed to support the individual contributor. [[o57]]
+? o107|车辆安全系统测试不足，在公开论坛讨论，按理由给分
+@ Ethical 维护公共安全§Unethical 保密与汇报渠道
+: Raising the concern may be in the public interest. [[o107]]§A public discussion can breach company confidentiality. [[o107]]
+: A safety-critical system needs full testing. [[o107]]§The developer owes a duty to the company. [[o107]]
+: Thorough testing can prevent loss of life. [[o107]]§The concern should have been raised internally. [[o107]]
+! 两道旧题均可结合具体情境引用 IEEE 标准。选择一个立场，解释相应理由。|o57 o107
+? 751|学校网络，已排除传播恶意软件
+- Respect other people’s privacy.|751
+- Avoid inappropriate use of social media and cyberbullying.|751
+- Do not copy someone else’s work.|751
+- Follow the school’s network access rules.|751
+- Use the network only for legitimate activities.|751
+- Do not access other people’s computers without permission.|751
+# 7.1b|Copyright and software licences|权利归属与许可条款|主记
+## Copyright · 作品受到什么保护
+- **Copyright** gives its holder legal rights over their intellectual property.|753 763 767
+- It protects a work against unauthorised reproduction.|753
+- It allows the holder to seek legal redress if the work is copied unlawfully.|753 758 763
+- It gives the author recognition of ownership.|763
+- It can restrict competition from unauthorised copies.|763
+= 对 Anya 扫描图片的题，说明知识产权归属，再说明未经许可的复制受限制。|753
+## Software licence · 使用者获准做什么
+- A **software licence** is a legal agreement defining the user’s rights and conditions of use.|767
+- A commercial licence may limit how many installations are allowed.|765
+? 767|一行一个定义，各 1 分
+@ Term 术语§Key distinction 区分各行
+: Copyright 版权§The holder has legal rights over the work.|767
+: Open Source 开源§Users may copy, distribute and adapt the software under the licence.|767
+: Shareware 共享软件§An initial trial or limited version may be followed by payment or registration.|767
+: Software licence 软件许可§It sets out the permitted uses and conditions.|767
+~ w22·13、s23·13 的部分选项将 enables the program to be copyrighted 列为好处。|757 758
+& 软件可以享有自动版权保护。开放源码也能受版权保护。答许可理由时先写具体条款、收费或对未授权复制的限制。{{WIPO}}
+# 7.1b|Which licence fits?|四种许可的识别与勾选|理解
+? 754|按列给分，一整列全部正确得 1 分
+@ Feature 特征§Free Software Foundation§Open Source Initiative§Shareware§Commercial Software
+: Edit source 修改源码§✓§✓§—§—
+: Always pay first 先付款§—§—§—§✓
+: Redistribute 再分发§✓§✓§✓§—
+: Always a trial 保证试用§—§—§✓§—
+! 只在本卷表格里按上表勾选。容易漏的是 shareware 也勾 redistribute。这一列同时要勾 trial。|754
+## Identify a licence · 先找最能区分的条件
+- **Shareware** has a trial period or limited functionality before the user may have to pay.|754 764 767 770
+- **Commercial software** here is bought for a fee and the user cannot access the source code.|754 764 765 770
+- **Open Source Initiative** licences allow users to obtain, adapt and redistribute the code under the licence terms.|754 755 762 764 767 769 770
+- **Free Software Foundation** is the other label used for software that users can study, modify and share.|754 755 762 764 768 769 770
++ Free software need not be free of charge.|768
+~ w25·12 另列 free of restrictions。实际作答写清用户可以修改和分享代码，以及软件未必免费。|768
+= w24·13 自上而下是 **Commercial → Shareware → Open Source / Free Software**。s26·11 前两行顺序相反。|764 770
+! s26·11 最后一行拒绝 freeware 和 copyleft。s22·11、w25·13 要两种，就分别写 Open Source Initiative 与 Free Software Foundation。|770 755 769
+& FSF 和 OSI 是组织名，表格沿用卷面写法。现实许可允许的收费、再分发条件要依具体条款判断。{{OSI}}
+# 7.1b|Open source and free software|可修改和可收费怎样兼容|应用
+## Developer’s reasons · 开放源代码的用途
+- Users can customise the program to suit their needs.|756 762 764 768
+- Users can identify, report and correct faults.|756
+- Users can add features.|756 768
+- Developers can collaborate on the code.|756
+^ 756|定制、纠错、加功能、协作，4 选 2
+? 762|许可 1 分，解释最多 2 分
+- Choose **Open Source Initiative** or **Free Software Foundation**.|762
+- The business can examine the source code.|762
++ It can then adapt the software to its own requirements.|762
+- The developer can still charge for the software and its updates.|762
+! 源码开放与免费是两件事。w25·12 直接把 not necessarily free of charge 列为一点。|768
+## Consequences in context · 改动带来的具体后果
+? 766|商品标签翻译和朗读，逐点最多 3 分
+- Access to the source allows someone to change the program.|766
+- A change could cause incorrect output.|766
+- A shopper might then buy the wrong product.|766
+- A missed allergen warning could have serious consequences.|766
+> 从题设中的翻译、朗读和选购推到具体影响。不能只写 open source is unsafe。
+# 7.1b|Commercial licences|区分出售软件与采购软件|主记
+## Seller · 开发者和许可特点
+- **Charge a fee** for the software to earn income.|757 758 761 765
+- Keep the source code private and retain control of changes.|757 758 764 765 770
+- Restrict unauthorised copying or sharing.|757 758 765
+- Enforce the developer’s intellectual property rights against illegal resale.|758 765
+- Limit use, for example the number of installations.|765
+- Provide maintenance such as updates and bug fixes.|765
+^ 757|收费、限制擅改、限制复制，共 3 点
+^ 761|收费、支持、经过测试，MS 共 3 点
+## Buyer · 公司和顾客能得到什么
+- **Technical support or training** helps users solve problems.|761 o95 o122
+- **Thorough testing** can mean fewer faults.|761 o95 o122
+- **User groups** can help with common questions.|o122
+- A future **upgrade path** may be available at low cost.|o122
+- The supplier can release **patches** for automatic download.|o122
+- Customers may have a remedy if the game fails to work.|o95
+~ The software may be compatible with other commercial products. 另有旧题提到恶意软件风险较低，不能单靠许可类别推断安全性。|o122 o95
+^ o122|支持、测试、社群、升级、补丁，共 5 点
+^ o95|支持、故障少、补救，3 选 1
+! w24·11 没限定只从开发者角度，MS 接受付费、支持、测试。旧题明确问顾客或公司时，不能写开发者可以赚钱。|761 o95 o122
+# 7.1b|Shareware and selling a game|先试用再购买|应用
+## User · 试用者
+- Try the program to see if it meets the user’s requirements.|760 o96
++ There is no initial charge. Users need not pay if it is unsuitable.|760 o96
+## Developer · 发行者
+- A free trial encourages more people to try the software.|758 759
+- Users can provide feedback that helps improve it.|759 760
+- Testing on different computer configurations can reveal bugs.|759
+- Recommendations from trial users may attract more customers.|760
+- Users who find the product useful may pay for the full version, generating income.|758 759
+- The developer can retain control over changes and protect intellectual property.|758 759
+^ 759|试用人数、反馈、不同配置找错、购买收入等，至少 4 点
+^ 760|先试、首期免费、口碑、反馈，共 4 点
+^ o96|试是否适用＋不适用免付款，恰好 2 分
+? 758|合适许可 1 分，配套理由最多 3 分
+@ Commercial 商业许可§Shareware 试用后付费
+: Charge for the game to earn income. [[758]]§A free trial lets more people experience the game. [[758]]
+: Restrict unauthorised changes and retain control. [[758]]§More players may then buy the full version, providing income. [[758]]
+: Take legal action against illegal copying or resale. [[758]]§Restrict unauthorised modification and retain control. [[758]]
+! 选一列完整论证。该题还列版权保护，详见版权卡灰框。按任一列都能写出 3 个直接理由，别混合两种许可的收费时机。|758
+# 7.1c|Artificial intelligence in use|先说应用，再解释如何决策|理解
+? 772|应用 1 分，匹配说明最多 2 分
+@ Application 应用§What the system detects or models 输入§What it does next 响应
+: Self-driving car 自动驾驶§Locate the car on the road and in traffic.§Follow a route, avoid a collision or park automatically.|772
+: Police image search 人像识别§Use image recognition to analyse a picture.§Identify features that may match a wanted person.|772
+: Voice interface 语音接口§Use speech recognition to identify spoken words.§Adapt to regional accents.|772
+: Language interface 语言理解§Apply natural language processing to a sentence.§Determine the intended meaning.|772
+: Game character 游戏角色§Model a character’s behaviour.§React to a player’s movements.|772
+## Board game · 怎样从以往结果改进下一步
+? 771|每个相关得分意思 1 分，最多 3 分
+- Store rules, past moves or a decision-making algorithm.|771
+- Train by playing many games.|771
+- Look ahead at possible moves.|771
+- Analyse patterns in previous choices.|771
+- Choose the move most likely to succeed.|771
+- Record whether a choice produced a good or bad result.|771
++ Use the results to change future decisions and learn from mistakes.|771
+> 这道题要说明如何选下一步。只写 AI learns 或重复游戏规则，没说明利用了哪些信息。
+# 7.1c|Face and person recognition|对焦、跟踪、认证与账户匹配|理解
+> 四题都涉及图像。先问到底要找一张脸、跟踪一个人，还是把这个人与某个账户匹配。最后的动作决定答案怎么收尾。
+## Camera focus · 找到脸的位置
+- Use **image recognition** to scan the scene in real time.|777
+- Examine the pixels of one frame at a time.|777|逐帧和像素分析分列
+- Store a pattern for a face and look for a close match.|777|2 个意思
+- Identify whether a face is present.|777
+- Focus the camera on the matching region.|777
+## Video surveillance · 接续录像
+- Use image recognition to check each frame for features of a person.|775|识别技术和逐帧匹配
+- Start recording to secondary storage when a person is detected.|775
+- Work out the direction of movement to decide how to move the camera.|775
+- Select the next cameras to start recording from that direction.|775
+## Bank authentication · 特征和概率
+- Train an image recognition system to identify facial features.|778
++ Use a large collection of images for training.|778
+- Capture an image of the customer’s face.|778
+- Analyse the image for these features.|778
+- Estimate the probability of a match.|778
+## Account matching · 找到具体顾客
+? 781|无人结账商店，每点 1 分，最多 4 分
+- Measure the distances between a customer’s facial features.|781
+- Store these measurements with the customer’s account.|781
+- Capture an image using the shop’s digital camera.|781
+- Use facial recognition to locate a face by analysing pixel patterns.|781
+- Calculate the distances and compare them with stored measurements to find the account.|781
+! 银行题可写样本训练和概率，商店题要回答怎样关联到账户。只写识别到一张脸不能交代匹配。|778 781
+# 7.1c|OCR, translation and speech|看见文字、读出内容|应用
+? 780|车牌识别，找区域与读字符分开说明
+- Use **image recognition**.|780
+- Store the pixels of each camera image.|780
+- Locate the registration plate using its expected shape, size or colour.|780
+- Apply **optical character recognition (OCR)**.|780
+- Analyse the pixels inside the selected region.|780
+- Match the patterns to expected letters and digits.|780
+? 782|识别、翻译和朗读，合计最多 4 分
+- Use OCR to locate characters within the photograph.|782|技术及定位可分写
+- Convert the pixel patterns into individual characters.|782
+- Apply natural language processing to combine characters into words.|782|技术及组词可分写
+- Match words against entries in the original language.|782
+- Predict missing text from the words already recognised.|782
+- Match to a target-language database to translate the words.|782
+- Use **text-to-speech** to generate the audio waveforms for the translated words.|782|技术及生成波形可分写
+## Social benefits · 受益者与实际帮助
+- A visually impaired shopper can identify which product to buy.|783
+- A shopper unfamiliar with the language can understand the label.|783
+- Spoken output can help people with reading or learning difficulties.|783
+^ 783|视力、语言、阅读困难，3 选 2
+> 相机给的是像素。先定位，再读字符。要求翻译和朗读时，答案还要从字符走到单词，再从单词走到语音。
+# 7.1c|From speech to action|从声音得到命令和动作|理解
+> 先判断输入是语音还是文字。语音识别把声音转为词，语言处理负责理解，最后才是程序要执行的动作。
+## Speech recognition · 从声音识别词语
+- Use **speech recognition** to detect that a person is speaking.|776 779|s24·13 技术和检测分列
+- Record and analyse the sound.|779
+- Identify spoken words or key phrases.|776
+- Compare the recording with stored words or sound patterns.|776 779
+- Choose the word or phrase that is most likely to match.|776 779
+## Language processing · 语义与指令
+- Use **natural language processing**.|772 779
+- Combine words and compare them with known sentences.|779
+- Select the most likely command.|776
+- Carry out the action associated with the matching sentence.|779
+? 776|把用户语音变成命令，最多 3 分
+= Speech recognition identifies key phrases, matches them to stored entries and produces the most likely command.|776
+? 779|顾客口述订单，最多 3 分
+= Analyse the customer’s speech, identify likely words and match their combination to a known request. The robot performs the associated ordering action.|779
+& 语音输入的方向与朗读标签相反。读出译文要用 text-to-speech，顾客口述订单用 speech recognition。
+# 7.1c|Social and economic effects|机场和汽车修理厂的题怎样区分|应用
+? 773|社会影响，最多 2 分
+- **Incorrect recognition** can lead to mistakes.|773
++ A legitimate passenger may be denied access.|773
+- People may object to storage of personal data on privacy grounds.|773
+- Boarding can be quicker.|773
+- People may feel safer if crime is reduced.|773|安全感与犯罪减少可分写
+- The system may help identify offenders.|773
+? 774|一个经济影响和对应解释各 1 分
+- **Reduce costs**.|774
++ Diagnosing faults takes less time.|774
+- **Increase profits**.|774
++ Technicians can spend more time on repairs and complete more jobs per day.|774
+- **Attract customers**.|774
++ The garage may pass savings on through lower prices.|774
+- **Reduce profit margins**.|774
++ Buying, maintaining and updating the diagnostic system can be costly.|774
+^ 774|4 组经济影响中选 1 组展开
+## Environmental impact · 考纲要求，未找到对应直接设问
+& 2027–2029 考纲第 25 页还要求讨论环境影响。以下是推理示例，未计入上面两道题的给分点。{{SYL}}
+> AI servers and their cooling equipment use electricity. If extra demand is met by fossil fuels, associated emissions can rise. 写出计算需求、用电和排放之间的条件。{{IEA}}
+# 7.1c|AI in education|作业与持续监测的不同影响|应用
+? 784|描述两个社会影响，按独立意思累计至 4 分
+## Homework · 两个社会影响要各自展开
+- **Reasoning skills**. Taking shortcuts may reduce practice in solving problems.|784
+- **Collaboration**. Heavy reliance on AI can reduce teamwork and face-to-face communication.|784
+- **Digital divide**. Students without access to the technology miss out on support.|784
+- **Misinformation**. Incorrect answers can lead students to learn false information.|784
+- **Wellbeing**. More screen time and isolation can contribute to loneliness or anxiety.|784
+- **Achievement**. Extra support may help struggling students do better.|784
+- **Confidence**. Working at a suitable pace can raise self-esteem.|784
+- AI-generated homework can raise questions about intellectual property and ethical use.|784
+- Schools may have to redesign courses or assessments.|784
+! 题干要两项，分别交代学生的行为和结果。该 MS 逐点给分，没有规定正反各一。写两个未展开的标题不够稳。|784
+? 785|选一种伦理影响，展开到 2 分
+## Classroom monitoring · 监测谁、怎样影响他
+- **Personalised learning**. Detect struggling students and adapt lessons to them.|785
+- **Early intervention**. Identify students needing extra support sooner.|785
+- **Learning patterns**. Teachers and students can spot difficulties and identify better times to learn.|785
+- **Privacy**. Constant observation can make students or teachers uncomfortable.|785
++ They may object to data about their activities being shared with others.|785
+- **Mental health**. Continuous pressure can cause stress and anxiety.|785
+> 写 privacy 一项就接着讲持续监测或第三方获得数据。另起一句“学习更好”没有解释前面的隐私问题。

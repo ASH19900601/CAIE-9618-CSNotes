@@ -1,0 +1,533 @@
+QP2
+1 (a) Tick (3) one box to identify the correct definition of a pixel in a bitmap image.
+a colour in an image
+a row of consecutive identical colours in an image
+the binary code for one colour in an image
+the smallest element of an image that can be one colour
+[1]
+(b) Describe the difference between the terms image resolution and screen resolution.
+___ [2]
+(c) Two items in a bitmap image file header are the resolution and colour depth.
+Identify one other item included in the file header of a bitmap image.
+___ [1]
+QP3
+(d) The following bitmap image is created. Each letter represents a colour: R is red, W is white,
+B is blue.
+R R W W W W
+B B R R W W
+W W W R R R
+W W W W R R
+W W R R R R
+R R R R R B
+B B B B B B
+(i) Identify the smallest bit depth that can be used for the image shown.
+___ [1]
+(ii) Explain how the image shown can be compressed using lossless compression.
+___ [3]
+QP4
+2 Personal data is entered into a computer using a keyboard. The data is validated and verified
+during data entry.
+(a) Describe two methods of data verification that can be used during data entry.
+1 ___
+2 ___
+[4]
+(b) The personal data includes the date of birth, for example 05/07/2010.
+Complete the table by identifying two methods of validation that can be used on the date
+of birth.
+State how each validation method will be used for the date of birth.
+data validation method use
+[3]
+QP5
+(c) The data needs to be kept secure whilst on the computer.
+(i) A virus is a threat to data.
+Complete the table by describing what is meant by a virus.
+Identify and describe one method to restrict the risk posed by a virus.
+___ virus description
+method to
+restrict risk ___
+___ description
+of method to ___ restrict risk
+[3]
+(ii) A hacker is another threat to data.
+Complete the table by describing what is meant by a hacker.
+Identify and describe one method to restrict the risk posed by a hacker.
+hacker ___
+description
+method to
+restrict risk ___
+___ description
+of method to ___ restrict risk
+[3]
+QP6
+3 A computer game developer stores data about a computer game in a database. The database
+has three entities:
+• the users, who are called players
+• the characters that users can create
+• the groups that users can create and allow characters to join.
+(a) Describe the relationships between the three entities.
+___ [2]
+(b) The database is created with four tables:
+PLAYER(PlayerID, PlayerName, DateJoined)
+CHARACTER(CharacterID, CharacterName, DateCreated, Level,
+NumberOfPoints, PlayerID)
+GROUP(GroupID, GroupName, Category)
+CHARACTER_GROUP(CharacterGroupID, CharacterID, GroupID,
+DateJoinedGroup)
+Sample data for the table CHARACTER is given:
+CharacterID CharacterName DateCreated Level NumberOfPoints PlayerID
+00123 Crystal 05/05/2025 5 35687 85AD
+00124 Diamond 06/06/2025 4 21055 69CD
+00125 Ruby 07/10/2025 1 1002 85AD
+QP7
+(i) The given Structured Query Language (SQL) script is written to define the
+table CHARACTER.
+01 CREATE TABLE CHARACTER(
+02 CharacterID INT,
+03 CharacterName VARCHAR,
+04 DateCreated DATE,
+05 TheLevel INT,
+06 NumberOfPoints INT,
+07 PlayerID VARCHAR,
+08 PRIMARY KEY CharacterID,
+09 FOREIGN KEY(PlayerID)
+10 );
+The SQL script contains four errors.
+Give the line number of each error and the corrected line.
+error line 1 ___
+corrected line ___
+error line 2 ___
+corrected line ___
+error line 3 ___
+corrected line ___
+error line 4 ___
+corrected line ___
+[4]
+(ii) Write an SQL script to return each player’s name and the number of characters each
+player has created.
+The result needs to include a suitable field name for the number of characters.
+Order the results in descending order of player ID.
+___ [5]
+QP8
+(c) Complete the description of database key terms by writing the missing words.
+The ___ stores data about the data in the database. The table
+names, field names and relationships will be stored. Two other examples of data that will be
+stored are ___ and ___ .
+When designing a database, the ___ schema is the design
+of the database tables, fields and relationships independent of any Database Management
+System (DBMS).
+A DBMS provides security features to protect the data. ___
+are used to give user accounts permission to read data, some to read and write data and
+others may be unable to read the data.
+When creating a database, a ___ provides tools to create
+visual components for example forms and reports.
+[5]
+QP9
+4 A sound file has a sampling rate of 44.1 kHz.
+(a) Describe what is meant by a sampling rate of 44.1 kHz.
+___ [1]
+(b) A student creates a recording of a sound with a sampling resolution of 2 bytes.
+The student creates a second recording of the same sound but with a sampling resolution of
+8 bits.
+Explain how the two sound recordings and the two sound files will be affected by the
+different sampling resolutions.
+___ [3]
+QP10
+5 (a) Complete the table by calculating the missing values.
+denary unsigned binary hexadecimal Binary Coded Decimal (BCD)
+160 10100000 A0
+100100001 121 001010001001
+2486 9B6 0010010010000110
+35123 1000100100110011 00110101000100100011
+[4]
+working space ___
+(b) Complete the table by writing the answer to each statement.
+statement answer
+The smallest 12-bit two’s complement binary number
+The denary value represented by the 8-bit unsigned
+binary number 01100010 after a logical right shift of
+2 places has been applied.
+The binary value after a cyclic left shift of 4 places
+has been applied to the binary number 10010101
+[3]
+QP11
+6 A health monitor attaches to a person’s arm and measures key health information, for example
+heart rate. The monitor transmits data to the user’s smartphone. The results are analysed by the
+phone, which displays information to the user about their health.
+(a) Explain the reasons why the health monitor is an example of an embedded system.
+___ [3]
+(b) Tick (3) one box to identify if the health monitor is an example of a monitoring system or a
+control system.
+system tick (3)
+monitoring
+control
+Justify your choice.
+___ [2]
+(c) The health monitor contains Random Access Memory (RAM) and Read Only Memory (ROM).
+Describe two differences between RAM and ROM.
+1 ___
+2 ___
+[2]
+QP12
+(d) The data from the health monitor is transmitted to the smartphone and stored in the cloud.
+Discuss the benefits and drawbacks of storing the data from the health monitor in the cloud.
+___ [4]
+7 A student is writing a computer program for a school project.
+(a) The student uses a computer that comes with an Operating System (OS) and
+utility software.
+(i) Identify two tasks the OS performs as part of process management.
+1 ___
+2 ___
+[2]
+(ii) Identify two tasks the OS performs as part of memory management.
+1 ___
+2 ___
+[2]
+QP13
+(iii) Explain the reasons why defragmentation software improves the performance of
+a computer.
+___ [3]
+(b) The student is using an Integrated Development Environment (IDE).
+(i) Explain how the student can use debugging tools in the IDE.
+___ [4]
+(ii) The high-level language the student is using can be partially compiled and
+partially interpreted.
+Explain the reasons why some high-level languages are partially compiled and
+partially interpreted.
+___ [2]
+QP14
+8 (a) Complete the truth table for the given logic circuit.
+X
+A
+Y
+B
+Z
+working space X Y Z A B
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[2]
+QP15
+(b) Write the logic statement for the given truth table.
+input output
+A B C P
+0 0 0 1
+0 0 1 1
+0 1 0 0
+0 1 1 0
+1 0 0 0
+1 0 1 0
+1 1 0 1
+1 1 1 1
+P = ___ [1]
+QP16
+
+
+MS5
+1(a) 1 mark for a correct tick 1 Correct answer only
+• The smallest element of an image that can be one colour
+1(b) 1 mark for each correct answer 2 Accept horizontal and/or vertical for wide
+and/or high
+• Image resolution is the number of pixels wide by pixels high that form the
+image and screen resolution is the number of pixels wide by pixels high Just number of pixels for either or both is
+that can be displayed on a screen. NE
+• If screen resolution is not as high as image resolution the quality of the Do not accept bits or characters for pixels
+image is worsened. // Image resolution can be changed, but screen
+resolution has a physical limit
+1(c) 1 mark for a correct answer 1 Mark the first answer given
+For example: Do not accept resolution or colour depth,
+• File size they are given in the question
+• File type
+• Dimensions of the image // image size Do not accept a description of a file
+• Compression type header or metadata
+• Data offset – bytes from the beginning of the file to the actual pixel data
+Accept height and/or width for dimensions
+BOD
+1(d)(i) 1 mark for: 1 Correct answer only
+• Two // 2
+MS6
+1(d)(ii) 1 mark for each correct point to max 2 3 Take care that the answers are
+compressing pixels not anything else
+• Run Length Encoding (RLE) can be used
+• A series of consecutive pixels of the same colour // a sequence of the Do not accept bits or characters or
+same colour pixel is stored as a single copy of the colour and the number of elements etc. for pixels
+consecutive occurrences
+If no reference to the diagram included in
+1 mark for a suitable reference to the given image the answer, please check the diagram for
+annotations
+• RLE: e.g. R2 // W4 // 2R4W // R2W4
+2(a) 1 mark for method 1 mark for correct matching description (* 2) 4 Note: Question asks for methods of data
+verification not validation
+• Visual check
+• The entered data is compared with the original by a person Accept examples of visual checks, such
+as printing a copy and comparing the
+• Double entry printout to the original
+• Enter the data twice and the computer automatically compares if they
+match Data as intended is NE. It is the
+comparison to the original that is
+important
+MS7
+2(b) 1 mark for two correct names of methods 3 Note: Question asks for methods of data
+1 mark for each correct matching use to max 2 validation not verification
+• Presence check Mark the first answer in each box
+• The Date of Birth (DoB) field cannot be left blank
+The use must match the example given in
+• Range check the question 05/07/2010
+• DoB must be after one date and before another date // between specific
+dates – must include both ends Do not accept range and limit as two
+• Limit check different checks
+• DoB must be after or before a specific date – must be only one end
+Take care that answers do not just repeat
+the method, must be applied in some • Format check
+way. • DoB must be dd/mm/yyyy
+The use must match the method
+• Length check
+• DoB must be exactly 10 characters If no methods are given read the uses
+which must be applied to the DoB.
+• Type check
+• The data type must be DATE or DATE/TIME For format check accept mm/dd/yyyy
+2(c)(i) 1 mark for correct description of a virus 3 The description of the method must
+match the method chosen
+• Description:
+malicious software that replicates on the computer and can fill storage or
+delete/corrupt/change data - cause harm is NE
+1 mark each for a correct method and matching description, 2 marks
+• Method: Anti-virus software // anti-malware software
+• Description: The software scans files/downloads/device and compares
+against database of known viruses, and quarantines/deletes/alerts the
+user if a match found
+MS8
+2(c)(ii) 1 mark for correct description of a hacker 3 The description of the method must
+match the method chosen
+• Description: person who gains unauthorised access to a computer
+system Just malicious intent is NE for
+unauthorised access
+1 mark each for a correct method and matching description, 2 marks
+Accept two-factor for multi-factor
+For example:
+If firewall is the candidate’s answer for
+• Method: Firewall question 2(c)(i) ensure it is not repeated
+• Description: The firewall monitors all incoming and outgoing data here
+compares it to stored criteria and blocks transmissions that are not allowed
+• Method: Multi-factor authentication Just authentication is NE for multi-factor
+• Description: A second form of verification such as biometrics or use of an authentication
+authenticator app is required for logging in
+Map biometrics/use of biometric
+password as the method to strong • Method: Strong passwords
+password • Description:
+• The password contains a mixture of different types of characters and is at
+Description: Uses features of an least a set number of characters and is not something connected to the
+individual that are unique and which are individual such as a date of birth
+almost impossible to duplicate
+• Method: Encryption
+• Description: Scramble/encode the data/turn into ciphertext so that even if
+it is accessed it will not be understood/useable without the decryption key
+MS9
+3(a) 1 mark for each correct relationship 2 The second option in each case needs
+both ‘halves’
+• The relationship between PLAYER and CHARACTER is one to many /1:M
+// one player can have many characters, but each character can only be Accept a m:m relationship between
+created by one player PLAYER and GROUP
+Accept user for player
+• The relationship between GROUP and CHARACTER is many to many / M:M
+// one group can have many characters, and one character can be in many Mark the writing first, but accept accurate
+groups E-R diagram(s), if needed for clarification
+3(b)(i) 1 mark for each correct line number and the appropriate correction 4 Ignore extra NOT NULL on line 02 but not
+on line 05 or line 08
+• Line 02
+• CharacterID VARCHAR, // CharacterID VARCHAR(5),
+• Line 05
+• Level INT,
+• Line 08
+• PRIMARY KEY(CharacterID)
+• Line 09
+• FOREIGN KEY(PlayerID) REFERENCES PLAYER(PlayerID)
+MS10
+3(b)(ii) 1 mark for each correct point 5 Accept any correct method of joining the
+tables, but no mix and match between
+• Selecting the player’s name and counting a field methods
+• Using an appropriate name
+• Linking or joining the correct tables The only attribute that needs a table
+• Grouping the results reference is the PlayerID. Ignore other
+• Ordering in descending order by player ID table references as long as the correct
+table is used
+Example 1:
+SELECT PlayerName, COUNT(CHARACTER.CharacterID) MP1 Take care with the DESC
+AS TotalCharacters MP2
+FROM CHARACTER, PLAYER
+WHERE CHARACTER.PlayerID = PLAYER.PlayerID MP3
+GROUP BY PlayerName MP4
+ORDER BY PLAYER.PlayerID DESC; MP5
+Example 2:
+SELECT PlayerName, COUNT(CharacterID) MP1
+AS TotalCharacters MP2
+FROM CHARACTER INNER JOIN PLAYER
+ON CHARACTER.PlayerID = PLAYER.PlayerID MP3
+GROUP BY PlayerName MP4
+ORDER BY PLAYER.PlayerID DESC; MP5
+MS11
+3(c) 1 mark for two data dictionary examples 5 Mark the first answer in each space
+For example: Do not accept table names or field names
+• data types of individual fields/attributes or relationships, they are given in the
+• type of validation question
+• primary key
+• foreign key There are many answers for the
+examples, the list is suggestions only
+1 mark for each remaining term (4 marks)
+Do not accept metadata as an example or
+• data dictionary instead of data dictionary
+• logical
+Just ‘key’ is NE for primary or foreign • access rights
+keys • developer interface
+Just data type is TV for the second The data dictionary stores data about the data in the database. The table
+example names, field names and relationships will be stored. Two other examples that
+will be stored are example 1 and example 2
+When designing a database, the logical schema is the design of the database
+tables, fields and relationships independent of any Database Management
+System (DBMS).
+A DBMS provides security features to protect the data. Access rights are
+used to give user accounts permission to read data, some to read and write
+data and others may be unable to read the data.
+When creating a database a developer interface provides tools to create
+visual components for example forms and reports.
+MS12
+4(a) 1 mark for: 1 Accept appropriate alternative words for
+measured including ‘sampled’
+• The sound wave is measured 44100 times each second // 44100 samples
+are taken every second Accept 44.1 thousand instead of 44100
+4(b) 1 mark each to max 3 3 Must be clear which resolution is being
+described
+• The resolution of 2 bytes (16 bits) will have more bits per sample
+• … which will result in a larger file size Allow reverse arguments e.g.
+• … but the digital sound will be more accurate to original The resolution of 8 bits will have fewer bits
+• … because a greater range/more exact amplitudes can be recorded per sample
+• … with smaller quantisation errors … which will result in a smaller file size
+etc.
+5(a) 1 mark for each correctly completed value 4
+Binary Coded Decimal
+denary unsigned binary hexadecimal
+(BCD)
+160 10100000 A0 0001 0110 0000
+289 100100001 121 001010001001
+2486 1001 1011 0110 9B6 0010010010000110
+35123 1000100100110011 8933 00110101000100100011
+MS13
+5(b) 1 mark for each correct answer 3 Note: The first answer must be 12 bits
+and a binary value
+statement answer
+Note: The second answer must be in
+denary. The smallest 12-bit two's complement binary 1000 0000 0000
+number
+The denary value represented by the 8-bit 24
+unsigned binary number 01100010 after a
+logical right shift of 2 places has been applied.
+The binary value after a cyclic left shift of 4 0101 1001
+places has been applied to the binary number
+10010101
+6(a) 1 mark for each correct point to max 3 3
+• It only has one function, to monitor health
+• All the hardware such as sensors and a microprocessor is dedicated to
+the task of monitoring health
+• The firmware cannot be easily amended or updated because its function is
+preset
+6(b) No mark for the choice. 2 Not performing an action is NE for the no
+1 mark for each correct point to max 2 actuator mark
+Monitoring:
+• The system only records/transmits the data
+• It does not make use of feedback // it does not change the environment
+• The output does not affect the next input
+• It does not contain an actuator
+MS14
+6(c) 1 mark for each correct point to max 2 2 The question asks for differences, so
+answers must refer to both RAM and
+• RAM can be changed; ROM cannot be changed // RAM can be read from ROM
+and written to, ROM can only be read
+• RAM is volatile, ROM is non-volatile // RAM is temporary, ROM is Do not accept the expansion of the
+permanent acronyms, it is given in the question
+• RAM stores currently running data/instructions, ROM stores boot-
+up/firmware
+6(d) 1 mark for each correct point to max 4, max 3 if only either benefits or 4 Note: The mark points are examples only.
+drawbacks discussed, not both Accept any sensible benefit or drawback
+For example: Any answer about cost must be suitably
+• The data can be accessed anywhere with internet access // without qualified.
+internet access the data cannot be accessed
+• The health monitor and smart phone can be mobile and still upload data Answers about no control need to be
+• The data is shareable with medical professionals qualified
+• Storing data in the cloud reduces the need for large amounts of internal
+storage on the phone Do not award two marks for a benefit and
+• The user can upgrade/change their device and retain old data // the data it’s reverse as a drawback
+can be accessed from different appropriate devices
+Just easier for hackers is NE • The user has no control over security // There could be security issues with
+storing the data on the cloud
+• The data could be sold or misused by the cloud owner
+MS15
+7(a)(i) 1 mark for each correct point to max 2 2 Do not accept allows multi-programming
+– that is a benefit not a task
+• Efficient allocation of resources to processes resource management is NE
+• Moving processes between states
+• Allocating time slices to processes
+• Scheduling processes // An example of a scheduling algorithm Accept checking priorities as scheduling
+• Resolution of conflicts when two processes require the same resource Take care that answers do not refer to
+tasks done by the kernel or by memory • Allows communication between processes
+management.
+7(a)(ii) 1 mark for each correct point to max 2 2 Accept software or applications for
+processes in first mark point
+• Dynamically allocates RAM to processes
+• Frees up memory when the process closes Take care that answers do not refer to
+• Makes sure two processes do not access the same memory tasks done by process management or by
+• Accesses data from RAM when needed file management
+7(a)(iii) 1 mark for each correct point to max 3 3 Note: The question asks how
+defragmentation improves computer
+• With continued use files can be split and stored in different locations on performance. So just a description of the
+the disk so time is spent by the disk head moving between locations to process is NE
+access all parts of file
+• Defragmentation software moves split files into contiguous blocks //
+defragmentation software collects all the free space into a
+• contiguous block
+• … which means that the disk head does not need to move as much to
+access the next part of the file // … which means that the disk head does
+not need to move as much when writing a file
+• After defragmentation data access/read/write takes less time, so
+performance is improved
+MS16
+7(b)(i) 1 mark for each correct point to max 4, mark in pairs 4 Take care that the answer says how the
+student uses the tools and doesn’t just
+• (Single) Stepping describe each tool
+• …the student runs one line of code at a time and looks at the
+output/results/flow before moving to run the next line Award a maximum of two marks for
+names of debugging tools with no further
+• Breakpoints suitable explanation
+• …These are inserted in the code to stop the code at a specific point so
+that the student can check the flow/values / test sub-sections of the code Just check for errors is not enough for an
+explanation, that is what debugging
+• (Variable) Watch window means
+• …the student can view how/when the variables change during execution
+7(b)(ii) 1 mark for each correct point to max 2 2 Note: Candidate responses need to
+answer the question why?
+• Partially compiled programs can be used on different platforms as they are
+interpreted when run
+• The code is optimised for the CPU as machine code is generated at run
+time
+• It is more efficient to run as the source code does not need recompiling
+MS17
+8(a) 1 mark for A column and 1 mark for B column 2
+X Y Z Working space A B
+0 0 0 0 0
+0 0 1 0 0
+0 1 0 0 0
+0 1 1 0 1
+1 0 0 0 0
+1 0 1 0 1
+1 1 0 1 0
+1 1 1 1 0
+8(b) 1 mark for a correct answer 1 Accept any correct Boolean notation
+• NOT (A XOR B) For example:
+• NOT A XOR B // NOT B XOR A 𝐴̄. 𝐵̄. 𝐶̄ + 𝐴̄. 𝐵̄. 𝐶+ 𝐴. 𝐵. 𝐶̄ + 𝐴. 𝐵. 𝐶
+• NOT (A OR B) OR (A AND B) // (NOT A AND NOT B) OR (A AND B) Or
+• (NOT A AND NOT B AND NOT C) OR (NOT A AND NOT B AND C) OR (A A’B’C’ + A’B’C + ABC’ + ABC
+AND B AND NOT C) OR (A AND B AND C)
+• A AND B OR (A NOR B)

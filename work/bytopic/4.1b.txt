@@ -1,0 +1,42 @@
+477 s21-11 3(a) [5] 填空 在 fetch-execute cycle 描述中补出传送下一条指令地址、读取指令、送去译码及自增所用的寄存器
+1 mark for each completed statement The Program Counter holds the address of the next instruction to be loaded. This address is sent to the Memory Address Register. The Memory Data Register holds the data fetched from this address. This data is sent to the Current Instruction Register and the Control Unit decodes the instruction’s opcode. The Program Counter is incremented.
+478 w21-11 6(a) [4] 改错 找出 fetch-execute cycle 四行寄存器传送记法中的两处错误，写行号、原因及正确语句
+1 mark for identification of line and description of error 1 mark for the correct statement Line Description of the error Correct statement number 2 Program Counter should be incremented, PC ← [PC] + 1 not decremented 3 It should be the contents of the address in MDR ← [[MAR]] the MAR
+479 w21-12 7(a) [3] 判断 将缓冲区满、打印机缺纸、键盘按键、除零、断电、栈溢出分为硬件或软件中断
+1 mark per pair of rows (shaded & unshaded) Event Hardware Software Interrupt Interrupt Buffer full  1 Printer is out of paper  User has pressed a key on the keyboard  1 Division by zero  Power failure  1 Stack overflow 
+480 w21-12 8(a)(i) [4] 描述 描述 Von Neumann 模型中 MAR 与 MDR 在 fetch-execute cycle 的作用
+1 mark for each bullet point to max 2 for each register MAR • Stores the next address to be fetched • ... held in the Program Counter (PC) • The data at this address is then fetched MDR • Stores the data from the address pointed to by the MAR • The data in it is copied to the Current Instruction Register (CIR)
+481 s22-11 6(a)(i) [5] 描述 描述基本冯·诺依曼模型中各寄存器在取指执行周期的作用
+1 mark per bullet point to max 5  The Program Counter (PC) holds the address of the next instruction …  …and the contents are incremented / changed to the next address each cycle  The Memory Address Register (MAR) holds the address to fetch the data (from the PC)  The Memory Data Register (MDR) holds the data at the address in MAR  The instruction is transferred to Current Instruction Register (CIR) for decoding and execution
+482 s22-11 6(a)(ii) [5] 描述 分别描述取指执行周期中何时检测中断及如何处理中断
+1 mark for detection  At the start/end of a FE cycle 1 mark for handling to max 4  Priority is checked  If lower priority than current process continue with F-E cycle  If higher priority than current process …  … state of current process is / registers are stored on stack  Location / type of interrupt identified...  …appropriate ISR is called to handle the interrupt  When ISR finished, check for further interrupts (of high priority) / return to step 1  Otherwise load data from stack and continue with process
+483 s22-13 2(a) [3] 填表 描述取指执行周期的三步寄存器传送 PC ← [PC] + 1、MDR ← [[MAR]]、MAR ← [PC]
+1 mark for each correct description Step Description PC  [PC] + 1 Address in PC is incremented MDR  [[MAR]] The data in the address held in the MAR is copied to the MDR MAR  [PC] The contents of the PC are copied to the MAR
+484 s22-13 2(b) [5] 解释 解释取指执行周期中如何处理中断
+1 mark per point to max 5  Check for interrupt at start/end of an F-E cycle  Priority is checked  If lower priority than current process continue with F-E cycle  If higher priority than current process …  … state of current process is / registers are stored on stack  Location/type of interrupt identified  Appropriate ISR is called to handle the interrupt  When ISR finished, check for further interrupts (of higher priority) / return to step 1  Otherwise load data from stack and continue with next F-E cycle (of process) Answer M
+485 w22-11 5(c) [2] 描述 描述计算机系统中 interrupt 的目的
+1 mark for each bullet point: • to send a signal from a device or process • ... seeking the attention of the processor
+486 w22-11 5(d) [2] 描述 指出两个引起软件中断的原因
+1 mark for each bullet point (max 2). For example: • division by zero // runtime error in a program • attempt to access an invalid memory location • array index out of bounds • stack overflow
+487 w22-12 7(c) [3] 填表 用寄存器传送符号写出下一指令地址送 MAR、PC 递增、MDR 内容送 CIR 三个步骤
+1 mark for each correct row: Description Register transfer notation Copy the address of the next instruction into MAR  [PC] the Memory Address Register. Increment the Program Counter. PC  [PC] + 1 Copy the contents of the Memory Data CIR  [MDR] Register into the Current Instruction Register. Answer
+488 w22-13 4(a)(ii) [1] 描述 取指执行周期中何时检测中断
+after completion of the execute stage // before the cycle begins
+489 s23-11 6 [5] 应用 解释处理键盘按键中断的过程
+1 mark each to max 5  An interrupt flag is raised in the (interrupt) register  At the end of the current FE cycle // at the start of the next FE cycle  The system checks the interrupt register for higher priority interrupts than current process  If true, it stores the current contents of the registers on the stack  The appropriate interrupt service routine (ISR) for the key press is called  The input data from the keyboard is processed  The contents of the registers are restored from the stack  ... and control is passed back to previous process
+490 s23-13 7(c) [2] 填表 用寄存器传送记法写 PC 自增与按 MAR 取数
+1 mark for each Register transfer notation Stage description Register transfer notation The Program Counter (PC) is PC  [PC] + 1 incremented The data in the address stored in the MDR  [[MAR]] Memory Address Register (MAR) is copied to the Memory Data Register (MDR)
+491 w23-13 9(b) [4] 填表 补 PC 自增、MDR 取数、MAR 获地址和 CIR 接收的记法或描述
+1 mark for each correct answer (shaded cells) Step Description PC  [PC] + 1 The address in PC is incremented. The data in the location pointed to by the MAR MDR  [[MAR]] is copied to the MDR. MAR  [PC] The contents of PC are copied to the MAR. CIR  [MDR] The contents of MDR are copied into CIR.
+492 w23-13 9(c) [1] 描述 列举一个引起软件中断的事件
+1 mark for an appropriate example. Examples: • Division by zero • Runtime error • Out of memory bounds • Program requesting an external device / input • Buffer overflow
+493 w23-13 9(d) [3] 排序 给中断处理流程第 2、4、6 步选择缺句
+1 mark for each letter in the correct position (2, 4 and 6) D A B
+494 s25-12 1(b) [2] 描述 除 PC、MAR、MDR、ACC 外再列一个寄存器，描述其在取指执行周期的作用
+1 mark for name, 1 mark for corresponding role e.g. • Current Instruction Register // CIR • To store the instruction to be decoded / executed next • Status register // SR • To contain bits that can be referenced individually to indicate a state or event • Interrupt register • To store details of any interrupts that have occurred
+495 s25-12 1(c) [4] 解释 解释 F-E cycle 如何检测和处理输入设备发出的中断
+1 mark each to max 4 • At the start / end of FE cycle the interrupt register is checked • The priority of any interrupts waiting is checked • if the priority of the interrupt is higher than the current process • the contents of the registers are stored on the stack • The relevant Interrupt Service Routine (ISR) / interrupt handler is called to process the interrupt • When the ISR has finished, a further check is made for higher priority interrupts • if no more interrupts of higher priority, the register contents are restored and the next FE cycle continues
+496 s25-13 2(a)(ii) [4] 排序 用寄存器传送记法写出取指步骤
+1 mark each • MAR  [PC] and PC  [PC] + 1 • MDR  [[MAR]] • CIR  [MDR] • Correct order • For example: • MAR  [PC] • PC  [PC] + 1 • MDR  [[MAR]] • CIR  [MDR]
+497 w25-13 6(b) [4] 描述 描述 MAR 和 MDR 在取指执行周期中的作用
+1 mark for each bullet point, max 4 marks • MAR stores the address of the next instruction / data to be read from / or written to memory • The address is received from the Program Counter (PC) • The MDR stores the data / instruction in the address stored in the MAR which has been read / written • The instruction passes to the CIR for decoding and executing

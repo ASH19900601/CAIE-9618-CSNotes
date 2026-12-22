@@ -1,0 +1,468 @@
+Q2
+2
+1 Identify the most appropriate utility program to use for each of the following tasks.
+Task Utility program
+Rearrange the data on a disk so that files are
+contiguous, and all free space is collected together
+Prepare a disk for initial use
+Reduce the size of a file
+Examine a disk to find any bad sectors
+[4]
+2 Four terms about videos are given with six descriptions.
+Draw one line from each term relating to videos to its correct description.
+Term Description
+The number of images that are displayed per second
+The number of pixels per unit of measurement Progressive encoding e.g. per inch
+Each frame is split into two fields: the first field
+contains only the odd lines, the second field contains
+Frame rate the even lines
+Only the pixels that have changed are transmitted
+Interlaced encoding
+The complete frame is reproduced in each scan of
+the image
+Image resolution
+The number of pixels in the image
+[4]
+Q3
+3
+3 Hannah is writing a computer program using a high-level language. She uses both a compiler and
+an interpreter.
+(a) Describe the ways in which Hannah will use an interpreter while writing the program.
+___ [2]
+(b) Explain the reasons why Hannah uses a compiler when she has finished writing the program.
+___ [2]
+(c) Some high-level languages are partially compiled and partially interpreted.
+Give one benefit and one drawback of using a language that is partially compiled and partially
+interpreted.
+Benefit ___
+Drawback ___
+[2]
+Q4
+4
+4 A laptop on a home network connects to the Internet through a router.
+(a) The laptop has an IP address.
+(i) Give the reasons why the laptop has an IP address.
+___ [2]
+(ii) The laptop’s IP address is private.
+Give the reasons why the laptop does not have a public IP address.
+___ [2]
+(iii) The router has an IPv4 address.
+Give three differences between the format of an IPv4 address and an IPv6 address.
+1 ___
+2 ___
+3 ___
+[3]
+Q5
+5
+(b) A Public Switched Telephone Network (PSTN) is one example of a communication system
+that can be used to support the Internet.
+Identify and describe two other communication systems that can be used to support the
+Internet.
+System 1 ___
+Description ___
+System 2 ___
+Description ___
+[4]
+Q6
+6
+(c) A web page contains PHP code.
+(i) Complete the following table by writing a description of the function of each line of PHP
+code.
+PHP code Description
+echo "Hello World";
+$number1 = 22;
+$newValue = $_GET["number"];
+print "Hello " . $name . "<br>";
+[4]
+(ii) PHP is a server-side scripting language.
+Give an example of a client-side scripting language.
+___ [1]
+(d) The laptop includes a parity bit in each byte it transmits.
+Explain how parity checks protect the integrity of the data.
+___ [2]
+Q7
+7
+5 The fetch-execute cycle is used when a computer processor runs a program.
+(a) (i) Complete the table by writing the register transfer notation for each of the descriptions.
+Letter Description Register transfer notation
+The Memory Address Register (MAR) stores an
+A address. The contents of this stored address are
+copied to the Memory Data Register (MDR).
+The contents of the Program Counter (PC) are B copied to the Memory Address Register (MAR).
+The contents of the Memory Data Register (MDR) C are copied to the Current Instruction Register (CIR).
+The contents of the Program Counter (PC) are D incremented.
+[4]
+(ii) Write one of the letters A, B, C or D (from the table above) on each row (1 to 4), to show
+the correct order of the fetch-execute cycle.
+1 ___
+2 ___
+3 ___
+4 ___
+[2]
+(b) Buses are used to transfer data between various components of the computer system.
+Tick (✓) one or more boxes on each row to identify the bus(es) each statement describes.
+Statement Address bus Control bus Data bus
+Receives data from the MAR
+Carries an address or an instruction or a
+value
+Transmits timing signals to components
+Bidirectional
+[2]
+Q8
+8
+(c) The following table shows assembly language instructions for a processor that has one
+general purpose register, the Accumulator (ACC).
+Instruction ExplanationOp code Operand
+INV Input a denary value from the keyboard and store it in ACC.
+LDD <address> Direct addressing. Load the contents of the location at the given address to ACC.
+LDM #n Immediate addressing. Load the denary number n to ACC.
+Indirect addressing. The address to be used is at the given address. Load the
+LDI <address> contents of this second address to ACC.
+ADD <address> Add the contents of the given address to ACC.
+OUT Output to screen the character whose ASCII value is stored in ACC.
+INC <register> Add 1 to the contents of the register (ACC or IX).
+CMP <address> Compare the contents of ACC with the contents of <address>.
+JPE <address> Following a compare instruction, jump to <address> if the compare was True.
+JPN <address> Following a compare instruction, jump to <address> if the compare was False.
+STO <address> Store contents of ACC at the given address.
+END Return control to the operating system.
+(i) The assembly language instructions are grouped according to their function.
+Write one example of an op code from the table of instructions for each of the following
+groups.
+Arithmetic ___
+Data movement ___
+[2]
+(ii) The current contents of the main memory are:
+Address Instruction
+500 INV
+501 STO 901
+502 INV
+503 STO 900
+504 ADD 902
+505 STO 902
+506 LDD 903
+507 INC ACC
+508 STO 903
+509 CMP 901
+510 JPN 502
+511 END
+…
+900
+901
+902 0
+903 0
+Q9
+9
+Trace the program currently in memory using the following trace table when the values
+2, 10 and 3 are input.
+The first instruction has been completed for you.
+Memory address Instruction ACC address 900 901 902 903
+0 0
+500 2
+[6]
+Q10
+10
+(d) The current contents of a general-purpose register X are:
+X 1 1 0 0 1 0 1 0
+(i) The contents of X represent an unsigned binary integer.
+Convert the contents of X into denary.
+___ [1]
+(ii) The contents of X represent a two’s complement binary integer.
+Convert the contents of X into denary.
+___ [1]
+(iii) State why the binary number in X cannot represent a Binary Coded Decimal (BCD).
+___ [1]
+Q11
+11
+6 Lara is managing a team of software developers who are writing a computer program.
+(a) Benedict is one of the developers. He is struggling to keep up with his workload.
+Describe the ways in which Lara can ethically support Benedict.
+___ [2]
+(b) Lara has identified that when a specific sequence of actions is performed in the program, a
+run-time error causes the program to crash.
+She has decided there is not enough time to debug the code because the client needs the
+system urgently, and there is a possibility that the client may never perform this sequence of
+actions.
+Explain the reasons why Lara is not acting ethically.
+___ [2]
+(c) The client wants to copyright the final program so that no one else can copy or amend it.
+(i) State the purpose of copyrighting the computer program.
+___ [1]
+(ii) Identify two software licences that would be appropriate for the program.
+Licence 1 ___
+Licence 2 ___
+[2]
+(iii) Identify one software licence that would not be appropriate for the program. Justify your
+choice.
+Software licence ___
+Justification ___
+[2]
+Q12
+12
+7 Wilbur uses vector graphics to create a logo for his company.
+Wilbur Designs
+(a) Describe how the logo is represented and encoded by the computer.
+___ [4]
+(b) Wilbur scans a hand drawn image. The scanned image uses 8 bits to store the colour for
+each pixel. The image is 2048 pixels wide by 1024 pixels high.
+(i) Calculate an estimate of the file size of the scanned image. Give your answer rounded to
+the nearest MB.
+Show your working.
+Answer ___ MB
+[2]
+Q13
+13
+(ii) Wilbur wants to compress the scanned image before emailing it to his colleague.
+Describe one lossy compression technique that Wilbur can use to compress this image.
+___ [3]
+Q14
+14
+8 Consider the following logic circuit.
+A
+B X
+C
+(a) Complete the truth table for the logic circuit.
+Working space A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+(b) Identify one logic gate not used in the logic circuit shown. Complete the truth table for this
+logic gate with the inputs A and B.
+Logic gate ___
+A B Output
+0 0
+0 1
+1 0
+1 1
+[2]
+Q15
+15
+Q16
+16
+M3
+1 1 mark for each correct utility program 4
+Task Utility program
+Rearrange the data on a disk so that files are
+contiguous, and all free space is collected Disk defragmenter
+together
+Prepare a disk for initial use Disk formatter
+Reduce the size of a file File compression
+Disk contents analysis
+Examine the disk to find any bad sectors
+/ repair
+2 1 mark for each correct line 4
+The number of images that are
+displayed per second
+The number of pixels per unit of Progressive
+measurement e.g. per inch encoding
+Each frame is split into two fields,
+Frame rate the first field contains only the odd
+lines, the second field contains the
+even lines
+Interlaced Only the pixels that have changed
+encoding are transmitted
+Image The complete frame is reproduced
+resolution in each scan of the image
+The number of pixels in the image
+3(a) 1 mark per bullet point to max 2 2
+• To run / test the incomplete program
+• To locate individual errors in the program because the interpreter stops
+• … and allows the programmer to correct errors in real-time
+• To change the program and see the effects of the changes in real-time
+M4
+3(b) 1 mark per bullet point to max 2 2
+• To run / test the program multiple times without re-compiling
+• To produce an executable file
+• … so that it can be distributed without the source code
+3(c) 1 mark for a benefit, 1 mark for a drawback 2
+Benefit:
+• Programs may be interpreted on different platforms
+Drawback:
+• Intermediate code / program still needs to be interpreted on the user’s
+computer, which may run slowly
+• Extra CPU resources may be required
+4(a)(i) 1 mark per bullet point 2
+• To identify the laptop on the home network
+• To allow the router to send data to the laptop from the Internet / another
+device on the home network
+4(a)(ii) 1 mark per bullet point to max 2 2
+• The router has the public IP address for the home network
+• All data comes through the router
+• The laptop is not accessible / visible to the outside world
+• … to ensure security // to protect the laptop from external threats
+4(a)(iii) 1 mark per bullet point to max 3 3
+• IPv4 has 4 groups of digits, IPv6 has 8 groups of digits
+• In IPv4 each group is from 0-255, in IPv6 each group is from 0-65535
+• IPv4 uses a full-stop between each group, IPv6 uses a colon between
+each group
+• IPv4 is 32-bit, IPv6 is 128-bit // IPv4 uses 4 bytes, IPv6 uses 16 bytes
+4(b) 1 mark for identification, 1 mark for further description 4
+• Dedicated lines / leased line services
+• Connection that is only used for that business/organisation // permanent
+connection
+• Cell phone network
+• Send data to cell towers over mobile connection
+• Satellite
+• Send data to satellites in orbit
+M5
+4(c)(i) 1 mark for each correct description 4
+PHP Code Description
+Outputs the string Hello echo "Hello World";
+World to the browser
+Stores the number 22 in the $number1 = 22;
+variable $number1
+Get the value assigned to
+$newValue = $ _ GET["number"]; number and store it in the
+variable $newValue
+Output Hello, followed by the
+value stored in the variable print "Hello " . $name . "<br>";
+$name and then force a new
+line break
+4(c)(ii) 1 mark for a correct answer 1
+• Javascript
+4(d) 1 mark per bullet point to max 2 2
+• Automatically checks for errors on receipt of data
+• Alerts if data has been received incorrectly // requests data to be re-sent
+• Provides a verification check on data
+M6
+5(a)(i) 1 mark for each correct row 4
+Letter Action Register transfer notation
+The Memory Address Register
+(MAR) stores an address. The
+A contents of this stored address are MDR ← [[MAR]]
+copied to the Memory Data Register
+(MDR).
+The contents of the Program
+B Counter (PC) are copied to the MAR ← [PC]
+Memory Address Register (MAR).
+The contents of the Memory Data
+C Register (MDR) are copied to the CIR ← [MDR]
+Current Instruction Register (CIR).
+The contents of the Program
+D PC ← [PC] + 1 Counter (PC) are incremented.
+5(a)(ii) 1 mark for B, A, C in order 2
+1 mark for D at any point after B
+5(b) 1 mark for the first three rows correct 1 mark for the last row correct 2
+Address Control Data
+Statement
+bus bus bus
+Receives data from the MAR 
+Carries an address or an instruction or a 
+value
+Transmits timing signals to components 
+Bidirectional  
+M7
+5(c)(i) 1 mark for each correct example, ignore operand 2
+Arithmetic:
+• ADD // INC
+Data movement
+• STO // LDD // LDI // LDM
+5(c)(ii) 1 mark for each correct shaded section 6
+Instruction Memory address
+address ACC 900 901 902 903
+0 0
+500 2
+501 2
+502 10
+503 10
+504 10
+505 10
+506 0
+507 1
+508 1
+509
+510
+502 3
+503 3
+504 13
+505 13
+506 1
+507 2
+508 2
+509
+511
+5(d)(i) 202 1
+5(d)(ii) –54 1
+5(d)(iii) Both nibbles are binary numbers representing denary numbers greater than 9 1
+M8
+6(a) 1 mark for each valid point or appropriate expansion to max 2 2
+e.g.
+• Reduce his workload // Review his work demands
+• Redistribute his work
+• Arrange a meeting with him
+• ... to discuss the reasons why he is struggling
+6(b) 1 mark for each valid point or appropriate expansion to max 2 2
+e.g.
+• Not acting in best interest of the client
+• ... The error could cause significant problems for the client if encountered
+• The product does not meet the highest possible standard
+• Not acting in the best interest of the development company
+• … if the error occurs, it could lead to repercussions for the development
+company
+6(c)(i) 1 mark from 1
+• Protects the intellectual property
+• Allows legal action against anyone else who claims it as their own
+• Formally / Legally identify the client as the owner of the software
+6(c)(ii) 1 mark for each correct licence 2
+• Commercial
+• Shareware
+6(c)(iii) 1 mark for correctly identifying a licence, 1 mark for justification 2
+• Open Source // Free Software
+• Anyone can modify/copy the source code and re-distribute which is not
+what the client wants
+7(a) 1 mark per bullet point to max 4 4
+• Each item is a drawing object
+• Properties of each drawing object are stored
+• … an example of a property e.g. the position/coordinates of each drawing
+object
+• … a second example of a property e.g. the line colour
+• Exact dimensions are not stored // a calculation for proportional size is
+stored
+• Objects are created using mathematical calculations
+M9
+7(b)(i) 1 mark for working 2
+1 mark for correct answer
+Working:
+1024 × 2048 = 2 097 152 pixels
+= 2 097 152 bytes (8 bits per pixel)
+= 2 097 152 / 1024 = 2048 KB
+= 2048 / 1024 MB
+Answer: 2 MB
+7(b)(ii) 1 mark for identification of method, max 2 for description for one method 3
+e.g.
+• Reduce the colour depth
+• … reduce the number of bits per colour
+• … each pixel has fewer bits
+• Reducing the resolution
+• … fewer pixels per unit measurement
+• … fewer pixels / binary numbers are stored
+8(a) 1 mark for each pair of correct answers (shaded) 4
+A B C Working space X
+0 0 0 1
+0 0 1 0
+0 1 0 1
+0 1 1 1
+1 0 0 0
+1 0 1 0
+1 1 0 1
+1 1 1 0
+M10
+8(b) 1 mark for correct name, 1 mark for corresponding truth table 2
+• NAND
+A B Output
+0 0 1
+0 1 1
+1 0 1
+1 1 0
+• XOR
+A B Output
+0 0 0
+0 1 1
+1 0 1
+1 1 0

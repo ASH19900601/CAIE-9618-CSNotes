@@ -1,0 +1,461 @@
+===== p.1 =====
+Cambridge Assessment International Education
+             Cambridge International Advanced Subsidiary and Advanced Level
+
+
+
+
+COMPUTER SCIENCE                                                                  9608/12
+
+Paper 1 Written Paper                                                      May/June 2018
+
+MARK SCHEME
+
+Maximum Mark: 75
+
+
+
+
+                                     Published
+
+
+
+
+This mark scheme is published as an aid to teachers and candidates, to indicate the requirements of the
+examination. It shows the basis on which Examiners were instructed to award marks. It does not indicate the
+details of the discussions that took place at an Examiners’ meeting before marking began, which would have
+considered the acceptability of alternative answers.
+
+Mark schemes should be read in conjunction with the question paper and the Principal Examiner Report for
+Teachers.
+
+Cambridge International will not enter into discussions about these mark schemes.
+
+Cambridge International is publishing the mark schemes for the May/June 2018 series for most
+Cambridge IGCSE™, Cambridge International A and AS Level and Cambridge Pre-U components, and
+some Cambridge O Level components.
+
+
+
+
+
+                                       IGCSE™ is a registered trademark.
+
+                          This document consists of 9 printed pages.
+
+© UCLES 2018                                                                  [Turn over
+
+===== p.2 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+                              Generic Marking Principles
+
+These general marking principles must be applied by all examiners when marking candidate answers.
+They should be applied alongside the specific content of the mark scheme or generic level descriptors
+for a question. Each question paper and mark scheme will also comply with these marking principles.
+
+
+ GENERIC MARKING PRINCIPLE 1:
+
+ Marks must be awarded in line with:
+
+ •   the specific content of the mark scheme or the generic level descriptors for the question
+ •   the specific skills defined in the mark scheme or in the generic level descriptors for the question
+ •   the standard of response required by a candidate as exemplified by the standardisation scripts.
+
+ GENERIC MARKING PRINCIPLE 2:
+
+ Marks awarded are always whole marks (not half marks, or other fractions).
+
+ GENERIC MARKING PRINCIPLE 3:
+
+ Marks must be awarded positively:
+
+ •   marks are awarded for correct/valid answers, as defined in the mark scheme. However, credit
+       is given for valid answers which go beyond the scope of the syllabus and mark scheme,
+      referring to your Team Leader as appropriate
+ •   marks are awarded when candidates clearly demonstrate what they know and can do
+ •   marks are not deducted for errors
+ •   marks are not deducted for omissions
+ •   answers should only be judged on the quality of spelling, punctuation and grammar when these
+     features are specifically assessed by the question as indicated by the mark scheme. The
+     meaning, however, should be unambiguous.
+
+ GENERIC MARKING PRINCIPLE 4:
+
+ Rules must be applied consistently e.g. in situations where candidates have not followed
+ instructions or in the application of generic level descriptors.
+
+ GENERIC MARKING PRINCIPLE 5:
+
+ Marks should be awarded using the full range of marks defined in the mark scheme for the question
+ (however; the use of the full mark range may be limited according to the quality of the candidate
+ responses seen).
+
+ GENERIC MARKING PRINCIPLE 6:
+
+ Marks awarded are based solely on the requirements as defined in the mark scheme. Marks should
+ not be awarded with grade thresholds or grade descriptors in mind.
+
+
+
+
+
+© UCLES 2018                                     Page 2 of 9
+
+===== p.3 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+
+Question                            Answer                              Marks
+
+  1(a)(i)    1 mark per bullet to max 3                                                 3
+                 •   Storage space divided into file allocation units
+                 •   Space allocated to particular files
+                 •   Maintains/creates directory structures
+                 •   Specifies the logical method of file storage (e.g. FAT or NTFS)
+                 •   Provides file naming conventions
+                 •   Controls access // implements access rights // implements password
+                      protection // Makes file sharing possible
+                 •   Specifies tasks that can be performed on a file (e.g. open, close,
+                      delete, copy, create, move etc.)
+
+  1(a)(ii)    1 mark per bullet to max 3                                                 3
+                 •    Installs printer driver
+                 •   Sends data to the printer / buffer to print // sends documents to the
+                        print queue
+                 •   Sends commands to printer
+                 •   Receives and handles (error) messages/signals/interrupts from the
+                       printer
+
+  1(b)(i)    1 mark for each correct box ticked.                                          4
+
+                         Program           True        False
+                           Database                 9
+
+                              Virus checker       9
+
+                    Web browser                9
+
+                       Backup software       9
+
+  1(b)(ii)    1 mark for each valid utility program to max 2                                  2
+              e.g.
+                 •   System clean up
+                 •   Automatic update
+                 •   Disk contents analysis / Disk checking / Disk repair
+                 •    File compression
+                 •   Disk formatter
+                 •   Firewall
+                 •   Disk Defragmenter
+
+
+
+
+
+© UCLES 2018                                     Page 3 of 9
+
+===== p.4 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+
+Question                            Answer                              Marks
+
+   2(a)     1 mark for each gate with the correct inputs.                                   6
+             Final two gates must also have the correct output.
+
+
+
+
+
+   2(b)    One mark for each pair of rows.                                             4
+
+
+                                        Working space
+             A    B    C                           X
+
+                 0      0      0                                 1
+
+                 0      0      1                                 1
+
+                 0      1      0                                 1
+
+                 0      1      1                                 0
+
+                 1      0      0                                 0
+
+                 1      0      1                                 0
+
+                 1      1      0                                 0
+
+                 1      1      1                                 0
+
+
+
+
+
+© UCLES 2018                                     Page 4 of 9
+
+===== p.5 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+
+Question                            Answer                              Marks
+
+   3(a)     1 mark for correct parity bit                                                 1
+
+            Parity bit
+           0      0      1      0      0      0      0      0
+
+
+   3(b)     1 mark for the correct bit circled.                                            1
+
+                       Parity
+                                                Data
+                            bit
+
+                     1      0      1      0      1      1      1      1
+
+
+                     0      1      1      0      0      1      1      0
+
+
+                     1      1      0      0      0      0      0      0
+
+                     0    1      0      0      0      0      0      0
+
+               Parity
+                     0      0      0      0      1      0      0      1              byte
+
+   3(c)     1 mark per each correct row                                                5
+
+                    Measure          Validation         Verification
+                Checksum                       9
+
+                  Format check         9
+
+                Range check          9
+
+                  Double entry                      9
+
+                 Check digit           9
+
+
+
+Question                            Answer                              Marks
+
+  4(a)(i)    219                                                                   1
+
+  4(a)(ii)   DB                                                                    1
+
+  4(a)(iii)   −37                                                                   1
+
+  4(b)(i)    1 mark from:                                                            1
+
+                 •   The symbols that the computer recognises/uses
+                 •  A list of characters recognised by the computer hardware and
+                    software
+
+
+
+
+
+© UCLES 2018                                     Page 5 of 9
+
+===== p.6 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+
+Question                            Answer                              Marks
+
+  4(b)(ii)    1 mark per bullet to max 2                                                 2
+
+                 •  UNICODE has greater range of characters than ASCII
+                 •  UNICODE represents most written languages in the world while ASCII
+                  does not ASCII used for English only
+                 •   ASCII uses 7 or 8 bits or one byte whereas UNICODE uses up to 4
+                    bytes per character
+                 •  UNICODE is standardised while ASCII is not
+
+  4(b)(iii)   1 mark for correct working, 1 mark for correct answer                            2
+
+           Working:
+
+             Code for Z = Code for A + 2510
+             Code for Z = 4116 +2510
+             Code for Z = 4116 + 1916
+             Code for Z = 5A16
+
+           Answer: 5A16
+
+
+Question                            Answer                              Marks
+
+   5(a)     1 mark per bullet to max 3                                                 3
+
+                 •   Amplitude (of the sound wave) measured
+                 •   At set / regular time intervals / per time unit / time period
+                 •   Value of the sample is recorded as a binary number
+
+   5(b)     1 mark per bullet to max 2                                                 2
+
+                 •   (Increasing the sampling resolution means) more bits per sample //
+                      larger range of values
+                 •   Larger file size
+                 •   More accurate representation of sound
+
+   5(c)     1 mark per bullet to max 3                                                 3
+
+                 •   Fewer samples (per unit time)
+                 •    File size will decrease
+                 •   Larger gaps / spaces between samples // Greater quantization errors
+                 •   Sound accuracy will reduce // not as close to original sound
+
+
+
+
+
+© UCLES 2018                                     Page 6 of 9
+
+===== p.7 =====
+9608/129                   Cambridgge Internatioonal AS/A LevelL    – Mark Scheme      Maay/June 20118
+                              PPUBLISHEDD
+
+
+QuestionQ                                  Answerr                             Markks
+
+   5(d)     1 mark forr naming feaature/tool, 11 mark for description.d       Max 2 feattures              4
+              e.g.
+                 •  F ading
+                 •  CChange the volumev       of aa section of the sound forf    it get louuder/quieterr
+
+                 •  RRemoving soound / elemments
+                 •  DDelete sectioons of the soound wave, for example, backgroound noise
+
+                 •  CCopy
+                 •  RRepeat elemments of the sound wavve
+
+
+QuestionQ                                  Answerr                             Markks
+
+   6(a)     1 mark eaach                                                            2
+                 •  m ark
+                 •  g rade
+
+   6(b)   25                                                                    1
+
+   6(c)     1 mark peer bullet                                                         2
+                 •  T akes the vaalue enteredd in the textt box / inputt field 'Mar k'
+                 •  Stores (it) in the variablee mark  // AssignsA           (it) to the variaable mark
+
+  6(d)(i)     Client-sidee                                                              1
+
+  6(d)(ii)    1 mark peer bullet to maxm  3                                                 3
+                 •  CClient-side (sscript) is runn on the commputer makking the reqquest
+                 • ««when the (web(    page) data is receeived by thee computerr
+                 •  Server-side (script)(        is ruun on the weeb server
+                 •  T he results area  sent to tthe computeer that made the requeest
+
+
+QuestionQ                                  Answerr                             Markks
+
+  7(a)(i)    1 mark peer bullet                                                         2
+                 •  U serName iss the primarry key in USSER
+                 •  U serName iss (included as) a foreiggn key in PHHOTO
+
+  7(a)(ii)    1 mark forr each correect relationsship                                          2
+
+
+
+
+
+©© UCLES 2018                                     Page 7 of 9
+
+===== p.8 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+
+Question                            Answer                              Marks
+
+   7(b)     1 mark per bullet to max 2 for explanation                                     3
+                 •   Referential integrity is making sure tables do not try to reference data
+                   which does not exist // A value of one attribute of a table exists as a
+                    value of another attribute in a different table
+                 •  A primary key cannot be deleted unless all dependent records are
+                    already deleted
+                 •   Cascading delete
+                 •  A primary key cannot be updated unless all dependent records are
+                    already updated
+                 •   Cascading update / edit
+                 •   Every foreign key value has a matching value in the corresponding
+                    primary key
+                 •   The foreign keys must be the same data type as the corresponding
+                    primary key
+
+          1 mark for a suitable example
+              e.g.
+                 •  A UserName cannot be deleted from the USER table if they have a
+                      related photo/textpost
+                 •     If UserName is updated in USER table, it must also be updated in
+                PHOTO and TEXTPOST tables
+                 •   Cannot create/edit a record in TEXTPOST / PHOTO without a matching
+                     entry in USER table
+
+   7(c)    Max 1 mark from each bulleted group                                        3
+
+         1NF
+                 •  No repeated groups of attributes
+                 •    All attributes should be atomic
+                 •  No duplicate rows
+
+         2NF (in 1NF and)
+                 •  No partial dependencies
+
+         3NF (in 2NF and)
+                 •  No non-key dependencies
+                 •  No transitive dependencies
+
+  7(d)(i)    1 mark per bullet                                                         5
+                 •  CREATE TABLE USER and ();
+                 •   UserName, FirstName and SecondName as VARCHAR and commas
+                 •  DateOfBirth as DATE and comma
+                 •  PRIMARY KEY(UserName)
+                 •  An appropriate NOT NULL
+
+         CREATE TABLE USER(
+             UserName: varchar(15) NOT NULL,
+             FirstName: varchar(25),
+             SecondName: varchar(25),
+             DateOfBirth: Date,
+             PRIMARY KEY(UserName)
+             );
+
+
+
+© UCLES 2018                                     Page 8 of 9
+
+===== p.9 =====
+9608/12              Cambridge International AS/A Level – Mark Scheme        May/June 2018
+                               PUBLISHED
+
+
+Question                            Answer                              Marks
+
+  7(d)(ii)    1 mark per bullet                                                         2
+                 •  ALTER TABLE USER
+                 •  ADD COUNTRY varchar;
+
+             ALTER TABLE USER
+                ADD Country varchar;
+
+
+
+
+
+© UCLES 2018                                     Page 9 of 9

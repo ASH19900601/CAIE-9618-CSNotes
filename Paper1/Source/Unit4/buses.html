@@ -1,0 +1,10 @@
+<figure class="register-bus">
+<figcaption>读主存时，地址和取回的指令方向相反 <span>据考纲绘制 · 非 MS</span></figcaption>
+<div class="busmap">
+<strong>CPU</strong><span></span><strong>Main memory</strong>
+<b>MAR</b><div class="rail send"><span>Address bus</span></div><b>Address</b>
+<b>CU</b><div class="rail send timing"><span>Read signal · control bus</span></div><b>Read</b>
+<b>MDR</b><div class="rail receive"><span>Data bus</span></div><b>Contents</b>
+</div>
+<small>读操作从主存取数据，写操作把 MDR 中的数据送往主存。控制总线还承载其他方向的信号。</small>
+</figure>

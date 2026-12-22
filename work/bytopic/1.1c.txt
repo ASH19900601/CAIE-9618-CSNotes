@@ -1,0 +1,34 @@
++83 s26-11 1(a)(i) [4] 填表 按 Unicode 表补四个十进制、二进制和十六进制数
+1 mark for each correct value Character Denary Binary Hexadecimal 489 0001 1110 1001 1E9 @ 64 0100 0000 40 Ώ 911 0011 1000 1111 38F ᗖ 5590 0001 0101 1101 0110 15D6 GUIDE Correct answers only
+92 s21-12 6(a) [2] 描述 写出 ASCII 与 extended ASCII 各能表示多少个字符
+1 mark for each correct answer ASCII = 128 // 27 Extended ASCII = 256 // 28
+93 s21-12 6(b) [2] 解释 解释如何用 ASCII 表示 HOUSE 这样的单词
+1 mark per bullet point to max 2 • Each character has its own unique code • Each character in the word is replaced by its code • The codes are stored in the order in the word
+94 s21-12 6(c)(ii) [1] 计算 已知 Unicode 字符 ‘1’ 的十进制值为 49，求字符 ‘5’ 的十进制值
+53 Answer
+95 s22-13 1(a)(i) [2] 定义 说明计算机中的 character set 指什么
+1 mark per point to max 2  All of the characters/symbols that the computer can use/represent  Each character has a unique number/binary number/hexadecimal number
+96 s22-13 1(a)(ii) [3] 比较 列出两个字符集并指出两者的一项差异
+1 mark for each character set to max 2, 1 mark for difference  ASCII  Extended ASCII  UNICODE  ASCII has 7 bits whereas UNICODE has 16 bits  Extended ASCII has 8 bits whereas UNICODE has 16 bits  ASCII has 7 bits whereas extended ASCII has 8 bits  Unicode can represent more characters than ASCII/Extended// by example  Extended ASCII can represent more characters than ASCII
+97 w22-11 1(c) [3] 比较 给出 ASCII 和 Unicode 字符集的一个相同点及两个不同点
+1 mark for similarity, 2 marks for differences Similarity (max 1): • both can use 8 bits • both represent each character using a unique code • Unicode will contain all the characters that ASCII contains // ASCII is a subset of Unicode Differences (max 2): • Unicode can go up to 32 bits per character whereas ASCII is 7 or 8 bits Unicode can represent a wider range of characters than ASCII • different languages are represented using Unicode, ASCII is only for one language
+98 s24-13 1(d)(i) [1] 填表 给 ASCII、extended ASCII 和 Unicode 的每字符位数
+1 mark for all 3 answers correct: Character set Number of bits ASCII 7 extended ASCII 8 Unicode 16/32
+99 s24-13 1(d)(ii) [2] 解释 如何用字符集表示单词 Clock
+1 mark each:  Each character has a unique binary code  The binary code for each character is stored in sequence Answer
+100 w24-13 6(a) [2] 描述 指出一种字符集并描述
+1 mark for identification 1 mark for matching description e.g. • ASCII • 7/8 bits per character // represents 128/256 characters // represents all characters from Latin alphabet • UNICODE • 8/16/32 bits per character // represents 256/65536+ characters // represents all characters in all languages
+101 s25-11 3(b)(i) [2] 优缺点 指出文本文件采用 Unicode 代替 ASCII 的两项优点
+1 mark each to max 2 • A wider range of characters can be represented • so characters from more languages can be represented • and symbols such as emojis can be used
+102 s25-13 1(c)(i) [2] 描述 给出 Unicode 的两项特征
+1 mark each to max 2 • 8 / 16 / 32 / bits per character • Represents 28 / 216 / etc. characters • Represents every language and other characters such as emojis
+103 s25-13 1(c)(ii) [3] 填表 按给出的扩展 ASCII 码表补 !、L、ü 对应的缺值
+1 mark for each correctly completed space Character Denary 8–bit Binary Hexadecimal ! 33 0010 0001 21 L 76 0100 1100 4C ü 252 1111 1100 FC
+104 w25-12 7(b) [1] 描述 写出存储一个 Unicode 字符的位数
+1 mark for the correct answer 8 // 16 // 32 // 64
+105 w25-13 1(b) [2] 解释 用 ASCII 如何表示录音文件名
+1 mark per bullet point, max 2 marks • Each character has a unique code • Each character in the text is replaced sequentially / in order by its code
+106 w25-13 1(c) [2] 比较 列出 ASCII 与 Unicode 两项差别
+1 mark per bullet point, max 2 marks • ASCII uses 7 / 8 bits Unicode can use many more / up to 32 bits • Unicode can represent a wider range of characters including different languages
+107 s26-11 1(a)(ii) [3] 比较 列一种其他字符集，给它和 Unicode 的两处差异
+1 mark for the identification • ASCII 1 mark for each difference to max 2 • There are fewer bits per character // ASCII has 7/8 bits per character, UNICODE has many more • Fewer different characters can be represented // ASCII only represents the Latin alphabet • ASCII Cannot be expanded indefinitely GUIDE Accept extended ASCII, or any other valid character set. English Language BOD

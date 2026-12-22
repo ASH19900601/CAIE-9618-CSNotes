@@ -1,0 +1,60 @@
+326 s21-11 5(b) [2] 应用 分别写出 RAM 和 ROM 在洗衣机嵌入式系统中的用途
+1 mark for RAM, 1 mark for ROM RAM: • Store the choices/wash program the user has entered // stores the data read from the sensors // stores the time left in the program // by example ROM: • Store the start-up instructions (for the washing cycles)
+327 s22-11 2(a)(i) [5] 填空 补全 RAM、ROM 所属的存储类别、各存一项内容及 SRAM、DRAM 的元件结构
+1 mark for each correct term. Random Access Memory (RAM) and Read Only Memory (ROM) are both examples of primary memory. One item that is stored in RAM is currently running software/data/part of OS. One item that is stored in ROM is the start-up/boot-up instructions/BIOS. RAM can be either Static RAM (SRAM) or Dynamic RAM (DRAM). SRAM uses transistors arranged as flip-flops/latches. DRAM uses transistors and capacitors.
+328 s22-11 2(a)(ii) [3] 比较 解释 PROM、EPROM 与 EEPROM 的区别
+1 mark per bullet point to max 3  PROM can be set once, EPROM and EEPROM can be overwritten multiple times.  EPROM needs to be removed from device EEPROM can be erased in situ.  EPROM and can be erased using UV light, EEPROM can be erased using voltage // is flash storage .  EPROM must be entirely erased before rewriting, EEPROM does not have to be entirely erased before rewriting.
+329 w22-11 9(b) [2] 优缺点 描述嵌入式系统使用 EEPROM 的一个好处
+1 mark for each benefit and 1 mark for corresponding expansion (max 2). For example: • no additional equipment is needed to change • ... enables firmware updates by non-technical users • can be erased and reprogrammed several times • ... so firmware can be updated • ... can erase a particular byte or the whole EEPROM • possible to reprogram / update • ... without removing it from the device
+330 w22-12 3(c) [2] 解释 解释嵌入式系统使用 ROM 的原因
+1 mark for each bullet point: • to store data that does not change • data must be stored even when device is without power • to store boot up instructions / system software / firmware / BIOS
+331 w22-13 1(c) [3] 解释 用播放录音以外的一个实例说明 buffer 用途
+1 mark for purpose (max 2): Purpose: • to act as temporary storage // to store (downloaded) data • ... before it is used by the receiving device • ... to allow processes / devices to operate at different speeds // independently of each other 1 mark for each example (max 1): Examples: • printer buffer used when data is transferred from a computer to a printer • video buffer when streaming videos • keyboard buffer when performing data entry
+332 s23-11 4(a)(i) [2] 应用 家用 CCTV 中央计算机的 ROM 存什么
+1 mark each to max 2  Stores the bootstrap program // start-up instructions for the central computer // BIOS  Stores the start-up instructions for the CCTV system/cameras // firmware for CCTV  Stores the kernel of the Operating System // stores parts of the Operating System
+333 s23-11 4(a)(ii) [2] 优缺点 给出选择 DRAM 优于 SRAM 的两点
+1 mark each to max 2  Costs less per unit  Higher storage density  Simple design – uses fewer transistors
+334 w23-11 7(c) [2] 优缺点 打印机存打印数据时使用 DRAM 比 SRAM 好在哪
+1 mark for each bullet point (max 2) • Dynamic RAM has lower cost per unit • A fast access speed is not needed • Higher bit density // more data can be stored per chip
+335 w23-13 7(a) [2] 解释 笔记本为何使用 SRAM 而非 DRAM
+1 mark for each bullet point (max 2). • Static RAM has faster access time • …because it does not need to be refreshed • …used on the CPU for improvement of CPU cache speed • Static RAM has lower
+336 w23-13 7(b) [2] 应用 在 VR 头显使用 EEPROM 的两个理由
+1 mark for each bullet point (max 2) • EEPROM allows frequent / multiple read / write / erase operations • …which means that the contents of the firmware in the headset can be changed easily • …without fully erasing the contents of the firmware in the headset first
+337 w23-13 7(c) [4] 描述 激光打印机如何利用 buffer
+1 mark for each bullet point (max 4) • The print instructions and data are sent by the laptop to a buffer (at laptop speed) • The data is transferred from the buffer to the printer (at printer speed) • …allowing user to continue using the laptop // and allowing processor to continue processing • …instead of waiting for relatively slower printer • When the buffer is empty an interrupt is sent to the laptop • …requesting more data
+338 s24-11 2(c)(i) [2] 应用 举出门铃主存中的两项数据
+1 mark each to max 2:  Current reading/data from motion sensor  Current/recent video  Instructions being executed  Start-up/BIOS/boot-up instructions
+339 s24-11 2(c)(iii) [2] 应用 结合可视门铃描述 buffer 的使用
+1 mark each to max 2:  Captured video is transmitted to buffer  … video is transmitted from buffer to smartphone  Store recent data in a buffer for the user to rewind  … instead of storing everything in secondary storage  Store readings from motion sensor  … until the microprocessor can process them  Store video from digital camera  … before moving it to secondary storage
+340 s24-12 2(b) [3] 应用 解释电脑向 VR 头显传数据时 buffer 的用法
+1 mark each to max 3:  The buffer is used as a temporary store for data going to the headset  Data is transferred into the buffer by the computer  Data is retrieved from the buffer by the headset  When the buffer is empty/full an interrupt is sent to the computer requesting more data/stopping further data being sent  When the headset has enough data/needs more data, an interrupt is sent by the headset to the computer to stop sending data from buffer
+341 s24-12 2(c) [3] 优缺点 头显选 EEPROM 而非其他 ROM 的好处
+1 mark each to max 3:  EEPROM allows frequent/multiple read/write/erase operations  … so the headset can take advantage of new features  … without fully erasing the contents of the firmware in the headset first // can erase a particular byte or the whole EEPROM  … without removing the chip(s)/firmware from the headset  ... the contents of the firmware in the headset can be changed by the user without technical expertise  Cheaper to manufacture so headset will be cheaper to purchase
+342 w24-11 3(c) [2] 优缺点 DRAM 相比 SRAM 的两个缺点
+1 mark for each bullet point (max 2) e.g. • DRAM requires constant refresh cycles unlike SRAM • DRAM has lower access speed than SRAM
+343 w24-11 3(d)(ii) [3] 应用 每 5 秒记录温度，写光盘时 buffer 如何使用
+1 mark for each bullet point (max 3) • The computer and optical disc reader/writer send and receive at different speeds • A buffer allows temporary storage of the data • … so that the computer can transfer data to the buffer at the higher speed • ... and is not held up waiting for data to transfer // so the computer can carry on with other tasks • ... so the optical disc reader/writer is not overloaded • … and so that data is transferred to optical disc reader/writer from the buffer at the slower rate
+344 w24-12 2(b) [1] 优缺点 嵌入式设备采用 DRAM 相对 SRAM 的一个优点
+1 mark from: • DRAM is less expensive to manufacture/purchase than SRAM in the embedded system • DRAM has a higher bit density per chip // more data can be stored per chip
+345 w24-12 2(c) [2] 比较 给出 EPROM 和 EEPROM 两处不同
+1 mark for each bullet point (max 2) • EPROM uses ultraviolet light to erase data whilst EEPROM uses an electrical signal to do this • EPROM has to be removed from the circuit board when changing the data whilst EEPROM remains in the circuit when the data is changed • EPROM erases all the data, EEPROM can erase parts of the data Answer
+346 w24-13 2(a) [2] 比较 比较缓冲存储器用的 DRAM 与 SRAM
+1 mark for each difference e.g. • DRAM requires constant refreshing, but SRAM does not need to be constantly refreshed • DRAM generally has greater capacities per chip, but SRAM generally has lower capacities per chip • DRAM has slower access times than SRAM
+347 w24-13 2(b) [4] 应用 电脑向磁性硬盘写入时如何利用内存缓冲区
+1 mark for each bullet point (max 4) • The computer and the hard disk drive transmit and receive at different speeds // The computer transfers data faster than the HDD can receive • The buffer is used for temporary storage • … so that the computer can transfer data to the buffer at the higher speed • ... and is not held up waiting for data to transfer • … and so that data is transferred to hard disk drive from the buffer at the slower rate
+348 s25-11 6(a)(ii) [3] 解释 程序员比较 1 GB 与 2 GB RAM，解释容量怎样影响计算机性能
+1 mark each to max 3 • More RAM means more currently running data and instructions can be stored • without needing to use virtual memory • without having to fetch the data from secondary storage first • which has a slower access time • Less latency / delay waiting for instructions / data
+349 w25-11 6(c) [3] 比较 指出 DRAM 与 SRAM 的三项差异
+1 mark per bullet point, max 3 marks • DRAM requires to be refreshed/charged SRAM does not request a refresh • DRAM stores each bit as charge SRAM uses flip-flop to store each bit • DRAM is less expensive to manufacture SRAM is more expensive to manufacture • DRAM has slower access speeds SRAM has faster access times • DRAM has higher storage/bit/data density SRAM has lower storage/bit/data density • DRAM is used in main memory SRAM is used in cache
+350 w25-11 10(b) [1] 解释 为什么 3D 打印机需要 buffer
+1 mark • To free up the processor to carry out other tasks as the rate data is received by the printer is different from the rate at which it can be processed • To manage the mismatch in speed between the processor and the peripheral / 3D printer
+351 w25-13 4(c) [3] 填表 按原位电擦、移出紫外擦、出厂后仅可写一次识别 ROM
+One mark for each correct row Description Memory Technology A read only memory where the contents EEPROM can be erased using a voltage pulse. The contents can be changed multiple times without physically removing the memory. A read only memory where the contents EPROM are erased using ultraviolet (UV) light. The memory must be physically removed to be reprogrammed. A read only memory where the contents PROM can be written only once after manufacture.
+352 s26-12 6(c) [2] 比较 描述监测器中 RAM 与 ROM 的两项差异
+1 mark for each correct point to max 2 • RAM can be changed; ROM cannot be changed // RAM can be read from and written to, ROM can only be read • RAM is volatile, ROM is non-volatile // RAM is temporary, ROM is permanent • RAM stores currently running data/instructions, ROM stores boot- up/firmware GUIDE The question asks for differences, so answers must refer to both RAM and ROM Do not accept the expansion of the acronyms, it is given in the question
+353 s26-13 8(a) [4] 描述 除 PROM 外，写出并描述另外两种 ROM
+1 mark for name, 1 mark for a matching description • EPROM • Erase using UV rays // needs removing to erase // have to erase whole device // supports many read/write cycles • EEPROM • Erase using electric signals // erase in situ // can update parts of memory // uses floating gate technology // supports many read/write cycles GUIDE No mark for expanding acronym for description.
+354 s26-13 8(c) [3] 描述 解释声音送到外接扬声器之前使用缓冲区的目的
+1 mark each • Temporary storage of data • …until the device is ready to receive it // until a sound player takes the data • Data may be sent faster than it can be received // Allows for different speed of transmission between devices • Allows processor to carry out other tasks
++457 w23-12 8(c)(ii) [3] 应用 写光盘时地址总线、数据总线与缓冲区各做什么
+1 mark for each component (max 3) Buffers • A buffer temporarily holds data until it is ready to be transmitted to the device Address Bus • The address of the data to be written to the device (in RAM) is carried on the address bus Data Bus • All data to be written to the device / buffer is carried on the data bus Answer

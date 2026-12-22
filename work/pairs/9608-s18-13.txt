@@ -1,0 +1,395 @@
+Q2
+1 A web page includes the following HTML and PHP code.
+01 <?php
+02 if(isset($_GET['mark'])) {
+03 echo "Grade: " . calculateGrade($_GET['mark']);
+04 } else {
+05 ?>
+06
+07 <form action="#" method="get">
+08 Enter Mark: <input type="text" name="mark" /><br />
+09 <input type="submit" value="Calculate" />
+10 </form>
+11
+12 <?php
+13 }
+14
+15 function calculateGrade($inputMark) {
+16 $gradeChar = "U";
+17 if($inputMark >= 80) $gradeChar = "A";
+18 else if($inputMark >= 70) $gradeChar = "B";
+19 else if($inputMark >= 60) $gradeChar = "C";
+20 else if($inputMark >= 50) $gradeChar = "D";
+21 else if($inputMark >= 40) $gradeChar = "E";
+22 return $gradeChar;
+23 }
+24 ?>
+(a) Give the identifier of two variables used in the PHP code.
+Identifier 1 ___
+Identifier 2 ___
+[2]
+(b) Give the line number where the PHP code produces an output.
+___ [1]
+(c) Describe the purpose of the expression $_GET['mark'] in line 03.
+___ [2]
+(d) State whether this PHP code will run client-side or server-side.
+___ [1]
+Q3
+2 A company writes applications (apps) for smartphones. The company has a relational database,
+PURPLEGAME, which stores the information for one of its online game apps.
+The database has three tables to store player’s details, dates when they have logged into the app
+and in-app purchase details.
+LOGIN(LoginID, PlayerID, Date)
+PURCHASE(PurchaseID, PlayerID, PurchaseDate, Cost)
+PLAYER(PlayerID, PlayerName, SkillLevel)
+(a) Draw the entity-relationship (E-R) diagram to show the relationships between the three tables.
+[2]
+(b) The database manager is concerned about data integrity.
+State what is meant by data integrity. Give an example of how the manager can ensure data
+integrity in the PURPLEGAME database.
+___ [2]
+Q4
+(c) The database designer states that the PURPLEGAME database is in Third Normal Form (3NF).
+Tick (3) one box to indicate whether this statement is true or false.
+True False
+Justify your choice.
+___ [3]
+(d) (i) The following table shows some sample data for the PLAYER table.
+PlayerID PlayerName SkillLevel
+fly918 Kylie 3
+elephant11 Mehrdad 9
+candy22 Suzi 15
+greenGrass Jason 22
+Write an SQL script to create the PLAYER table.
+___ [5]
+Q5
+(ii) The table, PLAYER, needs to be altered. A new field, DateOfBirth, needs to be added.
+Write an SQL script to add the DateOfBirth field to the PLAYER table.
+___ [2]
+Q6
+3 A computer is designed using the Von Neumann model.
+(a) Describe the role of the Arithmetic and Logic Unit (ALU) and Control Unit (CU) in the Von
+Neumann model.
+ALU ___
+CU ___
+[4]
+(b) Describe the role of the Status Register and Program Counter (PC).
+Status Register ___
+PC ___
+[4]
+Q7
+(c) H is a register. The current contents of H are:
+1 1 0 0 0 0 0 1
+The current contents of register H represent an unsigned binary integer.
+(i) Convert the value in register H into denary.
+___ [1]
+(ii) Convert the value in register H into hexadecimal.
+___ [1]
+(iii) The current contents of register H represent a two’s complement binary integer.
+Convert the value in register H into denary.
+___ [1]
+(iv) State why register H does not currently contain a Binary Coded Decimal (BCD).
+___ [1]
+Q8
+4 Parity bits can be used to verify data.
+(a) The following binary number is transmitted using odd parity.
+Add the missing parity bit.
+Parity
+bit
+0 1 1 1 0 1 0
+[1]
+(b) In the following parity block, the first column contains the parity bits, and the last row contains
+the parity byte. A device transmits the data using even parity.
+Circle the error in the data being transmitted.
+Parity Data bit
+0 0 1 1 0 1 0 1
+1 1 1 1 1 0 0 1
+1 0 1 0 1 0 0 0
+0 0 0 1 1 0 1 1
+Parity 0 1 1 1 1 1 0 1 byte
+[1]
+(c) Four error detection measures are shown.
+Draw one line from each error detection measure to indicate whether it is verification or
+validation.
+Error detection measure
+Type check
+Proof reading Verification
+Check digit Validation
+Checksum
+[4]
+Q9
+Question 5 begins on the next page.
+Q10
+5 (a) A student needs to design a logic circuit to model the requirements for membership of a
+snooker club. Membership (X) depends on four criteria, as shown in the table:
+Description of Binary Parameter Condition parameter value
+1 True
+A Over 18
+0 False
+1 True
+B Recommended
+0 False
+1 True
+C Full-time
+0 False
+1 True
+D Retired
+0 False
+Membership is approved (X = 1) if the person:
+• is over the age of 18 and has been recommended by a pre-existing member and
+• either is working full-time or is retired, but not both.
+Draw a logic circuit to represent the membership requirements.
+A
+B
+X
+C
+D
+[3]
+Q11
+(b) Complete the truth table for the logic expression: X = (A XOR B) AND NOT C
+Working space A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q12
+6 A black and white bitmap image is shown.
+(a) State the minimum number of bits needed to represent each pixel in this image.
+___ [1]
+(b) Run-length encoding (RLE) is used to store the image with the following colour codes.
+Colour Code
+Black 1A
+White 3B
+Show how run-length encoding is used to store the image.
+___ [3]
+(c) An image has 30 different colours.
+State the minimum number of bits needed to represent each pixel in the 30-colour image.
+___ [1]
+Q13
+(d) When the image is saved, a header is added to the file.
+State the purpose of the file header. Give two examples of the file header contents.
+Purpose ___
+Example 1 ___
+Example 2 ___
+[3]
+(e) Graphics software is used to edit a digital photograph.
+Give three features of graphics software that can be used to edit the photograph.
+Describe the effect each has on the photograph.
+Feature 1 ___
+Effect ___
+Feature 2 ___
+Effect ___
+Feature 3 ___
+Effect ___
+[6]
+Q14
+7 A zoo has a computer system for the visitors to access multimedia content about the zoo and its
+animals.
+(a) The users interact with the computer system through touchscreens.
+Describe the internal operation of a touchscreen.
+___ [4]
+(b) (i) Give one output device, other than a touchscreen, that may be part of this computer
+system.
+___ [1]
+(ii) Give two input devices, other than a touchscreen, that may be part of this computer
+system. State how each device will be used by the visitors.
+Device 1 ___
+Use ___
+Device 2 ___
+Use ___
+[4]
+Q15
+(c) Give the most appropriate secondary storage device for this computer system.
+Describe two reasons for your choice.
+Device ___
+Reason 1 ___
+Reason 2 ___
+[5]
+(d) This computer system has Random Access Memory (RAM) and Read Only Memory (ROM).
+State what will be stored in RAM and ROM for this computer system.
+RAM ___
+ROM ___
+[2]
+M3
+1(a) 1 mark for each variable name 2
+$gradeChar
+$inputMark
+1(b) 03 1
+1(c) • Gets the value stored in the text box / input field “mark”... 2
+• To be used as a parameter in calculateGrade
+1(d) Server-side 1
+2(a) 1 mark for each correct relationship 2
+2(b) 1 mark for description 2
+• Ensure data is consistent / accurate // keep data consistent / accurate
+1 mark for example from:
+e.g.
+• Validation rules
+• Referential integrity
+• Verification
+• Input masks
+• Setting data types
+• Removing redundant data
+• Backup data
+• Access controls
+• Audit trail
+2(c) 1 mark for the correct box ticked 3
+True False
+9
+1 mark per bullet for justification, max 2
+• No repeated attributes // data is atomic // No partial dependencies (no dual
+keys)
+• No non-key / transitive dependencies
+M4
+2(d)(i) 1 mark per bullet 5
+• CREATE TABLE PLAYER and ();
+• PlayerID and PlayerName as VARCHAR and commas
+• SkillLevel as INT and comma
+• PRIMARY KEY(PlayerID)
+• An appropriate NOT NULL
+CREATE TABLE PLAYER(
+PlayerID: varchar NOT NULL,
+PlayerName: varchar,
+SkillLevel: int,
+PRIMARY KEY(PlayerID),
+);
+2(d)(ii) 1 mark per bullet 2
+• ALTER TABLE PLAYER
+• ADD DateOfBirth Date;
+3(a) 1 mark per bullet to max 2 for each group 4
+• ALU performs arithmetic operations
+• And logical operations / comparisons
+• Control Unit sends / receives signals
+• Synchronises operations
+• to control operations // execution of instructions
+• Accept by example e.g. Input output // flow of data
+3(b) 1 mark per bullet to max 2 for each group 4
+• Status Register is interpreted as independent bits / flags
+• Each flag is set depending on an event
+• An example: addition overflow / result of operation is zero etc.
+• Program Counter stores the address
+• of the next instruction to be fetched
+3(c)(i) 193 1
+3(c)(ii) C1 1
+3(c)(iii) − 63 1
+3(c)(iv) The first 4 bits / first nibble (would give 12 which) is > 9 / 2 digits (which is not valid 1
+for BCD)
+M5
+4(a) Parity bit 1
+1 0 1 1 1 0 1 0
+4(b) 1 mark for correctly circled bit 1
+Parity
+Data
+bit
+0 0 1 1 0 1 0 1
+1 1 1 1 1 0 0 1
+1 0 1 0 1 0 0 0
+0 0 0 1 1 0 1 1
+Parity
+0 1 1 1 1 1 0 1 byte
+4(c) 1 mark for each correct line 4
+Error detection measure
+Type check
+Verification
+Proof reading
+Check digit Validation
+Checksum
+M6
+5(a) 1 mark per correct gate with correct inputs 3
+5(b) 1 mark for each correct pair of lines 4
+A B C Working space X
+0 0 0 0
+0 0 1 0
+0 1 0 1
+0 1 1 0
+1 0 0 1
+1 0 1 0
+1 1 0 0
+1 1 1 0
+6(a) 1 1
+6(b) 1 mark for correct method (colour code and number of pixels) 3
+1 mark for first 7 groups correct
+1 mark for remainder correct
+• 3B9 1A3 3B3 1A2 3B1 1A2 3B2
+• 1A1 3B3 1A1 3B2 1A2 3B1 1A2 3B3 1A3 3B9
+6(c) 5 1
+M7
+6(d) 1 mark for purpose 3
+• Stores data about the file contents/image/metadata
+Max 2 marks for examples of contents
+• Confirmation that the file is a BMP // confirmation of file type
+• File size
+• Location / offset of image data within the file
+• Dimensions of the image (in pixels) // image resolution
+• Colour depth (bits per pixel, 1, 4, 8, 16, 24 or 32)
+• Type of compression used (if any)
+6(e) 1 mark for naming tool, 1 mark for describing effect on the photograph 6
+e.g.
+• Resize
+• Increase / decrease the size of the image
+• Crop
+• Remove part of the image
+• Blur
+• Reduce the focus
+• Red eye reduction
+• Reduces red (light reflected from human eyes)
+7(a) 1 mark per bullet to max 4 4
+• Resistive (screen) consists of two charged plates
+• Pressure causes the plates to touch
+• Completing the circuit
+• Point of contact registered
+• Coordinates used to calculate the position
+• Capacitive (screen) made from materials that store electric charge
+• When touched charge transferred to the finger
+• Sensors at the (screen) corners detect the change
+• Point of contact registered
+• Coordinates used to calculate the position
+7(b)(i) 1 mark for suitable device 1
+e.g.
+• Speaker
+• Headphones
+M8
+7(b)(ii) 1 mark for naming input device 1 mark for use in this scenario, for max 2 devices 4
+e.g.
+• Microphone
+• ...visitor says commands / search criteria for the computer to respond to
+• Keyboard
+• ...visitor types key words to look for
+• Mouse
+• ...visitor controls cursor to navigate / select
+• Trackpad
+• ...visitor uses finger to control cursor to navigate / select
+7(c) 1 mark for device 5
+(Internal) hard drive / solid state drive
+1 mark per bullet. Max 2 marks for each reason, max two reasons
+e.g.
+Hard drive
+• Large capacity...
+• to store videos / images / sound files with large file sizes
+• Reasonably fast access speed...
+• Users will not have to wait for videos to load
+• Inexpensive per unit storage...
+• If a large number of needed for different exhibits, the cost can be kept low
+• Does not need to be moved «
+• So moving parts unlikely to be damaged
+• Slower degradation of data «
+• So will last longer / be more reliable under heavy use
+Solid state
+• Large capacity«
+• To store videos/images/sound files with large file sizes
+• Fast access speed...
+• Users will not have to wait for videos to load
+• Reliable...
+• Can be dropped/damaged and will likely still work / no moving parts
+• Quiet...
+• No moving parts
+M9
+7(d) 1 mark for a correct reason for RAM, 1 mark for a correct reason for ROM 2
+RAM
+• Currently running data / video / music / images / software
+ROM
+• Boot up instructions / OS kernel

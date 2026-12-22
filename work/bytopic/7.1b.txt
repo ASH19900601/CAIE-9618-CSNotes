@@ -1,0 +1,36 @@
+753 s21-11 1(d) [2] 定义 Anya 扫描前检查图片版权，描述 copyright 的含义
+1 mark per bullet point to max 2 • The formal and legal rights to ownership // intellectual property rights • Protects against unauthorised reproduction of work • Provides for legal right of redress Answer
+754 s21-12 2(c) [4] 填表 按能否改源码、必须先付费、可再分发、保证试用四项特征逐行勾选所有适用的游戏软件许可
+1 mark for each correct column Free Open Commercial Statement Software Source Shareware Software Foundation Initiative The user can edit   the source code The user must always pay before  being able to use the software The user can redistribute the    software The user always  gets a trial period
+755 s22-11 5(b) [2] 应用 程序员希望用户能修改、改进并再发布软件，指出两种适用的许可类型
+1 mark each:  Open Source Initiative  Free Software Foundation
+756 w22-13 8(a)(i) [2] 解释 解释为什么以 open source licence 发布程序
+1 mark for each bullet point (max 2): • to allow users to customise the code • to allow errors to be reported / identified / fixed by users • to allow additional features to be added to the code • to allow for collaboration
+757 w22-13 8(a)(ii) [2] 优缺点 程序员采用商业许可有何好处
+1 mark for each correct point (max 2) Example: • enables the program to be copyrighted • prevents illegal changes to the program / protects the source code • prevents illegal copies of the program being made • a fee can be charged for the program
+758 s23-13 5(b) [4] 应用 为向公众销售的游戏选择软件许可并论证
+1 mark for appropriate licence; 1 mark for each point to max 3  Commercial software licence  User has to pay for the product so the programmer can gain an income  Enables the program to be copyrighted  ... so the user cannot legally edit the program // the programmer retains control over product  … and can take legal action against people who attempt to illegally copy it /sell it on  Shareware licence  Enables the program to be copyrighted  The user cannot legally edit the program so the developer retains control over product  User can try the program for free and then pay for the full game which allows the programmer to gain an income  so more people can experience it and therefore be more likely to buy it Answer M
+759 w23-13 6(a) [2] 优缺点 以 shareware 分发对程序员的两个好处
+1 mark for each bullet point (max 2). • Users are able to trial the program and may offer the programmer constructive feedback • More people might try the program because the trial is free of charge • Allows bugs to be found and corrected on a wide range of computer system configurations improving the programmer’s original program • Users that find the trial useful will buy the program so programmer gets income • Allows the program to be copyrighted and so protects the programmer’s intellectual property rights // no illegal modification allowed
+760 w24-11 7(a) [2] 优缺点 以 shareware 许可发行的两个好处
+1 mark for each bullet point (max 2) • The user can test/trial the program before purchasing to see whether it meets needs • There is no initial cost • Users who try the software may spread the word so the developer gets more custom • The developer can get feedback to improve the program
+761 w24-11 7(b) [2] 优缺点 以商业许可发行的两个好处
+1 mark for each bullet point (max 2) • The owner/developer can earn a fee • Comprehensive support is usually offered so problems can be easily solved • The software is usually well tested so few bugs Answer
+762 w24-12 5(b)(i) [3] 应用 企业要自行改源码又付费请开发者维护更新，选许可并说明
+Type of software licence 1 mark for • Open Source Initiative // Free Software Foundation Reason for choice: 1 mark for each bullet point (max 2) • Allows program source code to be examined • … so that the business can adapt/modify the program to meet their needs • Allows the programmer to earn money for the software and updates
+763 w24-12 5(b)(ii) [2] 解释 为什么程序员要让程序受版权保护
+1 mark for each bullet point (max 2) • To identify themselves as the owner/author // To gain formal recognition of ownership • To allow for legal consequences if anyone steals/copies it • To restrict competition
+764 w24-13 5(a) [3] 填表 按收费且封闭、可试用、自行修改源码判断许可
+1 mark for each correct licence Statement Software Licence A fee is charged for the software. The source code Commercial cannot be accessed. Users do not get a free trial. Users can try the software before buying it. Users Shareware may not be able to access all features during the trial. Software is usually free of charge. Users can access Open Source // the source code and alter the program to their needs. Free software
+765 s25-12 3(c)(i) [3] 描述 描述标签翻译程序采用的 commercial software licence 的特点
+1 mark each to max 3 • The program is usually sold for a fee • Users have no access to source code • It protects the intellectual rights of the programmer / developer • Users cannot legally alter or share the program • There are limitations on the use of the software e.g. number of times it can be installed • Support and maintenance is usually provided e.g. updates, bug fixes etc.
+766 s25-12 3(c)(ii) [3] 解释 解释 open source software licence 为何可能不适合商品标签翻译朗读程序
+1 mark each to max 3 e.g. • The source code would be accessible therefore it could be changed • which might lead to the program outputting an incorrect response • so people could purchase the wrong item • which might have serious consequences // by example e.g. allergies
+767 w25-12 2(a) [4] 填表 描述 copyright、Open Source、shareware、software licence
+1 mark for each correct row, max 4 marks Term Description Copyright Gives the holder the legal right of ownership of intellectual property Open Source Software can be freely copied, distributed or (Initiative) adapted Shareware Gives the user a trial period / limited functionality before a payment/sign up may be required Software A (legal) agreement that defines the rights and Licence terms of usage for the software
+768 w25-12 10(b) [2] 描述 描述 Free Software
+1 mark per bullet point, max 2 • The software is free of restrictions • The software is not necessarily free of charge • The source code comes with the program // A user can edit the source code to add functionality / suit their needs • Users can share the software with others
+769 w25-13 8(c) [2] 应用 允许他人修改并再发布 OS 的两种许可
+1 mark per bullet point, max 2 marks • Open Source (Initiative) • Free Software (Foundation)
+770 s26-11 2(d) [3] 填表 按试用后收费、付费不见源码、附源码可改及分发识别许可
+1 mark for each correct licence Software licence Description Shareware The software is released on a trial period. After the trial period ends, a fee may be required to continue using the software. Commercial // proprietary The software is purchased for a fee. There is no access to the source code. Open source initiative // The software is released with the source code. The free software software can be changed and distributed with the changes under the same licence restrictions. GUIDE Do not accept copyleft for open source Do not accept freeware for open source

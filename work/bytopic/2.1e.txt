@@ -1,0 +1,14 @@
++185 w23-12 6(a) [3] 应用 音乐会实时视频流应选有损还是无损，给出理由
+1 mark for each bullet point (max 3) Lossy compression (ticked) • Loss of quality will not be noticed • Needs to be viewed in real time so less bandwidth needed if file size smaller • Smaller file sizes will reduce buffering so the video will play more smoothly • Viewers may watch on different devices, so may not need high quality resolution Lossless compression (ticked) • Original recording may not have been made in high resolution • Could be streaming to high bandwidth devices • The reduction in the file size is sufficient for the receiving device • Viewers do not want any loss of quality
++195 s25-11 2(b)(i) [4] 解释 说明为什么实时视频会议在传输前要压缩视频
+1 mark each to max 4 e.g. • Video is data-intensive • The file size needs reducing in order to • reduce the amount of bandwidth used • and reduce buffering • This means people are not behind in the conversation • and people with lower bandwidth can still take part
++196 s25-11 2(b)(ii) [3] 应用 在 lossy 与 lossless 中为实时视频会议选择更合适的压缩方法并论证
+No mark for choice but lossy is most appropriate 1 mark each to max 3 e.g. • Reduces file size more than lossless • so significantly less bandwidth / data is needed • so buffering is reduced even more than with lossless • Data can be removed which cannot be seen • reducing quality without impacting experience • for example, because resolution of video can be reduced // sample rate of audio can be reduced
+272 s24-11 2(e)(i) [1] 定义 定义 bit streaming
+1 mark for: Continuous ordered flow of bits over a communication path
+273 s24-11 2(e)(ii) [2] 比较 给实时和点播串流两处差别
+1 mark each to max 2:  Real-time is direct from source whereas on-demand is pre- recorded/downloaded to view later  Real-time cannot be re-watched, on-demand can be paused, re-watched etc.  Real-time plays continually, on-demand downloads sections/blocks and cannot play until next section is downloaded
+274 w24-13 9(c) [4] 应用 解释实时视频会议中的 bit streaming
+1 mark for each bullet point (max 4) • Data is compressed before transmitting • The video and audio are transmitted continuously as a series of bits • The video is uploaded to a media server • On download, the media server sends the data to a buffer • The buffer stores data from server until the receiving device can process it • The receiving device receives the bit stream from the buffer
+275 s25-11 2(a) [4] 解释 解释软件公司程序员开视频会议时 real-time bit streaming 如何传送数据
+1 mark each to max 4 • Video is transmitted continuously • as a series of bits • The video is uploaded to a media server • The users download from the media server • On download, the media server sends the data to a buffer on the user's device • buffer is used when there is a difference in speed between transmission and receipt • Buffer stores data from server until recipient can receive it • Recipient views bit stream from the buffer

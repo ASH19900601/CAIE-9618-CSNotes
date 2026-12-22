@@ -1,0 +1,186 @@
+1 s21-11 1(c)(i) [1] 计算 将颜色代码 #FC238A 中的十六进制红色分量 FC 转为十进制
+252
+2 s21-11 1(c)(ii) [3] 计算 给绿色分量 00100011 加十进制 15，用二进制加法列式并写出结果
+1 mark per bullet point • Converting 15 to binary 0000 1111 • Method for addition • Final answer 0010 0011 + 0000 1111 0011 0010 1 111
+3 s21-11 1(c)(iii) [3] 计算 用补码从 00100011 减去十进制 10，展示过程并用二进制作答
+1 mark per bullet point • Converting −10 to two's complement binary 1111 0110 • Adding values • Final answer 0001 1001 10 = 0000 1010 –10 = 1111 0110 0010 0011 + 1111 0110 0001 1001 11 11
+4 s21-12 4(b)(i) [1] 计算 将地址 300 中的无符号二进制数 01100110 转成十进制
+102
+5 s21-12 6(c)(i) [1] 计算 已知 Unicode 字符 ‘1’ 的十进制值为 49，写出其十六进制值
+31
+6 w21-11 1(a) [5] 配对 将 8 bits、8000 bits、1000 kilobytes、1024 mebibytes、8192 bits 各连到一个等值单位
+1 mark for each correct line 1 kibibyte 8 bits 1 gigabyte 8000 bits 1 byte 1000 kilobytes 1 kilobyte 1024 mebibytes 1 gibibyte 8192 bits 1 megabyte 1 mebibyte
+7 w21-11 1(b)(i) [2] 计算 用二进制计算 10101010 + 00110111，列出过程
+1 mark for answer 1 mark for working e.g. 1010 1010 0011 0111 1110 0001 1 1 1 1 1 1
+8 w21-11 1(b)(ii) [1] 描述 说明两个二进制整数相加时何时会发生 overflow
+The result is a larger number than can be stored in the given number of bits. // The result is greater than 255
+9 w21-11 1(c) [1] 计算 把十六进制 F0 转成十进制
+240
+10 w21-12 4(a) [1] 计算 将寄存器中的 11001101 视为无符号整数，转为十进制
+205
+11 w21-12 4(b) [1] 计算 将寄存器中的 11001101 视为 8 位二进制补码，转为十进制
+– 51
+12 w21-12 4(c) [1] 计算 把寄存器中的 11001101 转为十六进制
+CD
+13 w21-12 4(d) [1] 解释 说明为何 11001101 不能解释成 BCD
+1 mark for: The denary value in each group of 4 bits is greater than 9 // the denary value in each nibble is greater than 9
+14 w21-12 4(e)(i) [2] 计算 将两个寄存器的 00111101 与 00101101 相加，写出过程
+1 mark for working, 1 mark for answer 0011 1101 +0010 1101 0110 1010 111 1 1
+15 w21-12 4(e)(ii) [2] 计算 用寄存器 1 的 00111101 减去寄存器 2 的 00101101，写出过程
+1 mark for working, 1 mark for answer 0011 1101 +1101 0011 (two’s complement) 0001 0000 1111 111 Answer
+16 s22-11 1(a) [1] 比较 说明 tebibyte 与 terabyte 的区别
+1 mark for: one tebibyte is 1024 gibibytes and one terabyte is 1000 gigabytes
+17 s22-11 1(b) [1] 计算 将十进制有符号整数 −100 转成 8 位二进制补码
+1001 1100
+18 s22-11 1(c) [2] 计算 将十进制 251 转为十六进制并写出过程
+1 mark for working e.g.  Dividing by 16 // converting to binary (11111011) 1 mark for answer FB
+19 s22-11 1(d) [1] 计算 将无符号二进制整数 01010000 和 00111110 相加
+1000 1110 Answer
+20 s22-12 3(c) [1] 计算 将正二进制整数 01111110 转换成十六进制
+7E
+21 s22-12 3(e) [3] 计算 将 127 和 12 转为 8 位二进制，再以二进制算 12 − 127，写出过程
+1 mark per point  Correct conversion to binary 01111111 (127) and 00001100 (12)  Working e.g. turning 01111111 into two's complement 10000001  Answer: 1000 1101 Answer M
+22 s22-13 1(b) [5] 填表 把十六进制 11 转十进制，写无符号 8 位最小值，将十进制 87、240、−20 分别转 BCD、十六进制、8 位补码
+1 mark for each correct value Statement Answer The hexadecimal value 11 represented in denary 17 The smallest denary number that be represented by an 0 unsigned 8-bit binary integer The denary number 87 represented in Binary Coded 1000 0111 Decimal (BCD) The denary number 240 represented in hexadecimal F0 The denary number –20 represented in 8-bit two’s 1110 1100 complement binary
+23 w22-11 1(a)(i) [1] 计算 将无符号二进制整数 00100111 转为十进制
+39
+24 w22-11 1(a)(ii) [1] 计算 将 BCD 00100111 转为十进制
+27
+25 w22-11 1(a)(iii) [1] 计算 将 8 位补码 11100111 转为十进制
+−25
+26 w22-11 1(b) [2] 计算 用二进制计算 10110011 − 01110101，写出过程
+1 mark for working, 1 mark for answer (0011 1110) Working using borrowing: 1 10 10 1 0 10 0 0 10 10 1 0 1 1 0 0 1 1 0 1 1 1 0 1 0 1 - 0 0 1 1 1 1 1 0 Working using two’s complement: 1 0 1 1 0 0 1 1 Two’s complement 1 0 0 0 1 0 1 1 + (1) 0 0 1 1 1 1 1 0 1 1
+27 w22-12 2(a)(i) [1] 计算 将补码二进制整数 10010110 转为十进制
+–106
+28 w22-12 2(a)(ii) [1] 计算 将无符号二进制整数 10010110 转为十六进制
+96
+29 w22-12 2(a)(iii) [2] 计算 将无符号二进制整数 10010101 转为 BCD，写出过程
+1 mark for each bullet point: • 149 decimal • 0001 0100 1001
+30 w22-12 2(b) [1] 计算 计算二进制加法 10001100 + 01000110
+1101 0010 Answer
+31 w22-13 9(a)(i) [1] 计算 无符号 10010011 转十六进制
+93
+32 w22-13 9(a)(ii) [1] 计算 无符号 10010011 转十进制
+147
+33 w22-13 9(b) [2] 优缺点 用 BCD 表示数值的两点好处
+1 mark for each correct benefit (max 2) Examples: • straightforward to convert to / from BCD and denary • ... so it is less complex to encode and decode for programmers • easier for digital equipment use BCD to display output information • can represent monetary values exactly Answer
+34 s23-11 3(d)(i) [1] 比较 比较 kibibyte 与 kilobyte
+1 mark from  Kibibyte is 1024 bytes and kilobyte is 1000 bytes  Kibibyte is binary prefix and kilobyte is denary prefix
+35 s23-11 3(d)(ii) [1] 计算 964 转为 BCD
+1001 0110 0100
+36 s23-11 3(d)(iii) [1] 计算 11110010 转十六进制
+F2
+37 s23-11 3(d)(iv) [2] 计算 写出 8 位补码的最小数和最大数
+Smallest: 10000000 Largest: 01111111
+38 s23-11 3(d)(v) [2] 计算 10110000 与 00011011 相加，列出过程
+1 mark for working 1 mark for answer 1 0 1 1 0 0 0 0 + 0 0 0 1 1 0 1 1 1 1 0 0 1 0 1 1 1 1
+39 s23-12 4(a) [1] 计算 16 位能表示多少种不同的值
+216 // 65536
+40 s23-12 4(b) [2] 计算 用 8 位反码表示 −120 并列式
+1 mark for working; 1 mark for answer  Working: +120 = 0111 1000  Answer: 1000 0111
+41 s23-12 4(c) [2] 计算 十六进制 A04 转十进制，展示过程
+1 mark for working; 1 mark for answer  Working: A04 = (10 * 162) + 4 // A04 = (10 * 256) + 4 // A04 = 1010 0000 0100  Answer: 2564
+42 s23-13 7(a) [3] 配对 将 8 位补码最小、最大和无符号最大值连到十进制数
+1 mark for each correct line Description Denary value The smallest integer that can 127 be represented in 8-bit two's complement. 127 255 128 The largest integer that can be represented in 8-bit two's complement. 256 256 128 The largest unsigned integer that can be represented in 8 bits. 255
+43 w23-12 3(a) [1] 比较 比较 kibibyte 和 megabyte
+1 mark for: Either • kibibyte = 1,024 bytes // 210 bytes and megabyte = 1000 kilobytes //1 000 000 bytes // 103 kilobytes // 106 bytes Or • kibi is binary prefix and mega is denary prefix
+44 w23-12 3(b)(i) [1] 计算 将 −196 表示为 12 位补码
+1111 0011 1100
+45 w23-12 3(b)(ii) [1] 计算 将 BCD 100001100101 转成十进制
+865
+46 w23-12 3(b)(iii) [1] 计算 无符号 000111010110 转十进制
+470
+47 w23-12 3(c) [2] 应用 指出 BCD 一项实际用途并说明为什么适合
+1 mark for a correct application 1 mark for a corresponding justification • An application that performs financial / banking calculations • ... because it is difficult to represent decimal values exactly in normal binary and financial transactions use only two decimal places and must be accurate, no accumulating errors Or • Electronic displays, e.g. calculators, digital clocks • ... because visual displays only need to show individual digits • ... because conversion between denary and BCD is easier Or • The storage of the date and time in the BIOS of a PC • ... because conversion with denary is easier Answer
+48 s24-11 7 [3] 计算 把 10011110、01100001、00011001 做 8 位二进制加法
+1 mark each:  Working – carried values clearly indicted  Correct answer 0001 1000  Overflow clearly indicated as overflow Example: 1 0 0 1 1 1 1 0 0 1 1 0 0 0 0 1 + 0 0 0 1 1 0 0 1 (1) 0 0 0 1 1 0 0 0 1 1 1 1 1 1 1 ___ (carries)
+49 s24-12 7(a) [1] 判断 从 3300 KiB、0.3 MB、3 MiB 和 3300 kB 选最大文件
+1 mark for: 3300 kibibytes
+50 s24-12 7(b) [3] 计算 将十进制 100 减 10 改用二进制计算
+1 mark each:  Converting 100 to binary 0110 0100 and 10 to binary 0000 1010  Subtraction method - converting 10 to – 10 and adding // direct subtraction …  … correct answer 0101 1010 Method 1: Converting to -10 and adding: Binary for +10 is 0000 1010 Binary for –10 is 1111 0110 Binary for 100 is 0110 0100 100 + (-10): 0 1 1 0 0 1 0 0 +1 1 1 1 0 1 1 0 (1) 0 1 0 1 1 0 1 0 Carries: 1 1 0 0 1 0 0 0 Method 2: Direct Subtraction Borrows: 0 0 0 1 1 0 1 0 0 1 1 0 0 1 0 0 – 0 0 0 0 1 0 1 0 0 1 0 1 1 0 1 0
+51 s24-12 7(c) [2] 计算 十六进制 C0F 转十进制并列式
+1 mark for working: 1100 0000 1111 // 2048 + 1024 + 8 + 4 + 2 + 1 // (12 * 162) + 15 // (12 * 16 * 16) + 15 // 3072 + 15 1 mark for correct answer: 3087
+52 s24-13 1(a) [4] 填空 填 KiB 和 MB 前缀类别、3 KiB 对应的 bytes 及 2 TB 对应的 GB
+1 mark for each correct answer:  binary  3072  denary/decimal  2000 A kibibyte has a binary prefix. Three kibibytes is the same as 3072 bytes. A megabyte has a decimal/denary prefix. Two terabytes is the same as 2000 gigabytes.
+53 s24-13 1(b) [1] 计算 十进制 241 转十六进制
+1 mark for correct answer: F1
+54 s24-13 1(c) [1] 定义 什么是二进制加法 overflow
+1 mark for a correct answer: The answer is too long to be represented in the same number of bits as the binary numbers being added
+55 w24-11 1(a) [1] 比较 给出 tebibyte 与 gigabyte 一个差别
+1 mark for: • A tebibyte = 1024 gibibytes / 1 048 576 kibibytes / 240 bytes whereas a gigabyte = 1000 megabytes / 1 000 000 kilobytes / 109 bytes • Tebi is binary prefix giga is denary prefix
+56 w24-11 1(b)(i) [1] 计算 无符号二进制 110001100111 转十六进制
+1 mark for: C67
+57 w24-11 1(b)(ii) [1] 计算 补码 100110010111 转十进制
+1 mark for: −1641
+58 w24-11 1(b)(iii) [1] 计算 BCD 010101110011 转十进制
+1 mark for: 573
+59 w24-11 1(c) [2] 计算 用二进制从补码 01001010 中减十进制 23
+1 mark for working 1 mark for answer. Working Using the two’s complement and adding: 23 in binary = 00010111 so minus 23 is 11101001 0100 1010 + 1110 1001 (1)0011 0011 Direct subtraction: 0100 1010 – 0001 0111 0011 0011 Answer: 0011 0011
+60 w24-11 1(d) [1] 解释 说明二进制加减导致溢出的原因
+1 mark from: • The answer cannot be represented in the number of bits available • The answer is larger than the maximum positive number that can be stored in the register • The answer is smaller than the most negative number that can be stored in the register
+61 w24-13 8(a) [1] 计算 十六进制 1FAB 转十进制
+1 mark for: Denary value: 8107
+62 w24-13 8(b) [3] 计算 解释如何把补码 10011111 转十进制并写答案
+1 mark for each bullet point for the method (max 2) e.g. • Flip each bit then add 1 … • … method of converting the new binary number into denary • Most significant 1 bit is treated as the corresponding negative denary value … • … add the other positive corresponding denary values 1 mark for correct conversion Denary value: −97
+63 s25-11 3(b)(ii) [1] 计算 把 Unicode 字符 ❮ 的二进制值 0010 0111 0110 1110 转成十进制
+1 mark for: 10,094
+64 s25-11 3(b)(iii) [1] 计算 把 Unicode 字符 ⅀ 的十六进制值 2140 转成十进制
+1 mark for: 8,512
+65 s25-12 2(a) [2] 计算 把十进制整数 558 转成 12 位二进制和十六进制
+1 mark for: 0010 0010 1110 1 mark for: 22E
+66 s25-12 2(b)(i) [1] 计算 把 8 位二进制补码 11100010 转成十进制
+1 mark for: -30
+67 s25-12 2(b)(ii) [2] 计算 用二进制写出 8 位 two’s complement 可表示的最小、最大整数
+1 mark for smallest, 1 mark for largest Smallest: 1000 0000 Largest: 0111 1111
+68 s25-12 2(c) [2] 应用 举出一个 BCD 的应用并说明采用它的原因
+1 mark for application and 1 mark for corresponding justification e.g. • an application that performs financial / banking calculations • because financial transactions use only two decimal places and must be accurate, no accumulating / rounding errors and it is difficult to represent decimal values exactly in normal binary. Or • electronic displays • because visual displays only need to show individual digits • because conversion between denary and BCD is straightforward Or • The storage of the date and time in the BIOS of a PC • because conversion between denary and BCD is more straightforward Or • Barcode systems • because conversion between denary and BCD can be accurately completed
+69 s25-13 7(b) [1] 计算 11110101 加 10110001，显示过程并保留溢出位
+1 mark for 1 1 1 1 0 1 0 1 +1 11 01 11 1 0 0 01 1 (1) 1 0 1 0 0 1 1 0 Answer: (1) 1010 0110
+70 s25-13 7(c) [2] 计算 用二进制算 01100100 − 00011110
+1 mark for showing binary subtraction (any method) Direct subtraction: 0 1 1 10 10 11 10 0 -0 0 01 11 11 11 1 0 0 1 0 0 0 1 1 0 Adding the two’s complement: 0 1 1 0 0 1 0 0 +1 11 11 1 0 0 0 1 0 (1) 0 1 0 0 0 1 1 0 1 mark for answer 0100 0110
+71 w25-11 1(a)(i) [1] 计算 101100111010 转十六进制
+B3A
+72 w25-11 1(a)(ii) [1] 计算 十进制 108 转 BCD
+0001 0000 1000
+73 w25-11 1(a)(iii) [2] 计算 12 位补码 111110111100 转十进制，写过程
+1 mark for the working 1 mark for the correct denary value Working: Method 1: 1111 1011 1100 Flip the bits 0000 0100 0011 Add 1 0000 0000 0001 + 0000 0100 0100 Method 2: -2048 + 1024 + 512 + 256 + 128 + 32 + 16 + 8 + 4 // -128 + 32 + 16 + 8 + 4 Denary value: -68
+74 w25-11 1(b)(i) [1] 计算 用 8 位寄存器相加 10110011 和 01111000
+(1) 00101011
+75 w25-11 1(b)(ii) [2] 定义 指出并描述二进制加法可能发生的错误
+1 mark per bullet point, max 2 marks • An overflow error occurs • The answer cannot be represented in the number of bits available // The answer is larger than the maximum positive number that can be stored in the register // The answer is smaller than the most negative number that can be stored in the register
+76 w25-12 6(b) [1] 计算 将三个字节转十进制并按题给单词表译码
+1 mark for correct words in the correct order Binary Value 0011 1000 0011 1100 0011 1110 Word Science is Amazing!
+77 w25-12 7(a) [1] 计算 8 位寄存器中相加 10000111 和 00111001
+1 mark for the correct answer 1100 0000
+78 w25-12 7(c)(i) [1] 计算 ASCII 字符 h 的十进制码是 104，写其 BCD
+1 mark for the correct answer 0001 0000 0100
+79 w25-12 7(c)(ii) [1] 计算 把 h 的码值 104 表示成十六进制
+1 mark for the correct answer 68
+80 w25-13 2(a) [3] 判断 找 F139、1600 万种振幅、IPv4、256 色、IPv6、65000 各自的最少位数
+3 marks for 6 correct ticks 2 mark for 4 or 5 correct ticks 1 mark for 2 or 3 correct ticks Example of data Number of bits 4 8 16 24 32 64 128 the hexadecimal ✓ value F139 16 000 000 unique ✓ amplitude values an IPv4 address ✓ 256 unique colours ✓ an IPv6 address ✓ the denary value ✓ 65 000
+81 w25-13 2(b) [1] 计算 −108 转 12 位补码
+1 mark 1111 1001 0100
+82 w25-13 2(d) [1] 计算 二进制 1110001100111011 转十六进制
+1 mark E33B
+83 s26-11 1(a)(i) [4] 填表 按 Unicode 表补四个十进制、二进制和十六进制数
+1 mark for each correct value Character Denary Binary Hexadecimal 489 0001 1110 1001 1E9 @ 64 0100 0000 40 Ώ 911 0011 1000 1111 38F ᗖ 5590 0001 0101 1101 0110 15D6 GUIDE Correct answers only
+84 s26-11 1(b) [1] 计算 8 位补码 01101011 转十进制
+107 GUIDE Correct answer only
+85 s26-11 1(c) [2] 计算 从 01101011 中用二进制减去十进制 30
+1 mark for correct working • showing/working binary subtraction 1 mark for correct answer • 0100 1101 Method 1: Change +30 to -30 and add Method 2: Direct Subtraction 30 in binary: 0001 1110 0110 1011 –0001 1110 Flip bits: 1110 0001 0100 1101 +0000 0001 11 1 Carries Add the 1: 1110 0010 Add –30: 0110 1011 1110 0010 (1) 0100 1101 GUIDE No marks for converting to denary and back Method 1: Direct subtraction Needs to show the carries for the working mark Method 2: Change +30 to –30 and add Needs to show the conversion and the addition
+86 s26-11 1(d) [2] 比较 列出二进制前缀与十进制前缀两项差别
+1 mark each • Binary is in powers of 2 whilst decimal is in powers of 10 • Any example of values e.g. Kibibyte is 1024 bytes whilst Kilobyte is 1000 bytes GUIDE Do not allow: Decimal uses the digits 0,1,2,3,4,5,6,7,8,9 binary only uses the digits 0 and 1 The question asks about binary and denary prefixes MP2: Binary is mebibyte, denary is megabyte is ok, binary is mebibyte, denary is kilobyte is not
+87 s26-12 5(a) [4] 计算 补齐十进制、无符号二进制、十六进制和 BCD 表
+1 mark for each correctly completed value Binary Coded Decimal denary unsigned binary hexadecimal (BCD) 160 10100000 A0 0001 0110 0000 289 100100001 121 001010001001 2486 1001 1011 0110 9B6 0010010010000110 35123 1000100100110011 8933 00110101000100100011
+88 s26-13 6(a) [4] 配对 把四个十进制数与全部等值的二进制、十六进制或 BCD 数连线
+1 mark for each set of lines from each denary number Denary number Equivalent unsigned value Hexadecimal: 121 BCD: 3120 00010101100001010001 Binary: 289 110000110000 Hexadecimal: 22516 57F4 Binary: 15851 11110111101011 BCD: 0011000100100000
+89 s26-13 6(b) [2] 计算 用二进制竖式计算 110101001111 加 111111001111
+1 mark for working 1 mark for answer. 1101 0100 1111 1111 1100 1111 1 1101 0001 1110 1111 1 1 111 GUIDE No marks for answer if no evidence of using binary addition.
+90 s26-13 6(c) [1] 计算 把补码 011010110001 转为十进制
+1 mark for correct answer 1713
+91 s26-13 6(d) [1] 判断 选出 16 位补码的最小整数
+1 mark for correct answer 1000000000000000 GUIDE Last answer
++103 s25-13 1(c)(ii) [3] 填表 按给出的扩展 ASCII 码表补 !、L、ü 对应的缺值
+1 mark for each correctly completed space Character Denary 8–bit Binary Hexadecimal ! 33 0010 0001 21 L 76 0100 1100 4C ü 252 1111 1100 FC
++588 s26-12 5(b) [3] 计算 写 12 位最小补码、逻辑右移两位的十进制值、循环左移四位的位串
+1 mark for each correct answer statement answer The smallest 12-bit two's complement binary 1000 0000 0000 number The denary value represented by the 8-bit 24 unsigned binary number 01100010 after a logical right shift of 2 places has been applied. The binary value after a cyclic left shift of 4 0101 1001 places has been applied to the binary number 10010101 Answer GUIDE Note: The first answer must be 12 bits and a binary value Note: The second answer must be in denary. Guidance

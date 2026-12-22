@@ -1,0 +1,94 @@
++80 w25-13 2(a) [3] 判断 找 F139、1600 万种振幅、IPv4、256 色、IPv6、65000 各自的最少位数
+3 marks for 6 correct ticks 2 mark for 4 or 5 correct ticks 1 mark for 2 or 3 correct ticks Example of data Number of bits 4 8 16 24 32 64 128 the hexadecimal ✓ value F139 16 000 000 unique ✓ amplitude values an IPv4 address ✓ 256 unique colours ✓ an IPv6 address ✓ the denary value ✓ 65 000
+108 s21-11 1(a)(i) [2] 定义 Anya 扫描位图，分别描述 pixel 和 file header
+1 mark for each description Pixel: • A single square of one colour • The smallest addressable element in an image File header: • Data about the bitmap image (e.g. number of colours)
+109 s21-11 1(a)(ii) [3] 计算 估算 1024 × 512 像素、8 bits/pixel 的扫描位图大小，以 MiB 作答并列式
+1 mark per bullet point for working, 1 mark for answer Working: • 1024 × 512 = 524 288 pixels/bytes • 524288 / 1024 / 1024 Answer: 0.50 mebibytes
+110 w21-12 5(a) [4] 填表 解释矢量图的 Property 和 Drawing list，并各从 Riya 的矩形、黑三角与白色 R 标志中举例
+1 mark for each description,1 mark for each valid example Term Description Example from logo data about the shapes e.g. // defines one aspect of the black line // white fill // black fill Property appearance of the drawing //solid (line) // font of letter // object colour of triangle the list of shapes involved in e.g. an image triangle // capital letter R // Drawing // a list that stores the rectangle // line list command/description required to draw each object
+111 w21-12 5(b)(i) [4] 比较 结合矢量标志与数码相机的位图照片，描述 vector graphic 与 bitmap image 的两项差异
+1 mark for each bullet point to max 2 for each difference • Bitmap made up of pixels // bitmap is made of colours stored for individual pixels • Vector graphic store a set of instructions about how to draw the shape • When bitmap is enlarged the pixels get bigger and it pixelates • When vector is enlarged it is recalculated and does not pixelate • Bitmap files are usually bigger than vector graphics files because of the need to store data about each pixel • Vector graphics have smaller file size because they contain just the instructions to create the shapes • Bitmap images can be compressed with significant reduction in file size • Vector graphic images do not compress well because of little redundant data
+112 s22-12 1(a) [3] 配对 将 pixel、bit depth、image resolution 和 file header 与位图定义连线
+1 mark for 1 correct line 2 marks for 2 or 3 correct lines 3 marks for all 4 correct lines Term Definition The number of pixels Pixel wide by the number of pixels high The smallest identifiable Bit depth component of an image Stores data about the image file, e.g. file Image resolution format, number of bits per pixel, file size The number of bits used File header to represent each colour
+113 s22-12 1(b)(i) [1] 计算 完整位图最多有 256 种颜色，求表示每种颜色所需的最少位数
+8
+114 s22-12 1(b)(ii) [2] 计算 用前问位深估算给出的 10 × 5 像素位图片段的字节数，写出过程
+1 mark for working  10 * 5 * 8 (bits) / 8 // = 50 (pixels) * 8 (bits) / 8 1 mark for answer  50 (bytes)
+115 s22-12 1(c) [2] 描述 描述改变图像色深对文件大小的影响
+1 mark per point  Increasing the colour depth results in increased file size // Decreasing the colour depth results in smaller file size  Increasing the colour depth means more bits per pixel and hence more data stored // Decreasing the colour depth means fewer bits per pixel and hence less data stored
+116 w22-12 8(a) [2] 填表 4096 × 4096 的位图由 24 位改为 16 位、屏幕由 1920 × 1080 改为 1366 × 768、黑矩形改红，各如何影响文件大小
+1 mark one or two correct row(s). 2 marks for all three correct rows. Increases Decreases No change to Action the file size the file size the file size Change the colour depth of the image file to 16 bits per ✓ pixel. Change the screen resolution ✓ to 1366  768 pixels. Change the colour of the ✓ rectangle from black to red.
+117 w22-12 8(b) [2] 优缺点 说明用矢量图代替位图绘制矩形和箭头的两个好处
+1 mark for each bullet point (max 2). For example: • can be enlarged without pixelation / loss of quality • individual components of the image can be edited • generally a smaller file size
+118 w22-13 2(e) [2] 填空 填出位图每像素位数的术语以及元数据所在位置
+1 mark for each correctly completed term; The bit depth of a bitmap image is the number of bits that are used to store each pixel. Metadata about the image is stored in the header of the file.
+119 s23-11 1(a) [3] 定义 定义 drawing list、pixel 与 colour depth
+1 mark for each correct definition Term Definition Drawing list All the drawing objects in an image // a list that stores the commands required to draw each object Pixel The smallest part of the image // one square / dot of one colour Colour depth The number of bits per pixel // determines the number of colours that can be represented in the image
+120 s23-11 1(b)(i) [2] 描述 除色深和图像分辨率外举两项照片文件头信息
+1 mark each Examples:  Confirmation that it is a bitmap // file type  Compression type  Location/offset of data within the file  Dimensions e.g.100  100 pixels
+121 s23-11 1(b)(ii) [2] 计算 1500 × 3000 的照片，每像素 8 bytes，求 MB
+1 mark for working; 1 mark for answer  Working: (1500 * 3000 * 8) / 1000 / 1000  Answer: 36 MB
+122 w23-11 1(a) [2] 配对 矢量图的 drawing list、object、property 分别对应哪种描述
+2 marks for all 3 lines correct 1 mark for 1 line correct Description Term a component created drawing list using a formula defines one characteristic drawing object of a component data required to create all property components in the graphic
+123 w23-11 1(b) [3] 解释 定义位图 bit depth 并说明对图像的影响
+1 mark for the definition • The number of bits used to represent each colour 1 mark for each bullet point for the explanation • Increase in bit depth means the image has a greater range of colours // Decrease in bit depth means the image has a smaller range of colours • Increase in bit depth makes the image closer to the original / more realistic // Decrease in bit depth makes the image less like the original / less realistic
+124 w23-12 6(c) [2] 计算 2048 × 1024 位图，10 bits/pixel，估算 MiB
+1 mark for answer, 1 mark for working Answer: 2.5 mebibytes Working: (2048  1024  10) / (8  1024  1024) Answer
+125 w23-13 2(a) [2] 解释 提高位图图像分辨率如何影响质量
+1 mark for each bullet point: • more pixels can be stored / are available • the image is sharper / less pixelated
+126 w23-13 2(b) [2] 计算 2048 × 1024、16 位位图求 KiB
+1 mark for answer. 1 mark for working Answer: 4096 kibibytes Working: File size = (2048  1024  16) / (8  1024)
+127 s24-12 2(d)(i) [3] 描述 描述传给头显的位图如何编码
+1 mark each:  Image is made of pixels and each pixel has one colour  Each colour has a unique binary code  Code for the colour of each pixel is stored in sequence
+128 s24-12 2(d)(ii) [2] 描述 矢量图的 drawing list 中有什么
+1 mark each to max 2:  List of objects in the drawing  A list that stores the command/description/equation required to draw each object  Properties of each object e.g. the fill colour, line weight/colour
+129 s24-13 2(a) [2] 计算 4000 × 3000 像素，每像素 4 bytes，求 MB
+1 mark for working:  4000 * 3000 * 4 1 mark for correct answer:  48MB
+130 s24-13 2(c) [2] 描述 可改变哪两个位图参数以减少文件大小
+1 mark each to max 2:  Colour/bit depth  Image resolution Answer
+131 w24-12 7(a)(i) [2] 定义 定义位图 colour depth 和 file header
+1 mark for each correct definition Colour depth: • the number of bits used to represent a colour // the number of colours that can be represented in an image File header: • stores data about the image file / metadata
+132 w24-12 7(a)(ii) [2] 解释 改变图像分辨率对质量和文件大小有什么影响
+1 mark for each correct explanation Image quality: • Decreasing resolution means details within the image are lost because there are fewer pixels // Increasing resolution means the image is more detailed because there are more pixels File size: • Decreasing the resolution will decrease the file size because there are fewer pixels therefore less data // Increasing the resolution will increase the file size because there are more pixels therefore more data
+133 w24-12 7(b) [2] 定义 定义矢量图的 property 和 drawing list
+1 mark for each correct definition Property: • an attribute of a drawing object // data about a shape // defines one aspect of the appearance of a drawing object Drawing list: • all the drawing objects/shapes in an image // stores the commands/descriptions / mathematical equations required to draw each object
+134 w24-13 6(b)(i) [1] 计算 每像素 8 位可表示多少种颜色
+1 mark for: 256 // 28
+135 w24-13 6(b)(ii) [1] 优缺点 增加每像素位数有什么缺点
+1 mark for: Increased file size
+136 s25-11 3(a) [3] 填表 填写位图的最小单元、8 位色深的最大颜色数、显示图像时 dpi 所指术语
+1 mark for each correct answer Statement Answer The term for the smallest element that pixel makes up an image. The largest number of different colours that 256 // 28 can be represented with a bit depth of 8 bits. The term for the dots per inch (dpi) when an Screen resolution image is displayed.
+137 s25-13 1(a)(i) [2] 计算 2 百万像素、每像素 16 bits 的照片有多少 MB
+1 mark for correct working: e.g. 2000000 * 16 / (8 * 1000 * 1000) 1 mark for answer: 4MB
+138 s25-13 1(a)(ii) [4] 解释 降低色深分别对图像和文件有什么影响
+1 mark each Image: • There will be fewer shades of colour available • so the image does not match the original as detail is lost Image file: • Fewer bits are used to store each pixel • so less data is stored, therefore the file size is reduced
+139 w25-11 7(d)(i) [2] 计算 最多 256 色，图像 512 × 2048，求 KiB
+1 mark for the working 1 mark for the correct answer Working: (512 * 2048 * 8) / (8 * 1024 ) // (512 * 2048) / 1024 // (29 * 211 * 23) / (23 * 210) // (29 * 211) / 210 Answer: 1024 kibibytes // 210 kibibytes
+140 w25-11 7(d)(ii) [2] 解释 为什么实际文件会比像素估算更大
+1 mark per bullet point, max 2 marks • The file will contain metadata • The file will have a header
+141 w25-12 6(d) [2] 计算 1000 × 2000、16 位位图求 MB
+1 mark for the working 1 mark for the correct answer Working: (1000 * 2000 * 16) / (8 * 1000 * 1000) // (1000 * 2000 * 2 / (1000 * 1000) Answer: 4 megabytes Answer
+142 w25-13 7(b) [2] 计算 视频每秒 30 帧，每帧 4000 × 3000、16 位，估算一秒 GB
+1 mark for the working 1 mark for the correct answer Working: (4000*3000*30*16) / (8*1000*1000*1000) //(4000*3000*30*2) / (1000*1000*1000) Answer: 0.72 gigabytes
+143 s26-11 5(a) [3] 描述 学校徽标作为位图怎样编码
+1 mark for each point to max 3 • The image is made of pixels • Each pixel has one colour • Each colour has a unique binary code • The code for the colour of each pixel is stored in sequence / order
+144 s26-11 5(b) [3] 填空 填矢量图的单一元素、元素特征与全图清单
+1 mark for each correct term • drawing object • property • drawing list A drawing object is an individual element of an image, for example: a line, a square. A property is an attribute of one part of the image, for example: a line colour, the width of a line. A drawing list is all of the elements that are included in the vector graphic.
+145 s26-11 5(c) [3] 应用 为校徽选择 bitmap 或 vector 并论证
+No mark for the choice. 1 mark for each point for a matching justification to max 3 Bitmap image: • The logo might include something like a photograph • Bitmaps can be more detailed/precise/high quality • which may be more attractive/appealing on documents • Bitmaps can be edited more precisely • in case changes need to be made to the logo in future Vector graphic: • A logo should be made of simple shapes which are calculated mathematically • A vector graphic logo can be resized without pixelation • so, it could be used on different documents without losing quality • The file size is smaller than a bitmap image • so, the logo will not use excessive file storage if used in many documents GUIDE Justification must match the candidate’s choice. No mix and match. Accept any sensible justification of their choice Accept other examples such as tee shirts for documents in MP3 and MP8
+146 s26-12 1(a) [1] 判断 从四个说法中选出 pixel 的定义
+1 mark for a correct tick • The smallest element of an image that can be one colour GUIDE Correct answer only
+147 s26-12 1(b) [2] 比较 区分 image resolution 和 screen resolution
+1 mark for each correct answer • Image resolution is the number of pixels wide by pixels high that form the image and screen resolution is the number of pixels wide by pixels high that can be displayed on a screen. • If screen resolution is not as high as image resolution the quality of the image is worsened. // Image resolution can be changed, but screen resolution has a physical limit GUIDE Accept horizontal and/or vertical for wide and/or high Just number of pixels for either or both is NE Do not accept bits or characters for pixels
+148 s26-12 1(c) [1] 列举 位图文件头中除分辨率和色深外再举一项
+1 mark for a correct answer For example: • File size • File type • Dimensions of the image // image size • Compression type • Data offset – bytes from the beginning of the file to the actual pixel data GUIDE Mark the first answer given Do not accept resolution or colour depth, they are given in the question Do not accept a description of a file header or metadata Accept height and/or width for dimensions BOD
+149 s26-12 1(d)(i) [1] 计算 求红、白、蓝三色图的最小位深
+1 mark for: • Two // 2 GUIDE Correct answer only
+150 s26-13 3(b)(i) [3] 描述 解释位图数据的编码方式
+1 mark each to max 3 • Image is a series of pixels • … where each pixel has one colour • Each colour has a unique binary number • The binary number/code of the colour of each pixel is stored in sequence
+151 s26-13 3(b)(ii) [2] 计算 估算 2048 × 1536、每像素 2 bytes、每秒 8 帧的无声动画一秒大小
+1 mark for working 1 mark for answer • 2048 * 1536 * 2 * 8 / 1024 / 1024 • 48 MiB
++175 w21-12 5(b)(ii) [4] 描述 Riya 要电邮位图照片，描述两种 lossy compression 方法
+1 mark for each bullet point to max 2 for each method • Reduce bit depth • ... reduces the number of bits per colour / pixel which means each pixel has fewer bits • Reduce colour palette // reduce number of colours • ... fewer colours mean fewer bits needed to store each colour • Reduce image resolution • ... fewer pixels per unit measurement means less binary to store Answer
++199 s26-12 1(d)(ii) [3] 应用 结合三色像素图说明一种无损压缩法
+1 mark for each correct point to max 2 • Run Length Encoding (RLE) can be used • A series of consecutive pixels of the same colour // a sequence of the same colour pixel is stored as a single copy of the colour and the number of consecutive occurrences 1 mark for a suitable reference to the given image • RLE: e.g. R2 // W4 // 2R4W // R2W4 Answer GUIDE Take care that the answers are compressing pixels not anything else Do not accept bits or characters or elements etc. for pixels If no reference to the diagram included in the answer, please check the diagram for annotations Guidance

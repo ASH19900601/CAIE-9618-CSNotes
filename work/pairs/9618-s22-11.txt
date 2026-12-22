@@ -1,0 +1,355 @@
+QP2
+1 Computers store data in binary form.
+(a) State the difference between a tebibyte and a terabyte.
+___ [1]
+(b) Convert the signed denary value –100 into an 8-bit two’s complement binary integer.
+Working ___
+Answer ___ [1]
+(c) Convert the denary number 251 into hexadecimal. Show your working.
+Working ___
+Answer ___
+[2]
+(d) Add the following unsigned binary integers.
+0 1 0 1 0 0 0 0
++ 0 0 1 1 1 1 1 0
+[1]
+QP3
+2 A computer has hardware and software.
+(a) The hardware includes different types of memory.
+(i) Complete the description of computer memory.
+Random Access Memory (RAM) and Read Only Memory (ROM) are both examples of
+___ memory.
+One item that is stored in RAM is ___ .
+One item that is stored in ROM is ___ .
+RAM can be either Static RAM (SRAM) or Dynamic RAM (DRAM).
+SRAM uses transistors arranged as ___ .
+DRAM uses transistors and ___ .
+[5]
+(ii) Explain the difference between Programmable ROM (PROM), Erasable Programmable
+ROM (EPROM) and Electrically Erasable Programmable ROM (EEPROM).
+___ [3]
+QP4
+(b) A magnetic hard disk is used to store data on the computer.
+Describe the principal operations of a magnetic hard disk.
+___ [5]
+QP5
+(c) Computers consist of logic gates.
+(i) Complete the table by writing one set of values (input 1 and input 2) for each gate that
+will give the output 1.
+Gate Input 1 Input 2 Output
+AND 1
+NAND 1
+XOR 1
+NOR 1
+[4]
+(ii) Write the logic expression for the given logic circuit.
+A
+B
+X
+C
+___ [3]
+QP6
+3 A teacher is writing examination papers on a laptop computer. The computer is connected to the
+internet. The teacher is concerned about the security and privacy of the papers.
+(a) State the difference between the security of data and the privacy of data.
+___ [1]
+(b) Identify and describe two threats to the data. Identify one security measure to protect against
+each threat. Each security measure must be different.
+Threat 1 ___
+Description ___
+Security measure ___
+Threat 2 ___
+Description ___
+Security measure ___
+[6]
+QP7
+4 A teacher uses a relational database, MARKS, to store data about students and their test marks.
+The database has the following structure:
+STUDENT(StudentID, FirstName, LastName)
+TEST(TestID, Description, TotalMarks)
+STUDENT_TEST(StudentID, TestID, Mark)
+(a) Describe the advantages of using a relational database compared to a file-based approach.
+___ [4]
+(b) Give the highest level of Normal Form (NF) the database MARKS is in and justify your choice.
+Normal Form ___
+Justification ___
+[3]
+QP8
+(c) (i) Sample data to be stored in the table STUDENT_TEST is shown.
+StudentID TestID Mark
+12 A1 50
+12 P10 100
+13 A1 75
+14 P10 60
+Write a Structured Query Language (SQL) script to create the table STUDENT_TEST.
+___ [5]
+(ii) Write a Structured Query Language (SQL) script to find the average mark of students in
+test A7.
+___ [3]
+QP9
+(d) The mark a student is awarded in a test will be entered into the database. This mark needs to
+be a whole number between 0 and the maximum number of marks for that test (inclusive).
+Explain how data validation and data verification can be used when a mark is entered.
+___ [4]
+QP10
+5 A programmer uses an Integrated Development Environment (IDE) to develop a program.
+(a) Draw one line from each IDE feature to its correct description.
+IDE feature Description
+Executes one line of the program and Context-sensitive prompt then stops
+Underlines or highlights statements
+Dynamic syntax check that do not meet the rules of the
+language
+Outputs the contents of variables and Breakpoint data structures
+Single stepping Stops the code executing at a set line
+Displays predictions of the code being Report window entered
+[4]
+(b) The programmer wants to allow users to edit, improve and redistribute the program.
+Identify two different types of software licence that the programmer could use.
+1 ___
+2 ___
+[2]
+QP11
+(c) Explain the benefits to the programmer of using program libraries.
+___ [3]
+QP12
+6 (a) A computer system is designed using the basic Von Neumann model.
+(i) Describe the role of the registers in the Fetch-Execute (F-E) cycle.
+___ [5]
+(ii) Describe when interrupts are detected in the F-E cycle and how the interrupts are
+handled.
+Detected ___
+Handled ___
+[5]
+QP13
+(b) Identify one factor that can affect the performance of the computer system and state how it
+impacts the performance.
+Factor ___
+Impact ___
+[2]
+Question 6 continues on the next page.
+QP14
+(c) The table shows part of the instruction set for a processor. The processor has one general
+purpose register, the Accumulator (ACC).
+Instruction
+Explanation
+Opcode Operand
+AND #n Bitwise AND operation of the contents of ACC with the operand
+XOR #n Bitwise XOR operation of the contents of ACC with the operand
+OR #n Bitwise OR operation of the contents of ACC with the operand
+LSL #n Bits in ACC are shifted logically n places to the left. Zeros are
+introduced on the right hand end
+LSR #n Bits in ACC are shifted logically n places to the right. Zeros are
+introduced on the left hand end
+# denotes a denary number, e.g. #123
+(i) Complete the register to show the result after the instruction AND #2 is executed.
+Register before: 0 1 1 0 1 1 0 1
+Register after:
+[1]
+(ii) Complete the register to show the result after the instruction OR #8 is executed.
+Register before: 0 1 1 0 1 1 0 1
+Register after:
+[1]
+QP15
+(iii) Complete the register to show the result after the operation LSL #4 is executed.
+Register before: 0 1 1 0 1 1 0 1
+Register after:
+[1]
+QP16
+
+
+1(a) [1] M3: 1 mark for:
+one tebibyte is 1024 gibibytes and one terabyte is 1000 gigabytes
+1(b) [1] M3: 1001 1100
+1(c) [2] M3: 1 mark for working e.g.
+ Dividing by 16 // converting to binary (11111011)
+1 mark for answer
+FB
+1(d) [1] M3: 1000 1110
+Answer
+2(a)(i) [5] M3: 1 mark for each correct term.
+Random Access Memory (RAM) and Read Only Memory (ROM) are both
+examples of primary memory.
+One item that is stored in RAM is currently running software/data/part of
+OS.
+One item that is stored in ROM is the start-up/boot-up instructions/BIOS.
+RAM can be either Static RAM (SRAM) or Dynamic RAM (DRAM).
+SRAM uses transistors arranged as flip-flops/latches.
+DRAM uses transistors and capacitors.
+2(a)(ii) [3] M3: 1 mark per bullet point to max 3
+ PROM can be set once, EPROM and EEPROM can be overwritten
+multiple times.
+ EPROM needs to be removed from device EEPROM can be erased in
+situ.
+ EPROM and can be erased using UV light, EEPROM can be erased
+using voltage // is flash storage .
+ EPROM must be entirely erased before rewriting, EEPROM does not
+have to be entirely erased before rewriting.
+2(b) [5] M4: 1 mark per bullet point to max 5
+ The hard disk has (one or more) platter/plate/disk
+ Each surface of the platter/disk is (ferrous oxide which is) capable of
+being magnetised
+ The platters/disks are mounted on a (central) spindle
+ The entire mechanism is contained inside a sealed (aluminium) box.
+ The disks are rotated (at high-speed)
+ (Each surface of the disk) has a read/write head mounted on an arm
+(positioned just above the surface)
+ Electronic circuits control the movement of the arm (and hence the
+heads)
+ The surface of the platter/disk is divided into concentric tracks / circles
+ The surface of the platter/disk is divided into sectors
+ One track in one sector is the basic unit of storage called a block
+ The data is encoded as a magnetic pattern for each block
+ When writing to disk, a variation in the current in the head produces a
+variation in magnetic field on the disk
+ When reading from disk, a variation in magnetic field produces a
+variation in current through the head
+2(c)(i) [4] M4: 1 mark for each correct row.
+Gate Input 1 Input 2
+AND 1 1
+0 0
+NAND 0 1
+1 0
+0 1
+XOR
+1 0
+NOR 0 0
+2(c)(ii) [3] M4: 1 mark per bullet point
+ A NAND B
+ B XOR C
+ OR
+(A NAND B) OR (B XOR C)
+3(a) [1] M5: Security prevents against loss while privacy prevents unauthorised access
+3(b) [6] M5: 1 mark for identifying threat, 1 mark for description, 1 mark for security
+measure (times 2)
+e.g.
+ Malware
+ Malicious software that replicates and can delete/damage the
+examination papers
+ Install and run anti-malware
+ Hacker/unauthorised access
+ Illegal access in order to delete/damage the examination papers
+ Use a firewall // strong passwords
+ Spyware
+ Software installed on the computer without the teacher’s knowledge
+which records keystrokes and sends the data gathered about the
+examination papers to a third party
+ Use a firewall / install and run anti-spyware / use a virtual (onscreen)
+keyboard
+Answer
+4(a) [4] M5: 1 mark per bullet point to max 4
+e.g.
+ Reduced data redundancy // less repeated data
+ …because each item of data is only stored once
+ Maintains data consistency // improves data integrity
+ …changes in one table will automatically update in another
+ ... linked data cannot be entered differently in two tables
+ Program-data independence
+ …changes to the data do not require programs to be re-written
+ Complex queries are easier to run
+ Can provide different views
+ ….so users can only see specific aspects of the database
+4(b) [3] M5: 1 mark for 3NF
+1 mark per bullet for justification to max 2
+ There are no repeated attributes // it is already in 2NF
+ Each field is fully dependent on the corresponding primary key // no
+partial dependencies
+ No transitive dependencies
+4(c)(i) [5] M6: 1 mark per bullet point
+ Create table, table name, opening and closing brackets
+ StudentID and Mark as integer
+ TestID as Varchar
+ Primary key correctly set up
+ Foreign keys correctly set up
+e.g.
+CREATE TABLE STUDENT_TEST (
+StudentId INTEGER,
+TestID VARCHAR,
+Mark INTEGER,
+PRIMARY KEY(StudentID,TestID),
+FOREIGN KEY(TestID) REFERENCES TEST(TestID),
+FOREIGN KEY(StudentID) REFERENCES STUDENT(StudentID)
+);
+4(c)(ii) [3] M6: 1 mark for each point
+ AVG(Mark)
+ SELECT and FROM STUDENT_TEST
+ WHERE clause
+e.g.
+SELECT AVG(Mark)
+FROM STUDENT_TEST
+WHERE TestID = "A7";
+4(d) [4] M6: 1 mark per bullet point to max 3 for validation
+e.g.
+ range check to make sure it is between 0 and max marks
+ presence check to make sure a mark is entered
+ type check to make sure an integer value is entered
+1 mark per bullet point to max 2 for verification
+e.g.
+ double entry - enter the mark twice and the computer compares them
+ visual check – manually compare the mark entered with the mark on the
+input document
+5(a) [4] M7: 1 mark for 1 correct line, 2 marks for 2 correct lines, 3 marks for 3 or 4
+correct lines, 4 marks for all 5 correct lines
+IDE feature Description
+Context-sensitive Executes one line of the
+prompt program and then stops
+Underlines or highlights
+Dynamic syntax
+statements that do not meet
+check
+the rules of the language
+Outputs the contents of
+Breakpoint variables and data
+structures
+Stops the code executing at
+Single stepping
+a set line
+Displays predictions of the
+Report window
+code being entered
+5(b) [2] M7: 1 mark each:
+ Open Source Initiative
+ Free Software Foundation
+5(c) [3] M7: 1 mark per bullet point to max 3
+ Saves (programming/testing) time as code does not have to be
+written/re-written from scratch // code does not have to be tested
+ Code is already tested so it is more robust/likely to work
+ If there is an improvement in the library routine the program updates
+automatically
+ can perform complex calculations that the programmer may be unable to
+do
+6(a)(i) [5] M8: 1 mark per bullet point to max 5
+ The Program Counter (PC) holds the address of the next instruction …
+ …and the contents are incremented / changed to the next address each
+cycle
+ The Memory Address Register (MAR) holds the address to fetch the data
+(from the PC)
+ The Memory Data Register (MDR) holds the data at the address in MAR
+ The instruction is transferred to Current Instruction Register (CIR) for
+decoding and execution
+6(a)(ii) [5] M8: 1 mark for detection
+ At the start/end of a FE cycle
+1 mark for handling to max 4
+ Priority is checked
+ If lower priority than current process continue with F-E cycle
+ If higher priority than current process …
+ … state of current process is / registers are stored on stack
+ Location / type of interrupt identified...
+ …appropriate ISR is called to handle the interrupt
+ When ISR finished, check for further interrupts (of high priority) / return to
+step 1
+ Otherwise load data from stack and continue with process
+6(b) [2] M8: 1 mark for factor 1 mark for impact
+e.g.
+ Clock speed…
+ …higher clock speed means more FE cycles per second
+ Number of cores…
+ …means more instructions can be carried out simultaneously
+ Bus width …
+ …allows the transfer of more data each time // allows more memory
+locations to be directly accessed
+ Cache …
+ … the higher capacity the more frequently used instructions it can store
+for fast access
+6(c)(i) [1] M8: 0000 0000
+6(c)(ii) [1] M8: 0110 1101
+6(c)(iii) [1] M8: 1101 0000

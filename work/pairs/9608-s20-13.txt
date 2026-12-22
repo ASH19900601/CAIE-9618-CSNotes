@@ -1,0 +1,400 @@
+Q2
+1 Ana owns a small company with four employees. The office has a network containing several
+computers that run on a client-server model. There is one server that connects to the Internet
+using a router.
+(a) Networks transmit data using various types of connection shown in the following table.
+Complete the table.
+Type of connection Description
+___ Fibre-optic
+___ A communication device in Earth’s orbit that receives and
+transmits data
+___ Radio waves
+___ Carries data as electrical signals and can consist of a twisted
+pair
+[4]
+(b) Explain how the client-server model enables the employees to access the same files from
+different computers.
+___ [2]
+Q3
+(c) Each computer in the network has a private IP address.
+Give two reasons why the computers do not have public IP addresses.
+1 ___
+2 ___
+[2]
+Q4
+2 Billy has a laser printer.
+(a) Complete the following description of the basic internal operation of a laser printer.
+The printer uses a ___ and a rotating ___
+to draw the contents of the page on the photosensitive drum as ___
+charge. The ___ is attracted to this charge.
+[4]
+(b) The laser printer has both RAM and ROM.
+Describe the purpose of RAM and ROM in the laser printer.
+RAM ___
+ROM ___
+[4]
+(c) Billy’s computer has several ports.
+(i) State the purpose of a port.
+___ [1]
+(ii) Identify one type of port.
+___ [1]
+Q5
+3 (a) The following is a logic expression.
+X = NOT(A OR B) OR (A AND (B XOR C))
+Draw the logic circuit for the given expression, using a maximum of four logic gates.
+A
+B
+X
+C
+[4]
+Q6
+(b) Complete the truth table for the logic expression:
+X = NOT(A OR B) OR (A AND (B XOR C))
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+(c) The following is a logic expression.
+A AND B XOR C OR NOT A
+Identify one logic gate that would not be used in the logic circuit for this expression.
+Draw the symbol for the logic gate.
+Logic gate ___
+Logic gate symbol:
+[2]
+Q7
+4 Annchi is writing a computer game with a group of friends.
+(a) One of her friends has suggested using Dynamic Link Library (DLL) files to help them develop
+the game.
+(i) Give three reasons why Annchi and her friends should use DLL files when developing
+the game.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) Give two reasons why Annchi and her friends should not use DLL files when developing
+the game.
+1 ___
+2 ___
+[2]
+(b) Each member of the group is creating a different part of the game. Each person needs to test
+their part of the game independently before they are combined.
+Identify the most appropriate type of translator that should be used to test each part of the
+game independently. Justify your choice.
+Translator ___
+Justification ___
+[3]
+Q8
+(c) Annchi needs to decide which type of software licence to use for the game.
+(i) Give two benefits to Annchi of using a commercial licence.
+1 ___
+2 ___
+[2]
+(ii) Give one benefit to the customers of the game being released using a commercial
+licence.
+___ [1]
+(iii) Describe one benefit to the customers of the game being released using a shareware
+licence.
+___ [2]
+Q9
+5 Wei is developing a program.
+(a) He wants to make sure the source code is secure on his laptop.
+Explain how encrypting the source code can keep it secure.
+___ [3]
+(b) Wei wants to compress the source code to transport it to another computer.
+Identify the most appropriate compression technique he should use.
+Justify your choice.
+Compression technique ___
+Justification ___
+[3]
+Q10
+6 Sheila creates a relational database for her hotel using a Database Management System (DBMS).
+(a) Draw one line from each database term to its most appropriate description.
+Database Term Description
+A field in one table that links to a primary key in another table
+Primary key
+A collection of records and fields
+Attribute
+The type of data that is being stored
+Foreign key A unique identifier for each tuple
+A data item, represented as a field within a table
+Entity
+The concept or object in the system that we want to model
+and store information about
+[4]
+(b) Identify three tasks that Sheila can perform using the DBMS developer interface.
+1 ___
+2 ___
+3 ___
+[3]
+Q11
+(c) Sheila creates the database HOTEL with the following table structure:
+ROOM(RoomNumber, RoomType)
+BOOKING(BookingID, RoomNumber, CustomerID, StartDate)
+CUSTOMER(CustomerID, FirstName, LastName, Address, Tel_Num)
+(i) The following table shows some sample data for the table ROOM.
+RoomNumber RoomType
+1 Standard
+2 Double
+3 Executive
+4 Standard
+Complete the Data Definition Language (DDL) statement to create the table ROOM.
+___ TABLE ROOM(
+RoomNumber Integer,
+RoomType ___ ,
+___ (RoomNumber)
+);
+[3]
+(ii) Room number 5 is a Double room.
+Complete the Data Manipulation Language (DML) statement to add the details for room
+number 5 to the table ROOM.
+INSERT ___ ROOM
+VALUES( ___ );
+[2]
+(iii) The table BOOKING needs an additional field to store the number of nights (for example,
+3) a customer is staying.
+Write a Data Definition Language (DDL) statement to add the new field to the table
+BOOKING.
+___ [2]
+Q12
+7 Xiaoming created the following logo using bitmapped graphics software.
+PJF
+Interiors
+(a) Describe how one typical feature of bitmapped graphics software was used to create the
+logo.
+___ [2]
+(b) The finished logo is 160 pixels wide and 160 pixels high. The image has a colour depth of
+3 bytes per pixel.
+Calculate an estimate of the file size for the logo. Give your answer in kilobytes. Show your
+working.
+Working ___
+Answer ___ KB
+[3]
+(c) Xiaoming needs to use his logo on his business card, on his website and on large display
+boards. He is told that he should have created a vector graphic logo instead of a bitmapped
+graphic logo.
+Describe one benefit of creating a vector graphic logo instead of a bitmapped graphic logo.
+___ [2]
+Q13
+(d) The hexadecimal colour value of the background of Xiaoming’s website is:
+913C8E
+Complete the following table by converting each hexadecimal value to denary value.
+Red Green Blue
+Hexadecimal value 91 3C 8E
+Denary value
+[2]
+Q14
+(e) Part of Xiaoming’s website contains the JavaScript function performTask().
+function performTask(){
+var value1;
+value1 = document.getElementById("FirstBox").value;
+if (value1 == "Yes"){
+document.getElementById("paragraph1").innerHTML = "Agreed";
+} else if(value1 == "No"){
+document.getElementById("paragraph1").innerHTML = "Sorry";
+} else {
+alert("Error")
+}
+}
+Describe the purpose of the following JavaScript statements from the function
+performTask().
+(i) alert("Error")
+___ [1]
+(ii) value1 = document.getElementById("FirstBox").value;
+___ [2]
+(iii) document.getElementById("paragraph1").innerHTML = "Agreed";
+___ [2]
+M3
+1(a) 1 mark for each correctly completed media or description 4
+Type of connection Description
+Transmits data as light //
+Fibre-optic Uses (a bundle of) glass/plastic threads to
+transmit data
+A communication device in Earth’s orbit that
+Satellite
+receives and transmits data
+Carries data wirelessly, often known as Wi-Fi //
+Radio Waves Carries data in the form of electromagnetic
+waves
+Carries data as electrical signals and can consist
+Copper cable
+of a twisted pair
+1(b) 1 mark per bullet point to max 2 2
+• The employees’ computers are the clients
+• The server hosts the (shared) files
+• An employee can request a file (from the server) from any of the client
+computers
+• Several employees can access the same file (on the server) at the same time
+1(c) 1 mark per bullet point 2
+• Improved security because the IP address is not visible outside the network
+• An internet presence is not required for each employee computer
+• Only the router needs a public IP address, as only the router needs to be
+externally visible
+• Reduces number of (public) IP addresses needed
+2(a) 1 mark for each appropriate term 4
+The printer uses a laser (beam) and a rotating mirror to draw the contents of the
+page on the photosensitive drum as an electrostatic charge. The toner is attracted
+to this charge.
+M4
+2(b) 1 mark per bullet point. Max 2 for RAM, max 2 for ROM 4
+RAM
+• Stores currently running parts of the printer software
+• Stores the data being printed // contents of buffer
+• Stores current progress of printing
+• Stores the data about the printer, e.g. toner levels
+ROM
+• Stores the printer operating software // OS for the printer
+• Stores the boot-up/start-up instructions for the printer
+• Printer fonts stored in ROM
+2(c)(i) 1 mark 1
+• To provide the connection to peripheral devices
+• To provide an interface between the computer and other devices
+2(c)(ii) 1 mark 1
+• USB
+• HDMI
+• SCSI
+• Firewire
+• Ethernet
+• Any other acceptable port
+3(a) 1 mark per correct gate 4
+• A NOR B
+• B XOR C
+• A AND (B XOR C)
+• Final OR
+M5
+3(b) 1 mark for each correct pair of answers (4 shaded sections) 4
+A B C Working Space X
+0 0 0 1
+0 0 1 1
+0 1 0 0
+0 1 1 0
+1 0 0 0
+1 0 1 1
+1 1 0 1
+1 1 1 0
+3(c) 1 mark for name, 1 mark for symbol matching the name 2
+NAND
+NOR
+4(a)(i) 1 mark per reason to max 3 3
+• DDL file is only loaded into memory when required
+• ... so the executable file for the game is smaller
+• Changes/improvements in the DLL file are independent of the main program
+• ... the game program will not need to be recompiled
+• ... the game program will get the benefit of the updates automatically
+• The same DDL file can be used in several game programs (at the same time)
+• (DLL) routines are pre-written saving the developers time
+• (DLL) routines are pre-tested so should be reliable
+• Developers can take advantage of other programmers’ expertise
+4(a)(ii) 1 mark per reason to max 2 2
+• Game will not work if DDL is corrupted
+• An external change to the DDL could stop the game working or change the way
+it works
+• The DDL file must be present at run-time otherwise there is an error
+M6
+4(b) 1 mark for interpreter 3
+1 mark per bullet point for justification to max 2
+• The interpreter translates and executes line by line
+• The interpreter stops translation when an error is found
+• …the error can be corrected, and the program continues running from where it
+stopped
+• There is no need for an executable file (at this stage)
+4(c)(i) 1 mark per benefit to max 2 2
+• She can charge a fee for the game
+• She retains the copyright
+• ... so, the game cannot be re-distributed by a third-party without her permission
+4(c)(ii) 1 mark per benefit to max 1 1
+• Potentially better support, as she is charging a fee
+• Likely to have fewer bugs / less prone to malware than if distributed under other
+licences e.g. open source
+• Redress available if the game does not function correctly
+4(c)(iii) 1 mark per bullet point 2
+• They can check it works // check if it meets their requirements
+• ... without having to paying a fee if it does not
+5(a) 1 mark per bullet point to max 3 3
+• Encryption scrambles the source code (so it is meaningless)
+• … using an encryption key / algorithm
+• If the file is accessed without authorisation it will be meaningless
+• It requires a decryption key / algorithm to unscramble
+5(b) 1 mark for a lossless technique 3
+1 mark per bullet point for justification to max 2
+• Lossless does not lose any data
+• Any lost data will mean the program will not work
+M7
+6(a) 1 mark for each correct line 4
+Database Term Description
+A field in one table that links to a primary key
+in another table
+Primary key
+A collection of records and tables
+Attribute
+The type of data that is being stored
+Foreign key
+A unique identifier for each tuple
+A data item, represented as a field within a Entity
+table
+The concept or object in the system that we
+want to model and store information about
+6(b) 1 mark per task to max 3 3
+• Create a table
+• Set up relationships between tables
+• Create / design a form
+• Create / design a report
+• Create / design a query (NOT run a query)
+6(c)(i) 1 mark for each completed line 3
+CREATE TABLE ROOM(
+RoomNumber Integer,
+RoomType Varchar,
+PRIMARY KEY (RoomNumber)
+);
+6(c)(ii) 1 mark for each completed line 2
+INSERT INTO ROOM
+VALUES (5,"Double");
+M8
+6(c)(iii) 1 mark per bullet point 2
+• Alter table booking
+• Add number of nights with appropriate field name and data type
+ALTER TABLE BOOKING
+ADD NumberNights Integer;
+7(a) 1 mark for each feature and 1 mark for further related expansion to max 2 2
+• Colour select
+• Select all pixels of the same colour
+• Add text
+• To show the name of the company
+• Resize the star shape
+• To fit the space available in the box
+• Fill an area with colour
+• To shade the side of the box
+• Select
+• ‘Grab’ a number of pixels to perform a task with/to
+• Copy
+• Replicate a number of pixels
+7(b) 1 mark per bullet point 3
+• 160 * 160 (= 25600 pixels)
+• 25600 * 3 (= 76800 bytes)
+• 75 KB (divide by 1024) or 76.8 KB (divide by 1000)
+7(c) 1 mark per bullet point to max 2 2
+• The logo can be enlarged without becoming pixelated
+• because the instructions to create the logo are stored
+or
+• (Usually) smaller file size
+• only coordinates and calculations stored instead of individual pixels
+M9
+7(d) 1 mark for 1 or 2 correct answers 2
+2 marks for 3 correct answers
+Red Green Blue
+Hexadecimal value 91 3C 8E
+Denary value 145 60 142
+7(e)(i) 1 mark 1
+Displays a message box containing the text ‘Error’
+7(e)(ii) 1 mark per bullet point 2
+• Assigns to the variable Value
+• the contents of the object "FirstBox"
+7(e)(iii) 1 mark per bullet point 2
+• Writes the text "Agreed"
+• To the object with Id paragraph1

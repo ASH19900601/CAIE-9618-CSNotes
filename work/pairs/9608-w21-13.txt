@@ -1,0 +1,343 @@
+Q2
+1 (a) Convert the following two’s complement binary integer into denary. Show your working.
+11001011
+Working ___
+Answer ___
+[2]
+(b) Convert the following unsigned binary integer into hexadecimal.
+10101101
+___ [1]
+(c) Convert the following denary integer to Binary Coded Decimal (BCD).
+1753
+___ [1]
+(d) Give two examples of practical applications of BCD.
+1 ___
+2 ___
+[2]
+Q3
+(e) An encryption routine replaces each character in a short message with a different character.
+For example, the following table shows how the routine encrypts the word ‘HELLO’ by
+adding 3 to the ASCII denary value of each character.
+Original character H E L L O
+ASCII denary value 72 69 76 76 79
+ASCII denary value 75 72 79 79 82 + 3
+Encrypted character K H O O R
+The ASCII value of the character A is 65.
+Complete the table to show how the routine will encrypt the word ‘WANDS’.
+Original character W A N D S
+ASCII denary value
+ASCII denary value
++ 3
+Encrypted character
+[2]
+2 Daniel is creating a sound file for a school project.
+(a) Daniel records the sound using a sampling rate of 44.1 kHz and a sampling resolution of
+16 bits.
+(i) State what is meant by a sampling rate of 44.1 kHz.
+___ [1]
+(ii) State what is meant by a sampling resolution of 16 bits.
+___ [1]
+Q4
+(b) Daniel needs to write a report about the sound he is using for his project. He will use a
+keyboard to write this report.
+Describe the basic internal operation of a keyboard.
+___ [4]
+3 (a) Describe what is meant by a Public IP address and a Private IP address.
+Public IP address ___
+Private IP address ___
+[4]
+(b) Complete the following paragraph that describes the sequence of events when a user
+requests a page from a website.
+The user enters the Uniform Resource Locator (URL) into the address bar of the
+___ .
+The domain name is taken from the URL and sent to a Domain Name Service (DNS). This
+stores ___ of domain names and their matching IP addresses.
+If it finds the domain name, it sends the IP address to the ___ .
+If it does not find the domain name, it sends the request to ___ .
+[4]
+Q5
+4 Draw the logic circuit for the logic expression:
+X = (A AND B) OR (NOT ((A AND C) AND (B OR C)))
+A
+B X
+C
+[6]
+5 (a) Describe how the following registers are used in the fetch-execute (F-E) cycle:
+• Current Instruction Register (CIR)
+• Program Counter (PC)
+• Memory Data Register (MDR)
+• Memory Address Register (MAR).
+___ [5]
+Q6
+(b) Describe the roles carried out by the Arithmetic and Logic Unit (ALU) and the system clock.
+ALU ___
+System clock ___
+[2]
+(c) The following table shows part of the instruction set for a processor. The processor has one
+general purpose register, the Accumulator (ACC), and an Index Register (IX).
+Instruction
+Explanation
+Op code Operand
+LDM #n Immediate addressing. Load the number n to ACC
+Compare the contents of ACC with the contents of
+CMP <address> <address>
+ADD <address> Add the contents of the given address to the ACC
+INC <register> Add 1 to the contents of the register (ACC or IX)
+Following a compare instruction, jump to <address> if the
+JPE <address> compare was True
+STO <address> Store the contents of ACC at the given address
+END Return control to the operating system
+The instructions in the processor’s instruction set can be grouped according to their function.
+Identify one instruction group for each instruction in the following table.
+Instruction Instruction group
+LDM #12
+ADD 21
+STO 21
+CMP 21
+JPE 01
+[5]
+Q7
+(d) Some assemblers scan the assembly language program twice; these are referred to as
+two-pass assemblers.
+Complete these two sentences by writing the missing terms.
+In the first pass the ___ table is generated.
+In the second pass the program is converted into ___ code.
+[2]
+6 Complete the table by writing the missing names and descriptions of utility software.
+Utility software Description
+___ Disk formatter
+Reduces the size of the file
+___ Defragmenter
+Making a copy of data in case of loss
+[4]
+7 (a) Tick (3) one box in each row to identify whether each measure is an example of data
+verification or data validation.
+Measure Data verification Data validation
+Parity check
+Double entry
+Format check
+[2]
+(b) Identify one measure of data verification not given in part (a).
+___ [1]
+(c) Identify one measure of data validation not given in part (a).
+___ [1]
+Q8
+8 (a) Describe how run-length encoding (RLE) can be used to compress a single video frame.
+___ [4]
+(b) Identify two other methods of compressing a single video frame.
+1 ___
+2 ___
+[2]
+9 A company uses a relational database.
+(a) The company stores data about its customers and their bank details.
+Explain the ways in which the database can be set up to only allow certain people to see the
+bank details.
+___ [2]
+Q9
+(b) The database contains the following tables that store data about suppliers and stock.
+SUPPLIER(SupId, SupName, SupAddress, SupPhone, SupContactName)
+STOCK(StockId, SupId, StockName, StockImage, NumberInStock)
+(i) Write Data Manipulation Language (DML) statements to return the supplier name, phone
+number and contact name, and the number of items in stock for the item with the stock
+ID of D930.
+___ [4]
+(ii) The stock price needs to be included in the stock table.
+$10.55 and $299.99 are two examples of stock prices.
+Write Data Definition Language (DDL) statements to insert the attribute StockPrice
+into the table STOCK.
+___ [2]
+Q10
+(c) Three examples of items stored in the data dictionary of a relational database are:
+Item Purpose
+Field name to store the names of fields so they cannot be repeated in a table
+Primary key to uniquely identify each record in a table
+Validation rule to ensure that data entered is sensible
+Identify three other examples of items stored in a data dictionary and give the purpose of
+each.
+Item 1 ___
+Purpose ___
+Item 2 ___
+Purpose ___
+Item 3 ___
+Purpose ___
+[6]
+Q11
+(d) Draw one line from each database term to its matching description.
+Database term Description
+An attribute that could be a primary key
+but is not selected to be a primary key
+Logical schema
+An attribute in one table that is a primary
+key in another table
+Referential integrity
+The overview of a database structure
+Query processor
+An attribute or set of attributes that
+uniquely identifies each tuple
+Primary key
+Data between linked tables is consistent
+Secondary key
+Changing data to see what would
+happen in different scenarios
+The part of the DBMS that allows a user
+to search for data
+[5]
+M3
+1(a) 1 mark for working 2
+1 mark for correct answer
+11001011
+00110100 flip bits
+00110101 add 1
+32 + 16 + 4 + 1
+Answer: −53
+1(b) AD 1
+1(c) 0001 0111 0101 0011 1
+1(d) 1 mark per bullet point to max 2 2
+Any scenario where a single digit needs to be displayed or transmitted
+• Electronic calculator displays
+• Date and time stored in BIOS of PCs or games consoles
+• Financial applications
+• Identification of latitude and longitude (e.g. cell towers)
+• Barcodes (MSI)
+1(e) 1 mark for three correct columns 2
+2 mark for all columns correct
+Original
+W A N D S
+character
+ASCII
+denary 87 65 78 68 83
+value
+ASCII
+denary 90 68 81 71 86
+value + 3
+Encrypted
+Z D Q G V
+character
+2(a)(i) 44.1 kHz = 44 100 samples/measurements per second/unit of time 1
+2(a)(ii) 16 bits are used to store each sample 1
+M4
+2(b) 1 mark per bullet point to max 4 4
+• Uses switches and circuits to translate keystrokes into signals the
+computer can understand
+• The key matrix is a grid of circuits / three layers of plastic underneath the
+keys
+• Each circuit is broken beneath the key / middle layer contains holes
+• When key pressed, a circuit is made / completed and a signal is sent
+• The (keyboard) processor compares location of signal from key matrix to
+a character map stored on ROM
+• A character code for each key press is saved in a keyboard buffer
+3(a) 1 mark per bullet point to max 2 for each, max 4 4
+• Public is assigned by an ISP
+• Public IP addresses can be accessed by anyone using the Internet
+• Public is used to get internet service
+• Public IP addresses must be unique throughout the Internet
+• Private is assigned by a router
+• Private IP addresses cannot be accessed by anyone using the Internet
+• Private is used to communicate within a network
+• Private can be duplicated in different networks // private addresses are
+unique only within the (local) network
+3(b) 1 mark for each correct entry 4
+The user enters the Uniform Resource Locator (URL) into the address bar of
+the (web) browser. The domain name is taken from the URL and sent to a
+Domain Name Service (DNS). This stores an index/a list/a table of domain
+names and their matching IP addresses. If it finds the domain name, it sends
+the IP address to the (web) browser. If it does not find the domain name, it
+sends the request to a higher level/another DNS.
+M5
+4 1 mark for each correct gate 6
+5(a) 1 mark per bullet point to max 5 5
+• PC stores the address of the next instruction
+• The address in the PC is incremented
+• MAR points to the memory location to be accessed
+• MDR holds the data read from /to be written to...
+• …the address pointed to by the MAR
+• The instruction from the MDR is copied to the CIR
+• CIR holds the current instruction
+• …instruction in CIR is decoded
+• Decoded instruction in the CIR is executed by the processor
+5(b) 1 mark per bullet point 2
+• The ALU is the part of the processor that carries out arithmetic operations
+and logic comparisons.
+• The system clock generates the timing signals // the system clock
+synchronises all the components on the motherboard
+5(c) 1 mark for each correct group 5
+Instruction Instruction group
+LDM #12 Data movement
+ADD 21 Arithmetic Operations
+STO 21 Data Movement
+CMP 21 Compare Instructions
+JPE 01 Unconditional and Conditional Jump
+M6
+5(d) 1 mark per bullet point 2
+• In the first pass the symbol table is generated.
+• In the second pass the program is converted into machine code.
+6 1 mark for each correct entry 4
+Utility software Description
+Disk formatter Initialise a disk for first use//
+Reformat a previously used disk//
+Partition a hard drive
+File compression Reduce the size of the file
+Defragmenter Find files that are not stored in contiguous
+blocks and move them together
+Backup Making a copy of data in case of loss
+7(a) 1 mark first two rows and 1 mark third row. 2
+Data Data
+Measure
+verification validation
+Parity check ✓
+Double entry ✓
+Format check ✓
+7(b) 1 mark from: 1
+• Checksum
+• Visual check
+• Echo check
+• ARQ
+M7
+7(c) 1 mark from: 1
+• Presence check
+• Existence check // uniqueness check
+• Length check
+• Range/Limit check
+• Type/character check
+• Consistency check
+8(a) 1 mark per bullet point to max 4 4
+• Frame is made up of pixels // is a single image
+• Each pixel has a binary value for its colour
+• Consecutive pixels with the same value/binary value/colour
+• …are stored as a single data value and a count
+• Accept a sensible example
+8(b) 1 mark per bullet point to max 2 2
+• Reduce colour/bit depth
+• Reduce image resolution
+9(a) 1 mark per bullet point to max 2 2
+• Access rights
+• …manage the actions people can perform on parts of the database users
+have access to
+• Using views
+• …people can only see certain fields/tables
+• Put bank details in a different table
+• …limit access to that table
+9(b)(i) 1 mark per correct bullet point 4
+• SELECT SupName, SupPhone, SupContactName,
+NumberInStock
+• FROM SUPPLIER, STOCK
+• WHERE StockId = 'D930'
+• AND SUPPLIER.SupId = STOCK.SupId;
+M8
+9(b)(ii) 1 mark per bullet point 2
+• ALTER TABLE STOCK
+• ADD StockPrice REAL;
+9(c) 1 mark per bullet point to max 6 6
+For example:
+• Table names ...
+• ... to identify the tables
+• Foreign keys ...
+• ... to link tables // to create relationships between tables
+• Data types ...
+• ... to prevent the wrong data type being entered in a field
+• Passwords ...
+• ... to allow access only to authorised personnel
+• Access rights ...
+• ... for different levels of access
+M9
+9(d) 1 mark for each correct line 5

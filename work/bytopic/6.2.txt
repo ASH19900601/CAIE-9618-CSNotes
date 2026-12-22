@@ -1,0 +1,64 @@
++680 w21-12 1 [2] 配对 把五项系统保护措施分别连到 Data Security 或 Data Integrity
+1 mark for 3 correct lines only from Data Security 1 mark for 2 correct lines only from Data Integrity Firewall Double entry Data Security Presence check Access rights Data Integrity Password Answer
+712 s21-11 6(a) [1] 判断 识别将 x 小于 0 或大于 10 判为无效的 validation 类型
+Range (check)
+713 s21-11 6(b) [1] 判断 识别将空字符串判为无效的 validation 类型
+Presence (check)
+714 s21-11 6(c) [1] 判断 识别只接受 Red、Yellow 或 Blue 的 validation 类型
+Existence (check)
+715 w21-11 2(b)(i) [2] 描述 举例说明 Xanthe 输入数据时 validation 怎样保护数据完整性
+1 mark per bullet point • validation checks that data is reasonable / sensible • example e.g. checking data is the right number / type of characters
+716 w21-11 2(b)(ii) [2] 描述 举例说明 Xanthe 输入数据时 verification 怎样保护数据完整性
+1 mark per bullet point • verification checks that data is the same as the original • by example e.g. double entry
+717 s22-11 4(d) [4] 应用 录入成绩必须是 0 至该测试满分之间的整数且含端点，说明如何做 validation 和 verification
+1 mark per bullet point to max 3 for validation e.g.  range check to make sure it is between 0 and max marks  presence check to make sure a mark is entered  type check to make sure an integer value is entered 1 mark per bullet point to max 2 for verification e.g.  double entry - enter the mark twice and the computer compares them  visual check – manually compare the mark entered with the mark on the input document
+718 s22-13 5(b)(i) [2] 应用 把纸质员工资料录入计算机时，指出并描述一种 verification 方法
+1 mark each  Visual check  Manually compare the data entered with the original (document)  Double entry  Enter the data twice and the system compares them to see if they are the same
+719 s22-13 5(b)(ii) [3] 应用 录入员工出生日期时，分别举例说明 range、presence、length check 如何使用
+1 mark each e.g. Range check:  Make sure it is after and before a specific date // e.g. between 1900 and today's date // check month is between 1 and 12 // check day is between 1 and month end Presence check:  Make sure the date of birth has been entered Length check:  Make sure there are at least 1 for day, 1 for month, 2/4 for year // must be 8 characters
+720 s22-13 5(b)(iii) [2] 解释 解释员工资料经过 validation 和 verification 后为何仍可能有错
+1 mark per bullet point to max 2  Validation checks data is reasonable/within bounds it does not check that accurate data has been entered  Verification checks if the data matches the data given it does not check if the original data is accurate
+721 w22-12 4(a) [1] 比较 说明 data verification 与 data validation 的区别
+data verification is checking if input data is the same as the original whereas data validation is checking that the data is reasonable / sensible
+722 w22-12 4(b) [3] 描述 描述数据传输时如何用 checksum 检错
+1 mark for each bullet point (max 3): • checksum value is calculated from the data before transmission // correct description of a checksum algorithm • ... this calculated value is transmitted with the data • receiving computer recalculates the checksum from the received data • if the checksum received and calculated match, no error has occurred // if the checksum received and calculated do not match, an error has occurred
+723 w22-12 4(c) [2] 描述 除 presence check 外，描述两种适用于非数值数据的 validation 方法
+1 mark for each bullet point (max 2). For example: • to make sure data is in the required format // only expected characters allowed • to make sure the data is already present in the system • to make sure the data contains the correct number of characters • to ensure that non-numeric data is entered Answer
+724 s23-12 2(c)(i) [2] 应用 为 RiderLevel 的三个允许值描述两种 validation
+1 mark each to max 2  Presence check to make sure that the (rider level) is entered  Look-up / Existence check to make sure the rider level is only Beginner, Intermediate or Advanced  Length check to make sure the rider level entered is either 8 or 12 characters  Type check to make sure the rider level is alphanumeric
+725 s23-13 4(d)(i) [2] 应用 除存在性非空检查外，怎样验证 A123AA 型车牌，给两法
+1 mark each to max 2  Length check: the registration number must be 6 characters long  Format check: the registration number must be in the format letter- digit-digit-digit-letter-letter  Type check: the registration number must be alphanumeric
+726 s23-13 4(d)(ii) [2] 应用 车牌录入时如何做两种 verification
+1 mark each  Visual check: Manually compare the registration number entered with the source document  Double entry: Enter the registration number twice and the computer compares to check they are the same
+727 s23-13 4(d)(iii) [1] 解释 车牌经过两种检查为何仍会有错
+The registration number on the original document might be in the correct format but may be the incorrect registration number for that car. Answer M
+728 w23-13 3(c) [4] 应用 输入 NK16C6 这样的 TutorID 时如何验证与原件一致
+1 mark for each bullet point. • The administrator completes a visual check / checks by eye • …that the tutor identifier input matches the tutor identifier on the original document • Double entry check // the administrator (or a second person) enters the number a second time • …and the system compares it with the first entry Answer
+729 w23-13 8(a) [2] 描述 除 verification 外，说明另一种维护数据完整性的方法
+1 mark for each bullet point (max 2) • Validation // a validation method named or described • …protects the data by ensuring that the data is reasonable / sensible and within specified bounds
+730 s24-11 5(b) [5] 填空 补奇偶校验的组长、规则及按列校验术语
+1 mark for each correctly completed term:  odd or even  7-bits  odd  block  byte Computer A and Computer B agree on whether to use odd or even parity. Computer A divides the data into groups of 7-bits. The number of 1s in each group is counted. If the agreed parity is odd and the group has an even number of 1s a parity bit of 1 is appended, otherwise a parity bit of 0 is appended. In a parity block check the bytes are grouped together, for example in a grid. The number of 1s in each column (bit position) is counted. A bit is assigned to each column to make the column match the parity. These parity bits are transmitted with the data as a parity byte.
+731 s24-13 7(f)(i) [4] 描述 机器人无线传输数据时，给两种 verification 方法并描述
+1 mark for each correct method and 1 mark for corresponding description to max 4: Method Description Parity byte An additional bit is added to make the number of 1s in the byte odd or even to match the parity. If a byte with an odd number of 1 bits is received when even parity is used, there is an error. Parity block Parity is calculated horizontally and vertically. A parity byte is created from the bits produced by the vertical parity check. This is sent with the data. The parity is re-checked when received and the position of an incorrect bit can be determined. Checksum A calculation is made from the data and the result transmitted with the data. The receiver repeats the calculation and compares the result with the value received. If the two are different, there is an error.
+732 s25-11 7(c) [3] 解释 解释怎样用 checksum 验证银行职员传输的数据
+1 mark each to max 3 • The data is put through an algorithm to create a checksum value • The data and checksum are sent to the receiver • The receiver performs the same algorithm on the data • if both checksums match the data is verified
+733 w25-12 1 [2] 配对 将四种 verification 方法分到录入或传输
+1 mark for 2 or 3 correctly connected verification method boxes, 2 marks for all 4 correct Verification Method Use Parity byte check Checksum Data transfer Visual check Data entry Parity block check Answer
+734 w25-12 6(c)(i) [1] 计算 给 0101110 的最右端补偶校验位
+1 mark for correct answer parity bit ↓ 0 1 0 1 1 1 0 0
+735 w25-12 6(c)(ii) [1] 改错 偶校验块已知单比特出错，圈出发生改变的位
+1 mark for correct answer parity bit ↓ 1 0 1 1 0 1 1 1 0 0 1 1 1 0 0 0 0 0 0 1 1 0 1 1 0 1 1 1 0 1 0 0 parity byte→ 1 0 1 0 0 0 0 0 [1]
+736 w25-13 7(c) [3] 应用 从数码摄像机向服务器传输数据时怎样 verification
+1 mark for the name 2 marks for the matching description, max 3 marks • Parity Byte Check • a parity bit is added to each byte to make the number of 1s match the parity, odd or even • each byte can be checked on receipt and request to be resent if the byte does not match parity • Parity Block Check • a bit is added to each byte, but a parity byte is also set for each block • the location of an error can be found using vertical and horizontal parity • Checksum • A calculation is made from the data and transmitted with the data • The receiver performs the same calculation and compares with received checksum to see if they match
+737 w25-13 7(e) [3] 判断 识别检查 1 到 26、只准 R/G/B、检测 @ 的三段算法
+1 mark for each validation check correctly identified, max 3 marks Range Check Existence Check Format Check Answer
+738 s26-11 4(d)(i) [4] 解释 validation 与 verification 怎样维护数据库数据完整性
+1 mark for each correct point to max 4 • Validation only ensures that data meets certain criteria • Validation prevents the input of inappropriate data • Verification makes sure that the data that is entered matches the original data / the data that was intended to be entered • Verification prevents data being accidentally changed from the original • Any example of validation/verification in practice e.g. entering a password twice GUIDE Accept a type of validation for MP1 BOD or a type of verification for MP3 BOD but not for both
+739 s26-11 4(d)(ii) [1] 解释 通过两项检查的数据为何仍会错误
+1 mark for a correct answer • The original data was incorrect // the same wrong data was entered twice, and the wrong data was also valid // by example GUIDE User error is TV
+740 s26-12 2(a) [4] 描述 描述键盘录入个人资料时两种 verification 方法
+1 mark for method 1 mark for correct matching description (* 2) • Visual check • The entered data is compared with the original by a person • Double entry • Enter the data twice and the computer automatically compares if they match GUIDE Note: Question asks for methods of data verification not validation Accept examples of visual checks, such as printing a copy and comparing the printout to the original Data as intended is NE. It is the comparison to the original that is important
+741 s26-12 2(b) [3] 应用 给出生日期 05/07/2010 选两种 validation 并说明用途
+1 mark for two correct names of methods 1 mark for each correct matching use to max 2 • Presence check • The Date of Birth (DoB) field cannot be left blank • Range check • DoB must be after one date and before another date // between specific dates – must include both ends • Limit check • DoB must be after or before a specific date – must be only one end • Format check • DoB must be dd/mm/yyyy • Length check • DoB must be exactly 10 characters • Type check • The data type must be DATE or DATE/TIME GUIDE Note: Question asks for methods of data validation not verification Mark the first answer in each box The use must match the example given in the question 05/07/2010 Do not accept range and limit as two different checks Take care that answers do not just repeat the method, must be applied in some way. The use must match the method If no methods are given read the uses which must be applied to the DoB. For format check accept mm/dd/yyyy
+742 s26-13 1 [5] 填空 分别识别人眼比对、传输后重算、允许值、字符模式与数量对应的检查
+1 mark for each correct term Visual check is a method of verification where the data is entered by a user and then manually compared to the original data to make sure that they are the same. A verification method used during data transfer calculates a value from the data which is transferred with the data. The receiver performs the same calculation and compares the result with the value transferred. This method of verification is checksum. There are several methods of data validation. Existence check compares the data entered to a list of possible values that can be entered. If the data is not one of these values, it is rejected. Format check can be used to make sure data entered has the correct combination of letters, numbers and symbols. For example, a code may need to be two capital letters, one number followed by one symbol. Length check is used to make sure the correct quantity of characters has been entered. For example, a name must be more than one character and less than or equal to 100 characters.

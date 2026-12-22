@@ -1,0 +1,40 @@
++80 w25-13 2(a) [3] 判断 找 F139、1600 万种振幅、IPv4、256 色、IPv6、65000 各自的最少位数
+3 marks for 6 correct ticks 2 mark for 4 or 5 correct ticks 1 mark for 2 or 3 correct ticks Example of data Number of bits 4 8 16 24 32 64 128 the hexadecimal ✓ value F139 16 000 000 unique ✓ amplitude values an IPv4 address ✓ 256 unique colours ✓ an IPv6 address ✓ the denary value ✓ 65 000
+280 s21-12 5(d) [4] 配对 将 public、private、dynamic、static 四种 IP 地址与六条可见性或分配方式描述连线
+1 mark for each correct line Answer
+281 w22-13 7(c)(i) [2] 优缺点 把 LAN 划分成子网的两个好处
+1 mark for each bullet point (max 2) Examples: • improves security • reduces congestion • allows extension of the network / devices attached • aids day-to-day management • improves performance
+282 w22-13 7(c)(ii) [2] 计算 按两组掩码求 10.10.12.1 的网络号与 192.168.12.4 的主机号
+1 mark for each correct answer: • network ID = 10 • host ID = 4 Answer
+283 s23-11 4(d)(i) [5] 填空 补 IPv4 和 IPv6 的组数、每组位数与连续零组简写
+1 mark for each term An IPv4 address contains 4 groups of digits. Each group is represented in 8 bits and the groups are separated by full stops. An IPv6 address contains 8 groups of digits. Each group is represented in 16 bits. Multiple groups that only contain zeros can be replaced with a :: // double colon.
+284 s23-11 4(d)(ii) [4] 优缺点 描述子网划分的两个好处并展开
+1 mark for identification, 1mark for expansion e.g.  Reduce amount of traffic in a network // improve network speed  Data stays in its subnet so it does not travel as far  Improves network security  .. so that not all devices can access all areas of the network  Allows for easier maintenance  … because only one subnetwork may need taking down/changing while the rest of the network can continue Answer M
+285 s23-13 2(e) [3] 描述 列出并描述子网中 IP 地址的两个组成部分
+1 mark for identification  IP address is made up of a network ID and a host ID 1 mark each to max 2 for description  Each device in a subnetwork has the same network ID // Each subnetwork has a different network ID  Every device in each subnetwork has a different host ID but the same network ID // the host ID uniquely identifies the device within the subnetwork
+286 w23-12 7(a) [2] 解释 给出 192.168.3.2 不符合 IPv6 完整写法的两点
+1 mark for each bullet point (max 2) • Only has four groups of digits // IPv6 has eight groups • Uses dotted notation instead of colons • Because it is a 32 bit / 4 byte address // IPv6 is 128 bits / 16 bytes
+287 w23-12 7(b)(iii) [4] 优缺点 除分成逻辑段之外，说明划子网的两个理由
+1 mark for each use (max 2) and 1 mark for corresponding expansion (max 2) • To improve the security of the LAN • … so that devices do not receive unintended data • … so that a compromised device does not expose the whole network • ... so not all devices can access all segments • To make the network management easier • … because faults can be isolated more efficiently • ... by appropriate example • To make the network easier to expand // For better control of network growth • … by allowing for greater range of IP addresses to be available • To improve network performance • To reduce network congestion • … by localising network communications // by dividing data between segments • … so that devices are not flooded with data • … because data sent between devices on the same subnet stays within the subnet
+288 w23-12 7(d) [4] 填表 依次补出允许直接上网的地址类型、静态含义、局域网内部类型和动态含义
+1 mark for each highlighted area Type of IP address Description an IP address that is assigned to a device public IP address to allow direct access on the internet an IP address that is fixed / doesn’t static IP address change each time a device re-joins a LAN / network an IP address used for internal LAN private IP address communication only an IP address that may be refreshed / dynamic IP address changed each time a device re-joins a LAN / network Answer
+289 s24-11 8(b)(i) [1] 解释 路由器为什么用 public IP
+1 mark for: to be visible to and accessible by other devices on the internet
+290 s24-11 8(b)(ii) [2] 比较 除分隔符外，给出 IPv4 和 IPv6 两个不同点
+1 mark each:  IPv4 has 4 groups of digits whilst IPv6 has 8 groups  IPv4 is usually represented in denary whilst IPv6 is usually represented in hexadecimal  IPv4 groups are between 0 and 255 whilst IPv6 is between 0 and FFFF  IPv4 is 32 bits whilst IPv6 is 128 bits
+291 s24-13 5(d) [1] 定义 说明办公室设备的 static private IP address
+1 mark for: Static means the IP for that device does not change and Private means it can only be accessed/seen/used within the LAN Answer
+292 w24-13 9(d)(i) [2] 应用 同一路由器为何兼有公网地址与私有地址
+1 mark for public IP address and 1 mark for private IP address: Public IP address: • So that the router is visible to the Internet/external network/WAN Private IP address: • So that the router is identified to computers within the LAN
+293 w24-13 9(d)(ii) [2] 描述 描述在网络中使用子网划分的目的
+1 mark for each bullet point (max 2) • It allows the network to be divided into smaller networks • … which reduces traffic in some parts of the network // reduces congestion • … because traffic only travels through the parts necessary • … which hides the complexity of network • … and allows for easier maintenance of the network
+294 s25-12 6(c) [6] 填空 补全 IPv4 分隔符、IPv6 表示法及缩写和位数、可变地址与局域网内部地址的名称
+1 mark for each correct word • full stops • hexadecimal • zeros • 128 • dynamic • private IPv4 is made of four groups of 8-bit numbers separated by full stops. Each IPv4 address is 32 bits. IPv6 is made of eight groups of 4 hexadecimal numbers separated by colons. Multiple consecutive groups of zeros can be replaced with a double colon. Each IPv6 address is 128 bits. A dynamic IP address can change each time the computer connects to a network. A private IP address can only be accessed by other devices in the same LAN and is assigned by the router within the LAN.
+295 w25-11 7(a) [2] 定义 分别描述 static 和 public 地址
+1 mark for each correct description, max 2 marks Type of IP Description address IP address that does not change each time a device Static connects to the network IP address assigned to a device on a network to allow the Public device to be visible on the internet
+296 w25-11 7(b) [2] 判断 判断 256.0.0.A 的地址类型并说明
+1 mark per bullet point for justification, max 2 marks Choice: Invalid (no mark for the choice) Justification: • It is not IPv4 because the maximum denary value should be 255, this uses 256 • It is not IPv6 because it uses a full stop to separate sections and not colon // It is not IPv6 because there are not enough groups
+297 s26-11 7(c)(i) [1] 定义 学校计算机的 static private IP 是什么意思
+1 mark for a complete answer • It does not change and it is only visible/accessible within the network/LAN GUIDE The answer needs both static and private
+298 s26-11 7(c)(ii) [3] 优缺点 列出网络划分子网的三个好处
+1 mark for each point to max 3 For example: • Subnetting splits a larger network into smaller/more manageable parts • The network has increased efficiency – just faster is NE • Congestion is reduced // fewer collisions happen • Security is improved • It can be more straightforward to isolate faults • Easier to scale a network with subnets GUIDE Accept any sensible benefit.

@@ -1,0 +1,482 @@
+Q2
+1 (a) Each of the following bytes represents an integer in two’s complement form.
+State the denary value.
+(i) 0111 0111 Denary ___ [1]
+(ii) 1000 1000 Denary ___ [1]
+(iii) Express the following integer in two’s complement form.
+-17
+[1]
+(iv) State in denary, the range of integer values that it is possible to represent in two’s
+complement integers using a single byte.
+Lowest value ___
+Highest value ___ [1]
+(b) (i) Convert the following denary integer into Binary Coded Decimal (BCD).
+653
+___ [1]
+(ii) A 3-digit BCD representation has been incorrectly copied. It is shown as:
+0 1 0 0 1 1 1 0 0 0 1 0
+State how you can recognise that this is not a valid BCD representation.
+___ [1]
+(iii) Describe a practical application where BCD is used.
+___ [1]
+Q3
+2 (a) The diagram shows three items of software that translate program code.
+Draw one line from each context to the correct item of translation software.
+Context Item of translation software
+A web page contains a client-side script.
+Assembler
+Each instruction in the source code
+consists of an op code and an operand.
+Interpreter
+The source code is required at run-time.
+Compiler
+When the source code is translated,
+copies of the executable program can be
+distributed without the need for the source
+code.
+[4]
+(b) The Java programming language is said to be machine or platform independent.
+(i) Describe what is meant by machine independent.
+___ [1]
+(ii) Describe how a Java source code program is translated.
+___ [2]
+Q4
+3 A Local Area Network is used by staff in a hospital to access data stored in a Database Management
+System (DBMS).
+(a) Name two security measures to protect computer systems.
+1 ___
+2 ___
+[2]
+(b) A frequent task for staff is to key in new patient data from a paper document. The document
+includes the patient’s personal ID number.
+(i) The Patient ID is a seven digit number. The database designer decides to use a check
+digit to verify each foreign key value that a user keys in for a Patient ID.
+When a user assigns a primary key value to a Patient ID, the DBMS adds a modulus-11
+check digit as an eighth digit. The DBMS uses the weightings 6, 5, 4, 3, 2 and 1 for
+calculating the check digit. It uses 6 as the multiplier for the most significant (leftmost)
+digit.
+Show the calculation of the check digit for the Patient ID with the first six digits 786531.
+Complete Patient ID ___ [4]
+(ii) Name and describe two validation checks that the DBMS could carry out on each
+primary key value that a user keys in for a Patient ID.
+1 Validation check ___
+Description ___
+2 Validation check ___
+Description ___
+[4]
+Q5
+4 (a) The diagram shows the components and buses found inside a typical Personal Computer
+(PC).
+General purpose
+registers
+A
+D
+Arithmetic Logic E F Unit (ALU)
+B
+C
+Some components and buses only have labels A to F to identify them.
+For each label, choose the appropriate title from the following list. The title for label D is
+already given.
+• Control bus
+• System clock
+• Data bus
+• Control unit
+• Main memory
+• Secondary storage
+A ___
+B ___
+C ___
+D Address bus
+E ___
+F ___
+[5]
+Q6
+(b) The following table shows part of the instruction set for a processor. The processor has one
+general purpose register, the Accumulator (ACC), and an Index Register (IX).
+Instruction
+Explanation Op code Op code Operand (mnemonic) (binary)
+LDM #n 1100 0001 Immediate addressing. Load number n to ACC.
+Direct addressing. Load the contents of the given LDD <address> 1100 0010 address to ACC.
+Relative addressing. Move to the address n locations
+LDV #n 1100 0011 from the address of the current instruction. Load the
+contents of this address to ACC.
+STO <address> 1100 0100 Store the contents of ACC at the given address.
+DEC 1100 0101 Decrement the contents of ACC.
+Output the character corresponding to the ASCII OUTCH 1100 0111 character code in ACC.
+Following a compare instruction, jump to <address> if JNE <address> 1110 0110 the compare was False.
+JMP <address> 1110 0011 (Unconditionally) jump to the given address.
+CMP #n 1110 0100 Compare the contents of ACC with number n.
+Q7
+Complete the trace table for the following assembly language program.
+Label Instruction
+StartProg: LDV #CountDown
+CMP Num1 ASCII code table (selected codes only)
+JNE CarryOn <Space> 3 B C X
+JMP Finish 32 51 66 67 88
+CarryOn: OUTCH
+LDD CountDown
+DEC
+STO CountDown
+JMP StartProg
+Finish: LDM #88
+OUTCH
+END
+CountDown: 15
+32
+51
+67
+Num1: 32
+Trace table:
+ACC CountDown OUTPUT
+15
+67 C
+15
+[5]
+Q8
+(c) The program given in part (b) is to be translated using a two-pass assembler.
+The program has been copied here for you. The program now starts with a directive which
+tells the assembler to load the first instruction of the program to address 100.
+Label
+ORG #0100
+StartProg: LDV #CountDown
+CMP Num1
+JNE CarryOn
+JMP Finish
+CarryOn: OUTCH
+LDD CountDown
+DEC
+STO CountDown
+JMP StartProg
+Finish: LDM #88
+OUTCH
+END
+CountDown: 15
+32
+51
+67
+Num1: 32
+Q9
+On the first pass of the two-pass process, the assembler adds entries to a symbol table.
+The following symbol table shows the first eleven entries, part way through the first pass.
+The circular labels show the order in which the assembler made the entries to the symbol
+table.
+Symbol table
+Symbolic address Absolute address
+StartProg 1 100 2
+CountDown 3 UNKNOWN 4
+Num1 5 UNKNOWN 6
+CarryOn 7 UNKNOWN 8 104 11
+Finish 9 UNKNOWN 10
+Explain how the assembler made these entries to the symbol table.
+___ [3]
+(d) The assembler software must then complete the second pass building up the executable file.
+(i) Name the second table needed when the assembler software carries out the second
+pass.
+___ [1]
+Q10
+The following shows two of the program instructions in machine code.
+Machine code
+Instruction Binary Hexadecimal
+OUTCH 1100 0111 C7
+JNE CarryOn A B
+Each of the numbers A and B represents the complete instruction in two bytes, one byte for
+the op code and one byte for the operand.
+(ii) Use the following instruction set to write the numbers for A and B.
+A (binary) ___
+B (hexadecimal) ___
+[3]
+Instruction
+Explanation Op code Op code Operand (mnemonic) (binary)
+LDM #n 1100 0001 Immediate addressing. Load number n to ACC.
+Direct addressing. Load the contents of the given LDD <address> 1100 0010 address to ACC.
+Relative addressing. Move to the address n locations
+LDV #n 1100 0011 from the address of the current instruction. Load the
+contents of this address to ACC.
+STO <address> 1100 0100 Store the contents of ACC at the given address.
+DEC 1100 0101 Decrement the contents of ACC.
+Output the character corresponding to the ASCII OUTCH 1100 0111 character code in ACC.
+Following a compare instruction, jump to <address> if JNE <address> 1110 0110 the compare was False.
+JMP <address> 1110 0011 (Unconditionally) jump to the given address.
+CMP #n 1110 0100 Compare the contents of ACC with number n.
+Q11
+5 A Personal Computer (PC) has a number of input and output devices.
+(a) (i) Name three components of a speaker.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) Explain the basic internal operation of a speaker.
+___ [4]
+(b) (i) The user is considering the purchase of a removable device for secondary storage.
+Name one suitable device.
+___ [1]
+(ii) Describe two possible uses for this device on a home Personal Computer (PC).
+1 ___
+2 ___
+[2]
+Q12
+6 Raj has joined a software company as a trainee programmer. He was given the company’s Code
+of Conduct document during his induction training. The handbook has a section headed ‘Ethical
+Behaviour’.
+(a) Describe what is meant by ethics.
+___ [2]
+(b) Raj is assigned to work as a new member of a development team.
+In his first week, Raj feels uncomfortable working with one of his colleagues. He is unfamiliar
+with the programming language used by the team. Next week, he will be working on the site
+of one of the company’s clients with a colleague. Raj is very nervous about working in an
+unfamiliar workplace.
+Raj has a review with his manager after his first three weeks.
+The Code of Conduct document was produced by the Human Resources section. It closely
+follows the ACM/IEEE Software Engineering Code of Ethics that uses these eight key
+principles:
+Public Client and Employer Product Judgement
+Management Profession Colleagues Self
+There are issues Raj will want to raise with his manager.
+• Describe two of these issues.
+• Circle the key ACM/IEEE principle this comes under.
+• Suggest what action should be taken to demonstrate ethical behaviour.
+Issue 1
+Description ___
+ACM/IEEE principle (Circle one only)
+Public Client and Employer Product Judgement
+Management Profession Colleagues Self
+Possible action ___
+Q13
+Issue 2
+Description ___
+ACM/IEEE principle (Circle one only)
+Public Client and Employer Product Judgement
+Management Profession Colleagues Self
+Possible action ___
+[6]
+Question 7 begins on the next page.
+Q14
+7 A clinic is staffed by several doctors. The clinic serves thousands of patients. Each day and at any
+one time, there is only one doctor in the clinic available for appointments.
+The clinic stores patient, doctor and appointment data in a relational database.
+(a) (i) Underline the primary key for each table in the following suggested table designs.
+PATIENT(PatientID, PatientName, Address, Gender)
+DOCTOR(DoctorID, Gender, Qualification)
+APPOINTMENT(AppointmentDate, AppointmentTime, DoctorID, PatientID)
+[2]
+(ii) Complete the following entity-relationship (E-R) diagram for this design.
+[2]
+(b) The doctors are concerned that many patients make appointments but do not attend them.
+Describe the changes to the table designs that could be made to store this information.
+___ [2]
+Q15
+(c) The doctors are about to set up a new clinic in the neighbouring village, SITE-B.
+The original location is identified as SITE-A.
+A new table is designed to store the ID of the doctor who is able to work at each site.
+DOCTOR-AVAILABILITY(DoctorID, Site)
+Five entries stored in the table are:
+DoctorID Site
+098 SITE-A
+074 SITE-A
+117 SITE-B
+098 SITE-B
+033 SITE-B
+(i) State what this data shows about the availability of the doctor with the ID of 098.
+___ [1]
+(ii) Opening a new clinic in the neighbouring village will not require any additional table for
+storing appointments. It will need a change to the existing appointment table design.
+Show the revised APPOINTMENT table.
+APPOINTMENT( ___
+___ ) [1]
+(d) The doctor with the ID of 117 has recently been allocated a new DoctorID of 017.
+(i) Write an SQL script to update this doctor’s record in the database.
+UPDATE ___
+SET ___
+WHERE ___
+[3]
+(ii) Describe why this update could cause problems with the existing data stored.
+___ [2]
+Q16
+(e) Write an SQL script to display the date and time of all appointments made by the patient with
+the PatientID of 556.
+___ [3]
+M2
+PUBLISHED 2017
+1(a)(i) 119 1
+1(a)(ii) –120 1
+1(a)(iii) 1 1 1 1 0 1 1 1 1
+1(a)(iv) Lowest value: −128 1
+Highest value: +127
+1(b)(i) 0110 0101 0011 1
+1(b)(ii) The second block of four binary digits represents a digit larger than 9 // 14 1
+1(b)(iii) A string of digits on any electronic device displaying numeric values 1
+2(a) 4 A web page contains a client-side
+script
+Each instruc on in the source code Assembler
+consists of an op code and an
+operand
+Interpreter
+The source code is required at run-
+me
+Compiler
+When the source code is translated,
+copies of the executable program can
+be distributed without the need for
+the source code
+2(b)(i) One mark from: 1
+• The program code can be translated to run on any processor / platform
+• Source code is translated into machine independent intermediate code not
+machine dependent code
+M3
+PUBLISHED 2017
+2(b)(ii) Two marks from: Max 2
+• Java uses a two-step translation process
+• Java code is partially interpreted – partially compiled
+• Code is translated first into intermediate code / "bytecode"«
+• «using the Java compiler
+• The bytecode is finally interpreted by the Java Virtual Machine
+3(a) Two marks from: Max 2
+• Physical measures
+• Access rights
+• Encryption
+• Firewall
+• Use authentication methods such as usernames and passwords
+• Anti-malware program
+3(b)(i) 4
+7 X 6 = 42
+8 X 5 = 40
+6 X 4 = 24 1 mark for 6 values
+5 X 3 = 15
+3 X 2 = 6
+1 X 1 = 1
+Total: 128 / 11
+11 R 7 1 mark for 2 steps
+Accept 128 MOD 11 = 7
+Check digit: 11 – 7 = 4 1 mark for subtraction
+Answer: 786531 4 (1 mark for answer)
+3(b)(ii) One mark for name of check Max 4
+One mark for description
+Max two checks
+Uniqueness check
+Each PatientID must be unique
+Length check
+Each PatientID is exactly 7 characters
+Format check / Type check
+All 7 characters must be digits
+Presence check
+PatientID must be entered
+M4
+PUBLISHED 2017
+4(a) A – System clock 5
+B – Control unit
+C – Main memory
+E – Control bus
+F – Data bus
+4(b) ACC CountDown OUTPUT 5
+15
+67 C
+15
+14 14 (1)
+51 3 (1) + (1)
+14 (1)
+13 13
+32 (1)
+88 X
+4(c) Three marks from: Max 3
+• The assembler scans the assembly language instructions in sequence
+• When it meets a symbolic address checks to see if already in symbol table
+• If not, it adds it to the symbol table in the symbolic address column
+• If it is already in symbol table check if absolute address known
+• If the absolute address is known, it is entered in the appropriate cell
+• If the absolute address is not known mark / leave as unknown
+4(d)(i) The op code / mnemonic / instruction table 1
+4(d)(ii) A – 1110 0110 0110 1000 3
+(1) (1)
+B – E6 68 (1)
+M5
+PUBLISHED 2017
+5(a)(i) Three marks from: 3
+• Diaphragm / cone
+• (Voice) coil of wire
+• Spider / Suspension
+• (Permanent) Magnet
+• Basket
+• Dust cap
+• Outer frame
+5(a)(ii) Four marks from: Max 4
+• Takes an electrical signal and translates it into physical vibrations to create
+sound waves
+• An electric current in the coil creates an electro-magnetic field
+• Changes in the audio signal causes the direction of the electric current to
+change
+• The direction of the current determines the polarity of the electro-magnet //
+changing the direction of the current changes the direction of the polarity of the
+electro-magnet
+• The electro-magnet is repelled by or attracted to the permanent magnet
+• Causing the coil to vibrate
+• The movement of the coil causes the cone / diaphragm to vibrate
+• That vibration is transmitted to the air in front of the cone / diaphragm as sound
+waves
+• The amount of movement will determine the frequency and amplitude of the
+sound wave produced
+5(b)(i) One mark from: 1
+• External hard disk drive // SSD
+• External CD / DVD drive
+• Pen drive
+• Blu-ray drive
+5(b)(ii) Two marks from: Max 2
+• Additional secondary file storage // storing files
+• Backup of files
+• Archiving of files
+• Transfer files to second computer
+M6
+PUBLISHED 2017
+6(a) Two marks from: Max 2
+• A system of moral principles
+• That guide behaviour / decision making
+• Based on philosophical / religious views
+• By example, e.g. respectful and considerate behaviour
+6(b) One mark for identifying the issue Max 6
+One mark for correct principle
+One mark for possible action
+Max 2 issues (2 × 3 marks)
+1 Uncomfortable with one of his colleagues
+Client and Employer // Management / Colleagues // Judgement // Self
+For example: Team building exercises // arranged meeting
+2 Unfamiliar with programming language
+Self // Client and Employer //Product // Profession // Colleagues
+For example: Undergo training
+3 Visit to unfamiliar workplace
+Client and employer // Management // Judgement // Profession // Colleagues
+For example: He should speak to his manager to discuss situation
+7(a)(i) PatientID 2
+(1)
+DoctorID
+AppointmentDate, AppointmentTime (1)
+7(a)(ii) 2
+One PATIENT attends many APPOINTMENTs
+One DOCTOR takes many APPOINTMENTs
+Special case for 1 mark only (only if no one to many relationships shown)
+Many PATIENTs are seen by many DOCTORs
+M7
+PUBLISHED 2017
+7(b) Two marks from: 2
+Either:
+• Add an attribute (for example Attended )
+• To the appointment table // APPOINTMENT
+Or:
+• Add an attribute (for example AppointmentsMissed )
+• To the patient table // PATIENT
+7(c)(i) Available to work at both SITE-A and SITE-B 1
+7(c)(ii) APPOINTMENT(Site, AppointmentDate, AppointmentTime, 1
+DoctorID, PatientID)
+7(d)(i) One mark per line 3
+UPDATE DOCTOR
+SET DoctorID = '017'
+WHERE DoctorID = '117';
+7(d)(ii) 1 Mark per bullet, max 2 Max 2
+• Referential integrity should be maintained // Referential integrity could be
+violated.
+• Data becomes inconsistent
+• There may be records in the APPOINTMENT table showing doctor ID 117
+• The APPOINTMENT table might not be automatically updated
+• Records in the APPOINTMENT table will become orphaned
+7(e) One mark per line 3
+SELECT AppointmentDate, AppointmentTime
+FROM APPOINTMENT
+WHERE PatientID = '556';

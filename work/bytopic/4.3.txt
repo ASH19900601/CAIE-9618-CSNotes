@@ -1,0 +1,110 @@
+536 s21-11 3(c)(i) [1] 计算 写出 ACC 初值 00110101 执行 LSL #2 后的八位内容
+1 1 0 1 0 1 0 0
+537 s21-11 3(c)(ii) [1] 描述 指出对 ACC 中的 00110101 执行 LSR #3 相当于什么数学运算
+1 mark for correct answer The number is divided by 8 (and only whole number retained) Answer
+538 s21-12 4(b)(ii) [1] 汇编 补上操作数 #4 前的操作码，测试地址 300 中编号 2 的位是否为 1
+AND
+539 s21-12 4(b)(iii) [2] 汇编 写一条汇编指令清零位 4–7，同时保留位 0–3 的原值
+1 mark for AND, 1 mark for #15 AND #15 Answer
+540 w21-11 6(b) [4] 填表 按内存表及各行独立的 ACC 初值，填写 OR 101、XOR #15、LSR #2、AND 104 后的二进制结果
+1 mark for each correct row Current contents of the ACC Instruction New contents of the ACC 11111111 OR 101 11111111 00000000 XOR #15 00001111 10101010 LSR #2 00101010 01010101 AND 104 00000000 Answer
+541 w21-12 8(b)(i) [4] 填表 根据给定内存和每行独立的 ACC 初值，填出 XOR 101、AND 104、LSL #4、OR 102 后的 ACC
+1 mark for each correct answer Current contents of New contents of Instruction the ACC the ACC 01010101 XOR 101 1010 0101 11110000 AND 104 1111 0000 00001111 LSL #4 1111 0000 11111111 OR 102 1111 1111
+542 s22-11 6(c)(i) [1] 计算 填入 ACC 初值 01101101 执行 AND #2 后的 8 位结果
+0000 0000
+543 s22-11 6(c)(ii) [1] 计算 填入 ACC 初值 01101101 执行 OR #8 后的 8 位结果
+0110 1101
+544 s22-11 6(c)(iii) [1] 计算 填入 ACC 初值 01101101 执行 LSL #4 后的 8 位结果
+1101 0000
+545 s22-12 3(a) [2] 汇编 写一条位操作指令将 ACC 从 01100101 改为 11111111，分列操作码与操作数
+1 mark for correct opcode and 1 mark for corresponding operand OR #255 // OR #154 // XOR #154 e.g.  OR...  ... #255
+546 s22-12 3(b) [2] 汇编 写一条位操作指令将 ACC 从 01100101 改为 10011010，分列操作码与操作数
+1 mark for correct opcode and 1 mark for corresponding operand XOR #255 e.g.  XOR...  ... #255
+547 s22-12 3(d) [1] 计算 写出正二进制整数 01111110 逻辑左移三位后的结果
+11110000
+548 s22-13 3(c) [3] 配对 地址 200 存 00111101，把分别作用于该原值的 XOR B11110000、OR B01010101、AND B11111111 连到结果
+1 mark for each correct line Instruction Result 01111101 XOR 11110000 00111101 OR 01010101 11111111 AND 11111111 11000010 11001101
+549 w22-11 6(b)(i) [1] 计算 ACC 初值为 10010011，求执行 XOR B00011111 的结果
+1000 1100
+550 w22-11 6(b)(ii) [1] 计算 ACC 初值为 10010011，求执行 AND B11110000 的结果
+1001 0000
+551 w22-11 6(b)(iii) [1] 计算 ACC 初值为 10010011，求执行 OR B11001100 的结果
+1101 1111
+552 w22-11 6(b)(iv) [1] 计算 ACC 初值为 10010011，求执行 LSR #2 的结果
+0010 0100
+553 w22-12 7(b)(i) [1] 计算 ACC 初值为 01010011，求执行 XOR B00011111 的结果
+0100 1100
+554 w22-12 7(b)(ii) [1] 计算 ACC 初值为 01010011，地址 50 存 01001101，求执行 AND 50 的结果
+0100 0001
+555 w22-12 7(b)(iii) [1] 计算 ACC 初值为 01010011，求执行 LSL #3 的结果
+1001 1000
+556 w22-12 7(b)(iv) [1] 计算 ACC 初值为 01010011，地址 51 存 10001111，求执行 OR 51 的结果
+1101 1111
+557 w22-13 6(b)(i) [1] 计算 00110110 执行 AND B01001100
+0000 0100
+558 w22-13 6(b)(ii) [1] 计算 10010101 执行 OR B01001111
+1101 1111
+559 w22-13 6(b)(iii) [1] 计算 10011101 执行 LSR #2
+0010 0111
+560 s23-11 3(d)(vi) [1] 计算 对 11001100 逻辑右移三位
+00011001
+561 s23-12 4(d) [1] 计算 对 01001111 逻辑左移两位
+0011 1100 Answer
+562 w23-11 8(c)(i) [1] 计算 01001111 执行 AND B10100101
+0000 0101
+563 w23-11 8(c)(ii) [1] 计算 00010111 执行 LSR #3
+0000 0010
+564 w23-11 8(c)(iii) [1] 计算 11110111 执行 XOR B00100101
+1101 0010 Answer
+565 s24-11 4(b) [3] 填表 每行重载 10011010，执行 AND 31、XOR B01001111、OR #30
+1 mark for each correct answer: Program Code ACC Content Number 1 AND 31 1001 1010 2 XOR B01001111 1101 0101 3 OR #30 1001 1110
+566 s24-12 5(b) [3] 填表 每组重载 01000110，依次做 XOR 29、AND #29、OR B11111111
+1 mark for each correct answer: Program Code ACC Content Number 1 XOR 29 0100 1001 2 AND #29 0000 0100 3 OR B11111111 1111 1111
+567 s24-13 3(b) [3] 填表 每组重载 11111111，分别执行 LSL #2、XOR 100、AND 103
+1 mark for each correct answer: Instruction Instruction ACC Content Number 1 LSL #2 1111 1100 2 XOR 100 1111 0010 3 AND 103 0011 0111
+568 w24-12 8(b)(i) [3] 填表 各组重载 10011010，执行左移、加后按位与、按位或后自增
+1 mark each correct content of ACC Instructions ACC content 1 LSL #2 0110 1000 ADD #5 2 0001 1110 AND #30 OR B11110010 3 1111 1011 INC ACC
+569 w24-12 8(b)(ii) [3] 汇编 解释如何用位操作判断 ACC 中数值为奇数并写指令
+1 mark each to max 2 for explanation • An odd binary number will have a 1 in the Least Significant Bit (LSB) • A bit manipulation operation is required to access/mask only the LSB and clear all the others • Compare the result of the masking with denary 1 • … the result of the comparison will be true if the number is odd 1 mark for correct instruction • AND B00000001 // AND #1 // AND &01
+570 w24-13 7(b) [3] 汇编 解释用位运算清空 8 位寄存器并写指令
+1 mark for each bullet point for the explanation 1 mark for correct instruction • A bit manipulation operation is required to set all the bits to zero • Compare the result of the masking with 0 • … the result of comparison will be true if the register is cleared • AND B00000000 / #00 / &00 Answer
+571 w24-13 8(c) [2] 比较 区分逻辑右移和算术右移
+1 mark each: • A logical shift moves all bits to the right and inserts zeros in the appropriate leftmost bits • An arithmetic shift moves all bits to the right but copies the sign bit into the Most Significant Bit (MSB) Answer
+572 s25-11 8(b)(i) [1] 汇编 写一条指令使任意 8 位寄存器的最低位为 1，其余位不变
+1 mark for: OR B0000 0001 // OR #1 // OR &1
+573 s25-11 8(b)(ii) [1] 计算 写出 ACC 初值 01010101 执行 XOR &FE 后的 8 位结果
+1 mark for: 1010 1011
+574 s25-11 8(b)(iii) [1] 计算 写出 ACC 初值 01101011 执行 LSR #5 后的 8 位结果
+1 mark for: 0000 0011
+575 s25-12 7(b)(i) [1] 计算 写出 ACC 初值 11110000 执行 OR B00001111 后的结果
+1 mark for: 1111 1111
+576 s25-12 7(b)(ii) [1] 计算 写出 ACC 初值 00011101 执行 XOR #30 后的结果
+1 mark for: 0000 0011
+577 s25-13 5(b) [2] 汇编 任意 8 位初值变成仅最高位为 1 的数
+1 mark for each correct instruction e.g. AND B00000000 / #0 / &0 OR B10000000 / #128 / &80
+578 s25-13 7(a)(i) [1] 计算 11001010 逻辑左移两位
+1 mark for 0010 1000
+579 s25-13 7(a)(ii) [1] 计算 10011110 算术右移三位
+1 mark for 1111 0011
+580 w25-11 4(a) [1] 汇编 用移位把 00011110 改为 01111000
+1 mark for: LSL #2
+581 w25-11 4(b) [1] 计算 11100011 执行 XOR &12
+1 1 1 1 0 0 0 1
+582 w25-11 4(c) [1] 计算 11100011 执行 AND #63
+0 0 1 0 0 0 1 1
+583 w25-11 4(d) [1] 计算 11100011 执行 OR 100，地址 100 内容为 00110011
+1 1 1 1 0 0 1 1
+584 w25-13 2(c) [1] 计算 对 10010011 算术右移三位
+1 mark 1111 0010
+585 w25-13 6(a) [4] 填表 按不同初值求 AND 101、LDM #100、XOR &F1、CMP 101 的 ACC
+1 mark for each correct row Current contents Instruction Contents of the ACC of the ACC after the execution of the instruction 0000 1111 AND 101 0000 1110 0000 0000 LDM #100 0110 0100 0000 0001 XOR &F1 1111 0000 0001 0001 CMP 101 0001 0001
+586 s26-11 3(b)(i) [2] 汇编 用位操作指令把 ACC 置为 &0
+1 mark for AND 1 mark for #0 // &0 // B00000000 Answer: AND B00000000 // AND &0 // AND #0 GUIDE Accept correct shift instructions Bit manipulation so no load commands
+587 s26-11 3(b)(ii) [1] 计算 00110101 执行 LSR #3
+1 mark for the correct answer 0000 0110 GUIDE Correct answer only
+588 s26-12 5(b) [3] 计算 写 12 位最小补码、逻辑右移两位的十进制值、循环左移四位的位串
+1 mark for each correct answer statement answer The smallest 12-bit two's complement binary 1000 0000 0000 number The denary value represented by the 8-bit 24 unsigned binary number 01100010 after a logical right shift of 2 places has been applied. The binary value after a cyclic left shift of 4 0101 1001 places has been applied to the binary number 10010101 Answer GUIDE Note: The first answer must be 12 bits and a binary value Note: The second answer must be in denary. Guidance
+589 s26-13 7(b) [3] 解释 说明位操作怎样监测或控制设备
+1 mark each to max 3 • Bit manipulation allows a change/evaluation of the state/value of a bit // masking Monitoring: • When monitoring, bit manipulation can be used to establish the state of a device (read inputs) • … by testing/observing the state of an individual bit Controlling: • When controlling bit manipulation can be used to change the state of a device (control output) • … by setting/clearing/toggling a single bit • … or by clearing a byte
+590 s26-13 7(c) [2] 比较 写出逻辑右移与算术右移的一同一异
+1 mark for similarity: • Both lose the Least Significant Bit(s) (LSB) // // both lose bit(s) from the right of the number 1 mark for difference: • Arithmetic retains sign/MSB while logical does not retain sign/MSB • MSBs are filled with 0 for logical and copies of the sign bit for arithmetic. GUIDE For difference, must have both sides

@@ -1,0 +1,536 @@
+===== p.1 =====
+Cambridge International Examinations
+                  Cambridge International Advanced Subsidiary and Advanced Level
+
+
+
+
+
+*
+9
+4    COMPUTER SCIENCE                                                            9608/11
+5
+0      Paper 1 Theory Fundamentals                                                May/June 2017
+3                                                                              1 hour 30 minutes
+2
+9      Candidates answer on the Question Paper.
+4
+9     No Additional Materials are required.
+1
+*     No calculators allowed.
+
+      READ THESE INSTRUCTIONS FIRST
+         Write your Centre number, candidate number and name in the spaces at the top of this page.
+         Write in dark blue or black pen.
+       You may use an HB pencil for any diagrams, graphs or rough working.
+      Do not use staples, paper clips, glue or correction fluid.
+     DO NOT WRITE IN ANY BARCODES.
+       Answer all questions.
+      No marks will be awarded for using brand names of software packages or hardware.
+        At the end of the examination, fasten all your work securely together.
+       The number of marks is given in brackets [  ] at the end of each question or part question.
+       The maximum number of marks is 75.
+
+
+
+
+
+                              This document consists of 15 printed pages and 1 blank page.
+
+       DC (NH/FC) 129906/4
+       © UCLES 2017                                                                            [Turn over
+
+===== p.2 =====
+2
+1  A hospital is divided into two areas, Area A and Area B. Each area has several wards. All the ward
+   names are different.
+   A number of nurses are based in Area A. These nurses always work on the same ward. Each
+    nurse has a unique Nurse ID of STRING data type.
+
+                   A-NURSE                        A-WARD
+
+     (a)  Describe the relationship shown above.
+               ...................................................................................................................................................
+               ...............................................................................................................................................[1]
+     (b) A relational database is created to store the ward and nurse data. The two table designs for
+        Area A are:
+
+       A-WARD(WardName, NumberOfBeds)
+       A-NURSE(NurseID, FirstName, FamilyName,  ...........................................................)
+             (i)  Complete the design for the A-NURSE table.                                                 [1]
+             (ii)  Explain how the relationship in part (a) is implemented.
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[2]
+     (c)  In Area B of the hospital, there are a number of wards and a number of nurses.
+       Each Area B ward has a specialism.
+       Each Area B nurse has a specialism.
+      A nurse can be asked to work in any of the Area B wards where their specialism matches with
+         the ward specialism.
+       The relationship for Area B of the hospital is:
+
+                   B-NURSE                        B-WARD
+
+             (i)  Explain what the degree of relationship is between the entities B-NURSE and B-WARD.
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[1]
+
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.3 =====
+3
+             (ii)  The design for the Area B data is as follows:
+
+          B-NURSE(NurseID, FirstName, FamilyName, Specialism)
+          B-WARD(WardName, NumberOfBeds, Specialism)
+          B-WARD-NURSE( ............................................................................................................ )
+            Complete the attributes for the third table. Underline its primary key.                     [2]
+            (iii)  Draw the relationships on the entity-relationship (E-R) diagram.
+
+
+                        B-NURSE              B-WARD
+
+
+
+
+                                B-WARD-NURSE
+                                                                                                                       [2]
+     (d) Use the table designs in part (c)(ii).
+             (i)  Write an SQL query to display the Nurse ID and family name for all Area B nurses with a
+             specialism of ‘THEATRE’.
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[3]
+             (ii)  Fatima Woo is an Area B nurse with the nurse ID of 076. She has recently married, and
+             her new family name is Chi.
+             Write an SQL command to update her record.
+          UPDATE  .............................................................................................................................
+          SET ....................................................................................................................................
+          WHERE  ...............................................................................................................................
+                                                                                                                       [3]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17                               [Turn over
+
+===== p.4 =====
+4
+2    (a)   (i)  The following sequence of steps (1 to 7) describe how a single page is printed on a laser
+                printer.
+           The statements A, B, C and D are used to complete the sequence.
+
+         The paper passes through a fuser, which heats up the paper. The toner melts and     A           forms a permanent image on the paper.
+
+     B  The electrical charge is removed from the drum and the excess toner is collected.
+
+     C  The image is converted on the drum into an electrostatic charge.
+
+         The oppositely-charged paper picks up the toner particles from the drum. After     D            picking up the toner, the paper is discharged to stop it clinging to the drum.
+
+            Complete the sequence by writing one of the letters A, B, C or D on the appropriate row.
+               1.  A laser beam and a rotating mirror are used to draw an image of the page on the
+                  photosensitive drum.
+               2.    .........................
+               3.   Electrostatic charge attracts toner.
+               4.  The charged paper is rolled against the drum.
+               5.    .........................
+               6.    .........................
+               7.    .........................                                                                              [3]
+             (ii)  A computer user has a laser printer to print letters and documents. The user also prints
+                 digital photographs taken using a digital camera.
+             State the most suitable type of printer for printing the photographs.
+                       .......................................................................................................................................[1]
+     (b) The user is considering the purchase of a new laptop computer. She has read many product
+         reviews and knows that there are different types of internal secondary storage available.
+           List two options for internal secondary storage.
+        Option 1  ....................................................................................................................................
+        Option 2  ....................................................................................................................................
+        Describe one advantage of one of the options.
+        Advantage of choosing option 1 / 2 (circle)
+               ...................................................................................................................................................
+               ...............................................................................................................................................[3]
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.5 =====
+5
+
+
+
+
+
+                             Question 3 begins on page 6.
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17                               [Turn over
+
+===== p.6 =====
+6
+3    (a) A computer has a microphone and captures a voice recording using sound recording software.
+        Before making a recording, the user can select the sampling rate.
+         Define the term sampling rate. Explain how the sampling rate will influence the accuracy of
+         the digitised sound.
+        Sampling rate  ...........................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+         Explanation ...............................................................................................................................
+               ...................................................................................................................................................
+                                                                                                                       [2]
+     (b) The computer also has bitmap software.
+             (i)  Define the terms pixel and screen resolution.
+              Pixel ...................................................................................................................................
+                       ...........................................................................................................................................
+            Screen resolution  ..............................................................................................................
+                       ...........................................................................................................................................
+                                                                                                                       [2]
+             (ii)  A picture has been drawn and is saved as a monochrome bitmap image.
+             State how many pixels are stored in one byte.
+                       .......................................................................................................................................[1]
+            (iii)  A second picture has width 2048 pixels and height 512 pixels. It is saved as a 256-colour
+            image.
+             Calculate the file size in kilobytes.
+          Show your working.
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[3]
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.7 =====
+7
+          (iv)  The actual bitmap file size will be larger than your calculated value.
+             State another data item that the bitmap file stores in addition to the pixel data.
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[1]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17                               [Turn over
+
+===== p.8 =====
+8
+4   The following table shows part of the instruction set for a processor. The processor has one
+    general purpose register, the Accumulator (ACC) and an Index Register (IX).
+
+          Instruction
+                                                          Explanation  Op code              Op code               Operand (mnemonic)                    (binary)
+                                         Immediate addressing. Load the denary number n to        LDM  #n           0000 0001                                   ACC.
+                                                 Direct addressing. Load the contents of the location        LDD  <address>    0000 0010                                                   at the given address to ACC.
+                                                    Indirect addressing. At the given address is the
+        LDI  <address>    0000 0101  address to be used. Load the contents of this second
+                                          address to ACC.
+                                          Indexed addressing. Form the address from
+                                   <address> + the contents of the Index Register        LDX  <address>    0000 0110                                                        (IX). Copy the contents of this calculated address to
+                                   ACC.
+        LDR  #n           0000 0111   Immediate addressing. Load number n to IX.
+        STO  <address>    0000 1111   Store the contents of ACC at the given address.
+
+    The following diagram shows the contents of a section of main memory and the Index Register (IX).
+     (a) Show the contents of the Accumulator (ACC) after each instruction is executed.
+
+                                                         IX  0  0  0  0  0  0  1  1
+                                                                  Main             (i)  LDM #500                                                          Memory
+                                                         Address   contents         ACC    ................................................................[1]
+                                                          495    13
+             (ii)  LDD 500                                                          496    86
+         ACC    ................................................................[1]       497    92
+                                                          498   486            (iii)  LDX 500
+                                                          499   489         ACC    ................................................................[1]
+                                                          500   496
+          (iv)  LDI 500                                       501   497
+         ACC    ................................................................[1]       502   499
+                                                          503   502
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.9 =====
+9
+     (b) Each machine code instruction is encoded as 16-bits (8-bit op code followed by an 8-bit
+         operand).
+         Write the machine code for the following instructions:
+      LDM #17
+
+
+      LDX #97
+
+                                                                                                                       [3]
+     (c)  Using an 8-bit operand, state the maximum number of memory locations, in denary, that can
+       be directly addressed.
+               ...............................................................................................................................................[1]
+     (d) Computer scientists often write binary representations in hexadecimal.
+             (i)  Write the hexadecimal representation for this instruction:
+
+           0  0  0  0  0  1  1  1    1  1  0  0  0  0  1  0
+
+                       .......................................................................................................................................[2]
+             (ii)  A second instruction has been written in hexadecimal as:
+                                05 3F
+             Write the equivalent assembly language instruction, with the operand in denary.
+                       .......................................................................................................................................[2]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17                               [Turn over
+
+===== p.10 =====
+10
+5  A computer receives data from a remote data logger. Each data block is a group of 8 bytes.
+   A block is made up of seven data bytes and a parity byte.
+    Each data byte has a parity bit using odd parity. The parity byte also uses odd parity.
+    The following table shows a data block before transmission. Bit position 0 is the parity bit.
+                                  Bit position
+                     7  6 5 4 3 2 1  0
+                     1  1 0 0 1 1 0  1
+                     0  0 1 0 0 0 0  0
+                     1  0 0 1 1 1 0  A
+                     1  1 0 0 0 0 1  0    Data bytes
+                     1  1 0 0 0 0 1  0
+                     1  1 0 0 0 1 1  B
+                     0  0 0 0 0 0 0  0
+
+                     0 1 1 0 1 1 0 0         Parity byte
+
+     (a)   (i)  Describe how the data logger calculates the parity bit for each of the bytes in the data
+              block.
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[2]
+             (ii)  State the two missing parity bits labelled A and B.
+          A = ..............................
+          B = ..............................                                                                           [1]
+            (iii)  Describe how the computer uses the parity byte to perform a further check on the
+             received data bytes.
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[2]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.11 =====
+11
+     (b)   (i)  A second data block is received as shown in the following table. There are errors in this
+             data block.
+               Identify and then circle two bits in the table which must be changed to remove the errors.
+
+                                            Bit position
+                             7  6 5 4 3 2 1  0
+                             1  0 0 0 1 1 0  0
+                             0  0 1 0 0 0 0  0
+                             0  0 1 1 0 1 0  1
+                             1  1 1 1 0 0 0  1
+                             1  1 0 0 0 0 1  0
+                             0  0 1 0 0 1 0  0
+                             0  0 0 0 0 0 0  1
+
+                             0 1 0 1 1 0 0 0
+                                                                                                                       [2]
+             (ii)  Explain how you arrived at your answers for part (b)(i).
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[3]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17                               [Turn over
+
+===== p.12 =====
+12
+6    (a) The operating system (OS) contains code for performing various management tasks.
+       The appropriate code is run when the user performs various actions.
+       Draw a line to link each OS management task to the appropriate user action.
+        OS management task                          Action
+
+               Main memory                  The user moves the mouse on
+              management                      the desktop
+
+
+                  Input/Output                  The user closes the
+              management                    spreadsheet program
+
+
+                                          The user selects the Save             Secondary storage                                       command to save their              management                                                spreadsheet file
+
+
+           Human computer                The user selects the Print
+                      interface                  command to output their
+              management                    spreadsheet document
+                                                                                                                       [3]
+     (b) A user has the following issues with the use of his PC.
+         State the utility software which should provide a solution.
+             (i)  The hard disk stores a large number of video files. The computer frequently runs out of
+             storage space.
+                  Utility software solution  .................................................................................................[1]
+             (ii)  The user is unable to find an important document. He thinks it was deleted in error some
+           weeks ago. This must not happen again.
+                  Utility software solution  .................................................................................................[1]
+            (iii)  The operating system reports ‘Bad sector’ errors.
+                  Utility software solution  .................................................................................................[1]
+          (iv)  There have been some unexplained images and advertisements appearing on the
+             screen. The user suspects it is malware.
+                  Utility software solution  .................................................................................................[1]
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.13 =====
+13
+7   The design of a web-based application can require the use of client-side scripting.
+     (a)  Describe what is meant by client-side scripting.
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...............................................................................................................................................[2]
+     (b) A user requests a web page by keying the Uniform Resource Locator (URL) into the address
+         bar of their web browser.
+       The requested page contains a client-side script.
+        Describe the sequence of steps leading to the display of the web page on the computer
+         screen.
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...................................................................................................................................................
+               ...............................................................................................................................................[4]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17                               [Turn over
+
+===== p.14 =====
+14
+     (c) A web page used for data capture consists of:
+           •   two text boxes for the entry of:
+                •   a product code
+                •    the number of items to be purchased.
+           •   a button which is clicked when the user wants to submit this order.
+
+
+
+
+
+        Study the following web page.
+
+                      1  <html>
+                      2  <head>
+                      3  <title>Untitled Document</title>
+                      4  <script language="JavaScript">
+                      5
+                      6  function myButton_onmousedown()
+                      7  {
+                      8  var Message1 = "ERROR – Order refused";
+                      9  var Message2 = "Product code OK";
+                     10  var x = document.forms["form1"]["txtProductCode"].value;
+                     11      if (x == "")
+                     12      {
+                     13          alert(Message1)
+                     14      }
+                     15      else
+                     16      {
+                     17          alert(Message2)
+                     18      }
+                     19  }
+                     20  </script>
+                     21
+                     22  </head>
+                     23  <body>
+                     24  <form name = form1>
+                     25   <label>Product code: </label>
+                     26   <input type="text" name="txtProductCode" >
+                     27   <label>Number: </label>
+                     28   <input type="text" name="txtNumber" size = "5" >
+                     29   <p>
+                     30      <label>Submit order: </label>
+                     31      <input type="button" name="btnSubmit" Value = "Submit"
+                     32
+                     33      onMouseDown = "myButton_onmousedown()" >
+                     34   </p>
+                     35  </form>
+                     36
+                     37  </body>
+                     38  </html>
+
+
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.15 =====
+15
+             (i)  The developer has used three variables in the JavaScript code. State the identifiers used.
+           1  ..................................................................
+           2  ..................................................................
+           3  ..................................................................                                                  [2]
+             (ii)  The button has an event whose identifier is onMouseDown. When the submit button is
+               clicked, some code is executed.
+             State the line numbers that contain this code.
+           From line .............................. to line ..............................                                    [1]
+            (iii)  The JavaScript code uses a selection statement.
+             State the line number that contains the condition.
+             Line number: .................................................................                                     [1]
+          (iv)  Describe the purpose of the validation check that the code performs.
+                       ...........................................................................................................................................
+                       .......................................................................................................................................[1]
+          (v)  Name and describe two other types of validation check that could be appropriate for this
+             data capture form.
+              Validation check:  ...............................................................................................................
+              Description  ........................................................................................................................
+                       ...........................................................................................................................................
+              Validation check:  ...............................................................................................................
+              Description  ........................................................................................................................
+                       ...........................................................................................................................................
+                                                                                                                       [4]
+
+
+
+
+
+© UCLES 2017                                           9608/11/M/J/17
+
+===== p.16 =====
+16
+                            BLANK PAGE
+
+
+
+
+
+Permission to reproduce items where third-party owned material protected by copyright is included has been sought and cleared where possible. Every
+reasonable effort has been made by the publisher (UCLES) to trace copyright holders, but if any items requiring clearance have unwittingly been included, the
+publisher will be pleased to make amends at the earliest possible opportunity.
+
+To avoid the issue of disclosure of answer-related information to candidates, all copyright acknowledgements are reproduced online in the Cambridge International
+Examinations Copyright Acknowledgements Booklet. This is produced for each series of examinations and is freely available to download at www.cie.org.uk after
+the live examination series.
+
+Cambridge International Examinations is part of the Cambridge Assessment Group. Cambridge Assessment is the brand name of University of Cambridge Local
+Examinations Syndicate (UCLES), which is itself a department of the University of Cambridge.
+© UCLES 2017                                           9608/11/M/J/17

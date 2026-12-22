@@ -1,0 +1,442 @@
+Q2
+2
+1 Different types of data can be represented in a computer system.
+(a) Numeric is one type of data.
+(i) Convert the following denary number into Binary Coded Decimal (BCD).
+105
+___ [1]
+(ii) Convert the following two’s complement binary integer into denary.
+10111111
+___ [1]
+(iii) Convert the following hexadecimal number into denary.
+AB
+___ [1]
+Q3
+3
+(b) Character is another type of data.
+The following tables show part of the ASCII code character set.
+Character Denary value Character Denary value
+A 65 a 97
+B 66 b 98
+C 67 c 99
+D 68 d 100
+E 69 e 101
+(i) Describe how the computer uses ASCII codes to represent characters.
+___ [2]
+(ii) Convert the following string into ASCII codes.
+Bed
+___ [1]
+(iii) Give the denary ASCII code for the following character.
+H
+___ [1]
+Q4
+4
+2 One method of compressing a file is run-length encoding (RLE).
+(a) Describe, using an example, how a text file is compressed using RLE.
+___ [3]
+(b) Explain why run-length encoding will sometimes increase the size of a text file.
+___ [2]
+3 (a) Complete the following statements about CPU architecture by filling in the missing terms.
+The Von Neumann model for a computer system uses the ___ program
+concept.
+A program is a series of instructions that are saved in ___ .
+The processor ___ each instruction, ___ it and then
+___ it.
+The processor uses several ___ to store the data and instructions from
+the program because they can be accessed faster than main memory.
+[6]
+Q5
+5
+Q6
+6
+(b) The following table shows assembly language instructions for a processor that has one
+general purpose register, the Accumulator (ACC).
+Instruction
+Explanation
+Op code Operand
+Direct addressing. Load the contents of the location at the given address to
+LDD <address> ACC.
+LDM #n Immediate addressing. Load the denary number n to ACC.
+Indirect addressing. The address to be used is at the given address. Load the
+LDI <address> contents of this second address to ACC.
+STO <address> Store contents of ACC at the given address.
+ADD <address> Add the contents of the given address to ACC.
+CMP <address> Compare the contents of ACC with the contents of <address>.
+OUT Output to screen the character whose ASCII value is stored in ACC.
+INC <register> Add 1 to the contents of the register (ACC or IX).
+JPE <address> Following a compare instruction, jump to <address> if the compare was True.
+Following a compare instruction, jump to <address> if the compare was
+JPN <address> False.
+END Return control to the operating system.
+(i) The current contents of the
+main memory are:
+Address Instruction ASCII code table (Selected codes only)
+50 LDD 80 ASCII Code Character
+51 ADD 80 38 &
+52 STO 80 39 ‘
+53 LDD 82 40 (
+54 INC ACC 41 )
+55 STO 82 42 *
+56 CMP 81
+57 JPN 50
+58 LDD 80
+59 OUT
+60 END
+…
+80 10
+81 2
+82 0
+Q7
+7
+Trace the program currently in memory using the following trace table.
+The first instruction has been completed for you.
+Memory address Instruction ACC Output
+address 80 81 82
+10 2 0
+50 10
+[5]
+Q8
+8
+(ii) Assembly language instructions can be put into groups.
+Tick (✓) one box in each column to identify the appropriate instruction group for each of
+the three assembly language instructions.
+Assembly language instruction
+Instruction group
+STO 80 JPN 50 INC ACC
+Input and output of data
+Data movement
+Arithmetic operations
+Unconditional and conditional jump instructions
+Compare instructions
+[3]
+4 (a) Complete the truth table for the logic expression:
+X = ((A NOR B) AND (C XOR A)) OR B
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+(b) Describe the difference between the operation of an AND gate and a NAND gate.
+___ [2]
+Q9
+9
+5 A teacher uses a relational database, RESULTS, to store data about her students and their test
+results.
+(a) Describe the benefits to the teacher of using a relational database instead of a file-based
+approach.
+___ [4]
+(b) The teacher sets up the RESULTS database using a Database Management System (DBMS).
+(i) Explain the ways in which the developer interface of a DBMS will help the teacher set up
+the database.
+___ [2]
+(ii) The DBMS creates a data dictionary for the RESULTS database.
+Identify three items that will be included in the data dictionary.
+1 ___
+2 ___
+3 ___
+[3]
+Q10
+10
+(c) The RESULTS database has the following structure:
+STUDENT(StudentID, FirstName, LastName, Class, TargetGrade)
+TEST(TestID, Topic, MaxMarks)
+STUDENT_TEST(StudentID, TestID, Mark)
+(i) Complete the following table by giving one example of each database term from the
+database RESULTS. Give both the field name and the corresponding table name.
+Database term Field name Table name
+Primary key
+Foreign key
+Attribute
+[3]
+(ii) Tick (✓) one box to identify whether the database RESULTS is in 1NF, 2NF or 3NF.
+Justify your choice.
+1NF 2NF 3NF
+Justification: ___
+___ [3]
+(iii) Complete the Data Manipulation Language (DML) script to display the Student ID, mark
+and maximum marks for all tests with the topic of ‘Programming’.
+SELECT StudentID, Mark, ___
+FROM STUDENT_TEST, ___
+___ Topic = "Programming"
+AND ___ = ___ ;
+[5]
+Q11
+11
+(iv) The teacher wants to implement validation to make sure that all data entered into the
+database RESULTS are reasonable.
+Name three different methods of data validation that can be used in the RESULTS
+database. Describe how each method will limit the data that can be entered in this
+database.
+Method 1 ___
+Description ___
+Method 2 ___
+Description ___
+Method 3 ___
+Description ___
+[6]
+(d) The teacher stores the database on the desktop computer in her classroom.
+(i) Explain why it is important to keep the database secure.
+___ [2]
+(ii) Explain the ways in which the teacher can use data backup and disk mirroring to limit the
+amount of data lost in the event of hardware failure.
+Data backup
+Disk mirroring
+[4]
+Q12
+12
+6 Malika has started a new job as a trainee software engineer.
+(a) Malika’s manager has asked her to work with a senior software engineer for the first week.
+Explain the ways in which Malika’s manager has acted ethically.
+___ [2]
+(b) Malika researched the company and the programming languages used by the company
+before she started the job.
+Explain the ways in which Malika has acted ethically.
+___ [2]
+(c) Malika thinks that her colleagues do not like her, so she asks her manager for help.
+Describe the actions the manager could take to support Malika in an ethical way.
+___ [2]
+Q13
+13
+7 A web server has a public IPv4 address.
+(a) Draw lines to link each characteristic to its appropriate IP address.
+Characteristic IP address
+Can use hexadecimal notation
+Each group of digits is a number
+between 0 and 65535
+IPv4
+Consists of four groups of digits
+IPv6
+Uses double colons (::)
+The total length of the address is 32 bits
+[2]
+(b) IP addresses can be static or dynamic.
+Explain the reasons for the web server using a static instead of a dynamic IP address.
+___ [3]
+Q14
+14
+Q15
+15
+Q16
+16
+M3
+1(a)(i) 0001 0000 0101 1
+1(a)(ii) – 65 1
+1(a)(iii) 171 1
+1(b)(i) 1 mark per bullet point to max 2 2
+• Each character has a unique character code
+• The binary value for each character in the string is stored in sequence
+• ASCII codes may be 7 or 8 bits long
+1(b)(ii) 66 101 100 1
+1(b)(iii) 72 1
+2(a) 1 mark per bullet point to max 2 for description 3
+• Instead of storing each repeated sequence of characters individually
+• … the character is stored and the number of consecutive occurrences
+1 mark for using relevant example
+e.g.
+• instead of storing aaaa , store a4
+2(b) 1 mark per bullet point to max 2 2
+• Repeated sequences of characters rarely occur in text files // Most
+characters are used only once in any sequence
+• The character code and the fact that it is stored once will both be stored,
+which will use as much if not more space
+M4
+3(a) 1 mark for each correct term 6
+Stored
+Memory
+Fetches
+Decodes
+Executes
+Registers
+The Von Neumann model uses the stored program concept.
+The program is a series of instructions that are saved in memory.
+The processor fetches each instruction, decodes it and then executes it.
+The processor uses several registers to store the data and instructions from
+the program because they can be accessed faster than main memory.
+M5
+3(b)(i) 1 mark for each set of shaded rows 5
+Memory address Instruction
+ACC Output
+address 80 81 82
+10 2 0
+50 10
+51 20
+52 20
+53 0
+54 1
+55 1
+56
+57
+50 20
+51 40
+52 40
+53 1
+54 2
+55 2
+56
+57
+58 40
+59 (
+60
+M6
+3(b)(ii) 1 mark for each correct column. 3
+Assembly language instruction
+Instruction Group
+STO 80 JPN 50 INC ACC
+Input and output of data
+Data movement 
+Arithmetic operations 
+Unconditional and conditional jump
+
+instructions
+Compare instructions
+4(a) 1 mark for each pair of answers 4
+A B C Working space X
+0 0 0 0
+0 0 1 1
+0 1 0 1
+0 1 1 1
+1 0 0 0
+1 0 1 0
+1 1 0 1
+1 1 1 1
+4(b) 1 mark per bullet point to max 2 2
+• AND is 1 only if both inputs are 1
+• NAND is 0 only if both inputs are 1 // NAND is 1 whenever both inputs
+are not 1
+M7
+5(a) 1 mark per bullet point to max 4 4
+Max 3 if all generic, descriptions not related to benefits to the teacher.
+Max 3 for a list with no expansions
+• Linked tables can be set up
+• … the teacher can set up tables for her students and their results and link
+them by common attributes
+• Reduced data redundancy
+• … the teacher usually only needs to enter data once
+• Improved data integrity
+• … e.g. if they are searching for a student’s marks then all results for the
+student should be returned
+• Program-data dependence is overcome
+• … e.g. the teacher can add the results for additional tests without
+affecting the data already stored
+• Privacy is improved
+• … e.g. the teacher can prevent student access to the data (using views
+etc.)
+• Referential integrity can be enforced // Unwanted or accidental deletion of
+linked data is prevented
+• … e.g. A teacher cannot enter a mark for a student that does not exist //
+the teacher cannot accidently delete a student’s record while there are
+test results for that student
+• More complex searches and queries can be executed
+• … e.g. the teacher can set up a query to only return the test results for
+students who achieve below a certain mark
+5(b)(i) 1 mark per bullet point to max 2 2
+The teacher can ...
+• Set up forms for the input of student data
+• Add objects to a form to make data input easier, e.g. drop-down boxes
+• Design a report for the output of student marks
+• Add a menu to select options for different actions
+5(b)(ii) 1 mark for each correct item to max 3 3
+For example:
+• Table / entity names
+• Field / attribute names
+• Data types
+• Validation
+• Primary Keys
+M8
+5(c)(i) 1 mark for each correct example 3
+Database term Field name Table name
+StudentID // TestID STUDENT // TEST //
+Primary key // StudentID and STUDENT_TEST
+TestID
+Foreign key StudentID // TestID STUDENT_TEST
+Attribute Any field from that table Any table
+5(c)(ii) 1 mark for tick in correct box 3
+• It is in 3NF
+1 mark per bullet point to max 2 for justification:
+• (It is in 1NF), there are no repeating groups of attributes // all attributes
+are atomic
+• (It is in 2NF), there are no partial dependencies
+• All fields are fully dependant on the PK // No transitive dependencies
+5(c)(iii) 1 mark for each correct answer 5
+SELECT StudentID, Mark, MaxMarks / TEST.MaxMarks
+FROM STUDENT_TEST, TEST
+WHERE / WHERE Test.Topic = "Programming"
+AND TEST.TestID = STUDENT_TEST.TestID ;
+M9
+5(c)(iv) 1 mark for correct name and 1 mark for corresponding description applied to 6
+RESULTS database. Max 2 per rule to max 3 rules
+The descriptions are examples only, there are many correct answers
+• Length check
+• Limit the target grade to 1 character
+• Range check
+• The mark for each test must be between 0 and MaxMarks
+• Existence check
+• The test topic must be in a pre-existing list
+• Presence check
+• A mark must be entered / not null
+• Format check
+• The data for a class must be one digit followed by one letter, e.g.3A
+• Type check
+• The maximum marks for a test must be an integer
+5(d)(i) 1 mark per bullet point to max 2 2
+• Stop unauthorised access // limit access to personal data about students
+• Prevent loss of data // avoid students’ test mark being deleted.
+• Prevent unauthorised changes to data // prevent students changing
+grades
+5(d)(ii) 1 mark per bullet point to max 3 for each, max 4 in total 4
+Backup
+• A copy of the RESULTS database is made
+• ... at regular intervals // Sensible frequency of backups, e.g. daily, weekly
+etc.
+• ... and stored in a different location
+• So, in the event of data loss, (most of) the original data may be
+recovered.
+Disk mirroring
+• Data is written to different disks simultaneously
+• So, in the event of hardware failure, a second identical copy is
+immediately available.
+M10
+6(a) 1 mark per bullet point to max 2 2
+For example:
+• The manager is supporting her professional development
+• The manager is working in the best interest of his/her colleague (Malika)
+• This will ensure she is introduced to all aspects of the job
+• The manager is offering appropriate support
+6(b) 1 mark per bullet point to max 2 2
+For example:
+• She is acting in her own best interest
+• … by taking responsibility for her own professional development
+• She is acting in the best interests of her colleagues
+• … by ensuring she is up-to-date and does not need further training
+6(c) 1 mark per bullet point to max 2 2
+For example:
+• Discuss the problems with her
+• Discuss the concerns with her colleagues
+• Assign her a mentor who can reassure her
+• Team building exercises
+7(a) 1 mark for correct lines from IPv4, 1 mark for correct lines from IPv6 2
+Characteristic IP address
+Can use hexadecimal
+notation
+Each group of digits is a
+number between 0 and
+65535 IPv4
+Consists of four groups of
+digits
+IPv6
+Uses double colons (::)
+The total length of the
+address is 32 bits
+M11
+7(b) 1 mark per bullet point to max 3 3
+• Static IP does not change whereas a dynamic IP address does change
+• … the DNS does not need updating
+• … which might be delayed causing ‘address not found’ errors
+• The webserver may be accessed directly using just the IP address // the
+IP address is still held in cache memory

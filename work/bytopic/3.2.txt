@@ -1,0 +1,120 @@
+374 s21-11 8 [3] 判断 从五种逻辑门中逐行选出仅在两输入均为 1、相异、均为 0 时输出 1 的门
+1 mark per correct row Statement AND NAND NOR XOR OR The output is 1 only when  both inputs are 1 The output is 1 only when  both inputs are different The output is 1 only when  both inputs are 0
+375 s21-12 3(a) [4] 画图 画出 S = (A AND B AND C) OR (B XOR C) 的逻辑电路
+1 mark for each correct gate, with correct inputs
+376 s21-12 3(b) [2] 真值表 按 ABC 从 000 到 111 补全 S = (A AND B AND C) OR (B XOR C) 的真值表
+1 mark for each half (shaded) A B C Working space S 0 0 0 0 0 0 1 1 0 1 0 1 0 1 1 0 1 0 0 0 1 0 1 1 1 1 0 1 1 1 1 1
+377 w21-11 3(a) [3] 表达式 按图写出 A、B、C 三输入电路的输出 X，注意 B 的分支
+1 mark per bullet point • A AND B … • … XOR C … • … OR NOT B ((A AND B) XOR C) OR NOT B
+378 w21-11 3(b) [2] 真值表 按图补全 ABC 由 000 至 111 时的 X 列
+1 mark for each set of 4 rows (shaded) A B C Working space X 0 0 0 1 0 0 1 1 0 1 0 0 0 1 1 1 1 0 0 1 1 0 1 1 1 1 0 1 1 1 1 0
+379 w21-11 3(c) [3] 画图 指出一个图中未用的双输入逻辑门，画符号并填写真值表
+1 mark for gate, 1 mark for matching symbol, 1 mark for matching truth table NOR A B OUTPUT 0 0 1 0 1 0 1 0 0 1 1 0 NAND A B OUTPUT 0 0 1 0 1 1 1 0 1 1 1 0
+380 w21-12 2(a) [2] 真值表 读两个双输入门的符号，按 AB 从 00 到 11 补齐两张真值表
+1 mark for each completely correct truth table NOR A B Output 0 0 1 0 1 0 1 0 0 1 1 0 NAND A B Output 0 0 1 0 1 1 1 0 1 1 1 0
+381 w21-12 2(b) [2] 画图 根据 X = NOT(NOT(A AND B) AND C) 画三输入电路
+1 mark for each correct bullet point • NOT (A AND B) // A NAND B • NOT the result AND C // the result NAND C OR Answer
+382 s22-11 2(c)(i) [4] 填表 为 AND、NAND、XOR、NOR 各写一组能使输出为 1 的双输入值
+1 mark for each correct row. Gate Input 1 Input 2 AND 1 1 0 0 NAND 0 1 1 0 0 1 XOR 1 0 NOR 0 0
+383 s22-11 2(c)(ii) [3] 表达式 读 A、B、C 三输入电路图，写出 B 分接两路时的输出 X 表达式
+1 mark per bullet point  A NAND B  B XOR C  OR (A NAND B) OR (B XOR C)
+384 s22-12 7 [2] 真值表 按 ABC 从 000 到 111 填写 X = (A XOR B) AND NOT C 的真值表
+1 mark for first 4 rows, 1 mark for second 4 rows (shaded) A B C Working space X 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 1 0 Answer M
+385 s22-13 7(a) [3] 表达式 根据 B 分接两路、C 先取反的三输入电路图写出输出 X 表达式
+1 mark for each section  A AND B  NOT C AND B // B AND NOT C  XOR (with remainder correct and bracketed and nothing extra) X = (A AND B) XOR (NOT C AND B)
+386 s22-13 7(b) [2] 真值表 按 ABC 从 000 到 111 填写 X = (A NAND B) OR (A AND NOT C) 的真值表
+1 mark for first 4 rows, 1 mark for second 4 rows (shaded) A B C Working space X 0 0 0 1 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 1 1 0 1 1 1 1 0 1 1 1 1 0 Answer M
+387 w22-11 3(a) [2] 画图 画出 X = NOT ((NOT A AND NOT B) OR (NOT B AND NOT C)) 的逻辑电路
+1 mark for each bullet point: • NOT A AND NOT B and NOT B AND NOT C // A NOR B and B NOR C • final OR and NOT gates (with correct inputs) // NOR gate (with correct inputs)
+388 w22-11 3(b) [2] 真值表 按 ABC 从 000 到 111 补全 NOT ((NOT A AND NOT B) OR (NOT B AND NOT C)) 的真值表
+1 mark for each set of rows as highlighted: A B C X 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1 0 1 1 1 1 0 1 1 1 1 1 Answer
+389 w22-12 3(a) [3] 画图 画温室自动开窗电路，要求温度过高且风速可接受，同时未检测到雨或手动控制关闭
+1 mark for T AND NOT W 1 mark for NOT R OR NOT M 1 mark for final AND X
+390 w22-12 3(b) [2] 真值表 按 ABC 从 000 到 111 补全 X = NOT (A OR B OR C) AND (B NOR C) 的真值表
+1 mark for each set of rows as highlighted: A B C X 0 0 0 1 0 0 1 0 0 1 0 0 0 1 1 0 1 0 0 0 1 0 1 0 1 1 0 0 1 1 1 0
+391 w22-13 5(a) [3] 画图 把 X = NOT (NOT (A AND B) OR NOT (B AND C)) 画成电路
+1 mark for each bullet point: • NOT (A AND B) • NOT (B AND C) • NOT(NOT(A AND B) OR NOT(B AND C))
+392 w22-13 5(b) [2] 真值表 补 Y = (NOT P AND Q) OR (Q AND NOT R) 的真值表
+1 mark for each set of highlighted rows. P Q R Y 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1 1 1 0 0 0 1 0 1 0 1 1 0 1 1 1 1 0
+393 s23-11 5(a) [2] 画图 画出 T = (NOT A OR B) XOR (C NAND D)
+1 mark for 2 gates 2 marks for all 4 gates
+394 s23-11 5(b) [2] 定义 描述 NAND、NOR 两种门的功能
+1 mark each NAND 0 is only output when both inputs are 1 // 1 is only output when none, or (either) one of the inputs is 1 NOR 1 is only output when both inputs are 0 // 0 is only output when (either) one or both inputs are 1
+395 s23-12 6(a) [2] 画图 画出 Z = (R XOR S) AND (NOT T NOR P)
+1 mark for correct XOR and AND gates, with correct inputs 1 mark for correct NOT and NOR gates with correct inputs
+396 s23-12 6(b) [2] 真值表 补 Z = (NOT P OR Q) XOR (R NOR Q) 的输出
+1 mark for first 4 rows 1 mark for last 4 rows P Q R Working space Z 0 0 0 0 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 1 1 0 1 0 1 1 0 1 1 1 1 1
+397 s23-13 1(a) [1] 表达式 从输出为 11001100 的三输入真值表写表达式
+NOT B
+398 s23-13 1(b) [2] 真值表 读图，A 与 B 进 AND，C 取反，两路再进 XOR
+1 mark for first 4 rows correct; 1 mark for second 4 rows correct A B C X 0 0 0 1 0 0 1 0 0 1 0 1 0 1 1 0 1 0 0 1 1 0 1 0 1 1 0 0 1 1 1 1 Answer M
+399 w23-11 4(a) [2] 真值表 求 NOT (A NAND B) XOR (NOT B AND (B NOR C)) 的输出
+1 mark for each set of 4 rows (shaded) A B C X 0 0 0 1 0 0 1 0 0 1 0 0 0 1 1 0 1 0 0 1 1 0 1 0 1 1 0 1 1 1 1 1
+400 w23-11 4(b) [2] 画图 画 X = (A AND NOT (B OR C)) AND (B NOR C)
+1 mark for both AND gates 1 mark for NOT gate and OR gate and NOR gate Answer
+401 w23-12 4(a) [3] 表达式 从逻辑电路写 Boolean expression
+1 mark for each bullet point • A NAND B • NOT(B XOR C) • Final NAND X = A NAND B NAND (NOT(B XOR C))
+402 w23-12 4(b) [2] 真值表 填写 X = A XOR (B AND (A NAND B) AND NOT C)
+1 mark for each set of rows (shaded) A B C X 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1 0 1 0 0 1 1 0 1 1 1 1 0 1 1 1 1 1
+403 w23-13 4(a) [2] 真值表 求 ((P AND Q) XOR ((NOT Q) OR R)) AND NOT P 的输出
+1 mark for each set of highlighted rows P Q R Y 0 0 0 1 0 0 1 1 0 1 0 0 0 1 1 1 1 0 0 0 1 0 1 0 1 1 0 0 1 1 1 0
+404 w23-13 4(b) [2] 画图 画同一 P、Q、R 表达式的门电路
+1 mark for P AND Q and NOT Q OR R 1 mark for NOT gate and AND gate and XOR gate
+405 s24-11 1(a) [1] 判断 在给定四式中找输出仅 000、110 为 1 的表达式
+1 mark for: (A XOR B) NOR C
+406 s24-11 1(b) [2] 画图 画 X = NOT (NOT A AND (NOT B XOR C))
+1 mark for NOT B XOR C 1 mark for NOT A and final AND plus NOT
+407 s24-12 1(a) [4] 定义 描述 NAND、NOR、XOR、OR 的操作
+1 mark for each correct answer: NAND  The output is 0 when both inputs are 1, otherwise the output is 1 NOR  The output is 1 when both inputs are 0, otherwise the output is 0 XOR  The output is 1 when one of the inputs is 1 and the other input is 0, otherwise the output is 0 OR  The output is 0 when both inputs are 0, otherwise the output is 1
+408 s24-12 1(b) [2] 画图 画 X = NOT ((A AND B) OR (C AND D))
+1 mark for both AND gates with correct inputs 1 mark for correct OR and NOT gates with correct inputs and no superfluous gates:
+409 s24-13 6 [3] 配对 将三张三输入真值表连到右侧表达式
+1 mark for each correct line:
+410 w24-11 5(b) [2] 表达式 根据设防 E、低亮度 A、前门 B、人员 C、后门 D 写灯光和报警表达式
+1 mark for each correct expression X = E AND A AND C Y = E AND (B OR C OR D)
+411 w24-12 1(a) [2] 真值表 填写 (A XOR B) NAND (A AND (B XOR C)) 的真值表
+1 mark for each shaded part. A B C X 0 0 0 1 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 1 1 0 1 0 1 1 0 1 1 1 1 1
+412 w24-12 1(b) [2] 画图 画 W = P NAND ((Q OR NOT R) XOR (P XOR Q))
+1 mark for (P XOR Q) and (Q OR NOT R) 1 mark for second XOR gate and final NAND gate with appropriate inputs Answer
+413 w24-13 1(a) [1] 定义 描述双输入 XOR
+1 mark for: Output is only 1 if one input is 1 and the other is 0 // Output is only 1 if both inputs are different // Output is only 0 if both inputs are the same
+414 w24-13 1(b) [2] 表达式 按图写出三输入逻辑表达式，保留门的结构
+1 mark each: • ((A NOR B) AND (A OR B)) • NAND (B AND C) X = ((A NOR B) AND (A OR B)) NAND (B AND C)
+415 w24-13 1(c) [2] 画图 画 ((NOT A AND (B AND C)) OR (B NAND C)) AND NOT A
+1 mark for NOT gate, 2 correct AND gates and the NAND gate 1 mark for OR gate and the final AND gate Answer
+416 s25-11 1(a) [2] 表达式 按四输入 P、Q、R、S 的双输出电路分别写 X 和 Y 的逻辑表达式
+1 mark each: X = Q AND (NOT P OR R) Y = S XOR (Q NOR R)
+417 s25-11 1(b) [2] 真值表 由 A、B 的 XOR 取反与 B、C 的 AND 再经 OR 的电路填写 X 列
+1 mark for first 4 rows, 1 mark for second 4 rows A B C Working space X 0 0 0 1 0 0 1 1 0 1 0 0 0 1 1 1 1 0 0 0 1 0 1 0 1 1 0 1 1 1 1 1
+418 s25-12 4(a) [2] 表达式 按输入 R、S、T、U 的双输出电路分别写 X 和 Y 的逻辑表达式
+1 mark each: • X = (R NOR S) XOR T • Y = (T AND U) OR U
+419 s25-12 4(b) [2] 真值表 补全 X = NOT (A AND (B XOR C)) 的真值表
+1 mark for first four rows, 1 mark for second four rows A B C Working space X 0 0 0 1 0 0 1 1 0 1 0 1 0 1 1 1 1 0 0 1 1 0 1 0 1 1 0 0 1 1 1 1
+420 s25-13 4(a) [2] 表达式 按四输入电路写出 X、Y 两个表达式
+1 mark for each correct statement X = B NOR (A NOR C) Y = (B AND C) XOR NOT D
+421 s25-13 4(b) [2] 真值表 求 (A OR B) XOR (B OR C) XOR (NOT A NAND C) 的输出
+1 mark for 1st 4 rows 1 mark for 2nd 4 rows A B C Working space X 0 0 0 1 0 0 1 1 0 1 0 1 0 1 1 0 1 0 0 0 1 0 1 1 1 1 0 1 1 1 1 1
+422 w25-11 3(a) [2] 画图 画 NOT ((A NAND B) XOR (NOT A OR NOT C))
+One mark per bullet point, max 2 marks • (A NAND B) and (NOT A OR NOT C) • XOR and NOT
+423 w25-11 3(b) [2] 表达式 由只在 RST = 001、110 时为 1 的真值表求 Q
+1 mark per bullet point, max 2 marks • One correct term: (R AND S AND NOT T) // (NOT R AND NOT S AND T) • Second correct term plus the OR in correct place Answer: Q = (R AND S AND NOT T) OR (NOT R AND NOT S AND T)
+424 w25-12 9(a) [2] 表达式 据图写逻辑式，题目明确禁止化简
+1 mark per bullet point, max 2 marks • NOT (A XOR B) • NAND ((B AND C) OR A) X = (NOT (A XOR B)) NAND ((B AND C) OR A) // X = ((B AND C) OR A) NAND (NOT (A XOR B))
+425 w25-12 9(b) [2] 改错 找 NOT ((A NAND B) XOR (NOT A OR NOT C)) 真值表中的三行错误
+1 mark for 1 or 2 row numbers correct, 2 marks all three correct Row 2 Row 4 Row 7 Answer
+426 w25-13 3(a) [2] 真值表 补 (A NOR B) NAND (C XOR B) 的 X 列
+1 mark per shaded area, max 2 marks A B C X 0 0 0 1 0 0 1 0 0 1 0 1 0 1 1 1 1 0 0 1 1 0 1 1 1 1 0 1 1 1 1 1
+427 w25-13 3(b) [2] 画图 画 NOT (((A AND B) OR C) AND (C NOR D))
+1 mark per bullet point, max 2 marks • A AND B OR C • C NOR D and final two gates Answer
+428 s26-11 6(a) [2] 表达式 按 B、C、D、E 电路图写 Y 和 Z
+1 mark for each correct answer Y = NOT (B OR NOT C) Z = E NOR (NOT C XOR D) GUIDE Accept any recognized notation Accept Y = B NOR NOT C
+429 s26-11 6(b) [2] 真值表 自己画并填双输入 NAND 真值表
+1 mark for drawing a truth table with correct inputs 1 mark for the correct outputs in the NAND column Input 1 Input 2 NAND 0 0 1 0 1 1 1 0 1 1 1 0 GUIDE Ignore extra columns for working
+430 s26-12 8(a) [2] 真值表 按三输入电路填写输出 A 和 B 两列
+1 mark for A column and 1 mark for B column X Y Z Working space A B 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 1 0 1 1 0 0 0 0 1 0 1 0 1 1 1 0 1 0 1 1 1 1 0
+431 s26-12 8(b) [1] 表达式 由三输入真值表写出 P 的逻辑式
+1 mark for a correct answer • NOT (A XOR B) • NOT A XOR B // NOT B XOR A • NOT (A OR B) OR (A AND B) // (NOT A AND NOT B) OR (A AND B) • (NOT A AND NOT B AND NOT C) OR (NOT A AND NOT B AND C) OR (A AND B AND NOT C) OR (A AND B AND C) • A AND B OR (A NOR B) GUIDE Accept any correct Boolean notation For example: 𝐴̄. 𝐵̄. 𝐶̄ + 𝐴̄. 𝐵̄. 𝐶+ 𝐴. 𝐵. 𝐶̄ + 𝐴. 𝐵. 𝐶 Or A’B’C’ + A’B’C + ABC’ + ABC
+432 s26-13 2(a) [2] 真值表 按给出的三输入电路填写两列输出
+1 mark for each correct column X Y Z Working space A B 0 0 0 1 1 0 0 1 0 0 0 1 0 1 0 0 1 1 1 1 1 0 0 1 1 1 0 1 1 0 1 1 0 1 0 1 1 1 1 1
+433 s26-13 2(b) [1] 判断 写出该电路中没用到的两种逻辑门
+1 mark for two correct NAND and OR GUIDE Both are needed.

@@ -1,0 +1,8 @@
+276 s21-11 4(d) [3] 解释 解释通过 webmail 网站发邮件时用到了 Internet、WWW 还是两者
+1 mark for identifying that she is using both. 1 mark per bullet point for justification • using internet because sending data on the infrastructure • using WWW because accessing a website (that is stored on a web server operated by the webmail) that is part of the WWW
+277 s24-12 3(c)(ii) [2] 描述 说明 PSTN 在互联网传输中的作用
+1 mark each to max 2:  The PSTN consists of many different types of communication lines  … therefore the digital data may need to be converted into a different form/analogue signal  Data is transmitted in both directions at the same time // duplex data transmission  Using a PSTN the communication passes through different switching centres/ISPs
+278 s25-11 2(c) [2] 填表 说明经互联网开视频会议时 modems 与 dedicated lines 的用途
+1 mark each modems: • Converts digital data into analogue for transmission down phone lines // Converts analogue data into digital after transmission down phone lines dedicated lines: • Used to provide a direct / private connection which therefore provides faster transmission
+279 s25-12 6(b) [4] 解释 解释司机用智能手机接入公司 WAN 时蜂窝网络怎样传送数据
+1 mark each to max 4 e.g. • Land is split into cells designed for maximum line of sight • Each cell has a tower with an antenna which receives and transmits data • Data is transmitted between the tower and the phone • Data transmission is wireless using low power radio signals/frequencies • Multiple devices can communicate simultaneously with the same tower

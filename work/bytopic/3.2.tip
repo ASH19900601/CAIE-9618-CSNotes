@@ -1,0 +1,60 @@
+374 s21-11 8 [3] 判断 从五种逻辑门中逐行选出仅在两输入均为 1、相异、均为 0 时输出 1 的门 | 每行 1 分，依次 AND、XOR、NOR。
+375 s21-12 3(a) [4] 画图 画出 S = (A AND B AND C) OR (B XOR C) 的逻辑电路 | 门及其输入均正确各 1 分。A、B 先接 AND，结果与 C 再接 AND。B、C 分支接 XOR，两个分支的输出接 OR 得 S。
+376 s21-12 3(b) [2] 真值表 按 ABC 从 000 到 111 补全 S = (A AND B AND C) OR (B XOR C) 的真值表 | 按阴影分两组，S 前四行 0110 全对得 1 分，后四行 0111 全对得 1 分。
+377 w21-11 3(a) [3] 表达式 按图写出 A、B、C 三输入电路的输出 X，注意 B 的分支 | X = ((A AND B) XOR C) OR NOT B。A AND B、接 XOR C、接 OR NOT B 各 1 分。
+378 w21-11 3(b) [2] 真值表 按图补全 ABC 由 000 至 111 时的 X 列 | 前四行 1101 全对 1 分，后四行 1110 全对 1 分。
+379 w21-11 3(c) [3] 画图 指出一个图中未用的双输入逻辑门，画符号并填写真值表 | 门名、匹配的符号、匹配的真值表各 1 分。NOR 为 OR 输出端加圆圈，输出 1000。NAND 为 AND 输出端加圆圈，输出 1110。
+380 w21-12 2(a) [2] 真值表 读两个双输入门的符号，按 AB 从 00 到 11 补齐两张真值表 | 每张表全对得 1 分。上图 NOR 输出 1000，下图 NAND 输出 1110。
+381 w21-12 2(b) [2] 画图 根据 X = NOT(NOT(A AND B) AND C) 画三输入电路 | A 与 B 接 NAND 1 分，其输出与 C 再接 NAND 1 分。每级也可用 AND 后接 NOT。
+382 s22-11 2(c)(i) [4] 填表 为 AND、NAND、XOR、NOR 各写一组能使输出为 1 的双输入值 | 每行 1 分。AND 取 11，NAND 可取 00、01 或 10，XOR 可取 01 或 10，NOR 取 00。
+383 s22-11 2(c)(ii) [3] 表达式 读 A、B、C 三输入电路图，写出 B 分接两路时的输出 X 表达式 | X = (A NAND B) OR (B XOR C)。两支路各 1 分，最终 OR 另 1 分。
+384 s22-12 7 [2] 真值表 按 ABC 从 000 到 111 填写 X = (A XOR B) AND NOT C 的真值表 | 前四行 0010、后四行阴影区 1000，两组各全对得 1 分。
+385 s22-13 7(a) [3] 表达式 根据 B 分接两路、C 先取反的三输入电路图写出输出 X 表达式 | X = (A AND B) XOR (NOT C AND B)。两支路各 1 分，第二路可交换次序。XOR 的 1 分须其余部分正确、括号齐全且无多余内容。
+386 s22-13 7(b) [2] 真值表 按 ABC 从 000 到 111 填写 X = (A NAND B) OR (A AND NOT C) 的真值表 | 前四行 1111、后四行阴影区 1110，两组各全对得 1 分。
+387 w22-11 3(a) [2] 画图 画出 X = NOT ((NOT A AND NOT B) OR (NOT B AND NOT C)) 的逻辑电路 | 两条 AND 支路均正确 1 分，可用 A NOR B 和 B NOR C。两个输出正确接 OR 再接 NOT 或直接接 NOR 另 1 分。
+388 w22-11 3(b) [2] 真值表 按 ABC 从 000 到 111 补全 NOT ((NOT A AND NOT B) OR (NOT B AND NOT C)) 的真值表 | 前四行 X 为 0011，后四行为 0111，每组全对 1 分。
+389 w22-12 3(a) [3] 画图 画温室自动开窗电路，要求温度过高且风速可接受，同时未检测到雨或手动控制关闭 | T AND NOT W、NOT R OR NOT M、两支路的输出接最后的 AND 门，各 1 分。
+390 w22-12 3(b) [2] 真值表 按 ABC 从 000 到 111 补全 X = NOT (A OR B OR C) AND (B NOR C) 的真值表 | 前四行 X 为 1000，后四行为 0000，每组全对 1 分。
+391 w22-13 5(a) [3] 画图 把 X = NOT (NOT (A AND B) OR NOT (B AND C)) 画成电路 | 两条 AND 后取反的支路各 1 分，合并到 OR 再取反 1 分。
+392 w22-13 5(b) [2] 真值表 补 Y = (NOT P AND Q) OR (Q AND NOT R) 的真值表 | 按 PQR 从 000 至 111，0011 和 0010 两组各 1 分。
+393 s23-11 5(a) [2] 画图 画出 T = (NOT A OR B) XOR (C NAND D) | 完成 2 个门得 1 分，4 个门全对 2 分。A 取反后与 B 进 OR，另一支为 NAND。
+394 s23-11 5(b) [2] 定义 描述 NAND、NOR 两种门的功能 | NAND 仅在双 1 时输出 0，NOR 仅在双 0 时输出 1，各 1 分。
+395 s23-12 6(a) [2] 画图 画出 Z = (R XOR S) AND (NOT T NOR P) | XOR 和 AND 连同正确输入合计 1 分，NOT 和 NOR 连同正确输入合计 1 分。
+396 s23-12 6(b) [2] 真值表 补 Z = (NOT P OR Q) XOR (R NOR Q) 的输出 | PQR 顺序 000–111，0111、1011 每组各 1 分。
+397 s23-13 1(a) [1] 表达式 从输出为 11001100 的三输入真值表写表达式 | X = NOT B。比较各行可见 A、C 的变化不影响输出。
+398 s23-13 1(b) [2] 真值表 读图，A 与 B 进 AND，C 取反，两路再进 XOR | ABC 从 000 到 111，1010 与 1001 各全对 1 分。
+399 w23-11 4(a) [2] 真值表 求 NOT (A NAND B) XOR (NOT B AND (B NOR C)) 的输出 | ABC 为 000–111，1000 和 1011 两组各 1 分。
+400 w23-11 4(b) [2] 画图 画 X = (A AND NOT (B OR C)) AND (B NOR C) | 两个 AND 都正确计 1 分，NOT、OR、NOR 合计 1 分。按给定结构画。
+401 w23-12 4(a) [3] 表达式 从逻辑电路写 Boolean expression | X = (A NAND B) NAND (NOT (B XOR C))。上、下支路和末级 NAND 各 1 分。
+402 w23-12 4(b) [2] 真值表 填写 X = A XOR (B AND (A NAND B) AND NOT C) | ABC 从 000 到 111，0010、1111 两组各 1 分。
+403 w23-13 4(a) [2] 真值表 求 ((P AND Q) XOR ((NOT Q) OR R)) AND NOT P 的输出 | PQR 依序 000–111，1101、0000 两组各 1 分。
+404 w23-13 4(b) [2] 画图 画同一 P、Q、R 表达式的门电路 | P AND Q 和 (NOT Q) OR R 合计 1 分，XOR、NOT P 及末级 AND 合计 1 分。
+405 s24-11 1(a) [1] 判断 在给定四式中找输出仅 000、110 为 1 的表达式 | (A XOR B) NOR C。
+406 s24-11 1(b) [2] 画图 画 X = NOT (NOT A AND (NOT B XOR C)) | NOT B XOR C 一支 1 分，NOT A 与末级 AND 后接 NOT 合计 1 分。
+407 s24-12 1(a) [4] 定义 描述 NAND、NOR、XOR、OR 的操作 | 每门 1 分。NAND 仅双 1 输出 0，NOR 仅双 0 输出 1，XOR 仅相异输出 1，OR 仅双 0 输出 0。交代其余情况的输出。
+408 s24-12 1(b) [2] 画图 画 X = NOT ((A AND B) OR (C AND D)) | 两路 AND 及正确输入合计 1 分。OR 和 NOT 输入正确且没有多余门，再得 1 分。
+409 s24-13 6 [3] 配对 将三张三输入真值表连到右侧表达式 | 从上到下为 (A OR C) AND NOT B、NOT (A XOR B) AND C、(A NAND B) OR C。每线 1 分。
+410 w24-11 5(b) [2] 表达式 根据设防 E、低亮度 A、前门 B、人员 C、后门 D 写灯光和报警表达式 | X = E AND A AND C，Y = E AND (B OR C OR D)。各 1 分。
+411 w24-12 1(a) [2] 真值表 填写 (A XOR B) NAND (A AND (B XOR C)) 的真值表 | ABC 依序 000–111，1111 和 1011 每组各 1 分。
+412 w24-12 1(b) [2] 画图 画 W = P NAND ((Q OR NOT R) XOR (P XOR Q)) | 两条内支路合计 1 分，第二个 XOR 与最终 NAND 及其连线合计 1 分。
+413 w24-13 1(a) [1] 定义 描述双输入 XOR | 仅两输入相异时输出 1。
+414 w24-13 1(b) [2] 表达式 按图写出三输入逻辑表达式，保留门的结构 | 上支 ((A NOR B) AND (A OR B)) 1 分，接 NAND (B AND C) 另 1 分。
+415 w24-13 1(c) [2] 画图 画 ((NOT A AND (B AND C)) OR (B NAND C)) AND NOT A | NOT、前两个 AND 和 NAND 合计 1 分。OR 及最后的 AND 合计 1 分。NOT A 分接两处。
+416 s25-11 1(a) [2] 表达式 按四输入 P、Q、R、S 的双输出电路分别写 X 和 Y 的逻辑表达式 | 每式 1 分。X = Q AND (NOT P OR R)，Y = S XOR (Q NOR R)。
+417 s25-11 1(b) [2] 真值表 由 A、B 的 XOR 取反与 B、C 的 AND 再经 OR 的电路填写 X 列 | ABC 从 000 到 111，前四行 1101、后四行 0011 各 1 分。
+418 s25-12 4(a) [2] 表达式 按输入 R、S、T、U 的双输出电路分别写 X 和 Y 的逻辑表达式 | 每式 1 分。X = (R NOR S) XOR T，Y = (T AND U) OR U。
+419 s25-12 4(b) [2] 真值表 补全 X = NOT (A AND (B XOR C)) 的真值表 | ABC 从 000 到 111，前四行 1111、后四行 1001 各 1 分。
+420 s25-13 4(a) [2] 表达式 按四输入电路写出 X、Y 两个表达式 | X = B NOR (A NOR C)，Y = (B AND C) XOR NOT D。各 1 分。
+421 s25-13 4(b) [2] 真值表 求 (A OR B) XOR (B OR C) XOR (NOT A NAND C) 的输出 | ABC 从 000 至 111，1110 与 0111 两组各 1 分。
+422 w25-11 3(a) [2] 画图 画 NOT ((A NAND B) XOR (NOT A OR NOT C)) | 两条内部支路合计 1 分，XOR 接 NOT 另 1 分。
+423 w25-11 3(b) [2] 表达式 由只在 RST = 001、110 时为 1 的真值表求 Q | 一个正确乘积项 1 分，第二项和 OR 另 1 分。Q = (NOT R AND NOT S AND T) OR (R AND S AND NOT T)。
+424 w25-12 9(a) [2] 表达式 据图写逻辑式，题目明确禁止化简 | (NOT (A XOR B)) NAND ((B AND C) OR A)。上路 1 分，NAND 及另一支路 1 分。
+425 w25-12 9(b) [2] 改错 找 NOT ((A NAND B) XOR (NOT A OR NOT C)) 真值表中的三行错误 | 第 2、4、7 行。对 1–2 行得 1 分，全部正确得 2 分。
+426 w25-13 3(a) [2] 真值表 补 (A NOR B) NAND (C XOR B) 的 X 列 | ABC 从 000 至 011 的白区为 1011，从 100 至 111 的灰区为 1111。每区 1 分。
+427 w25-13 3(b) [2] 画图 画 NOT (((A AND B) OR C) AND (C NOR D)) | 上路 (A AND B) OR C 共 1 分，C NOR D 和最后两个门共 1 分。
+428 s26-11 6(a) [2] 表达式 按 B、C、D、E 电路图写 Y 和 Z | Y = NOT (B OR NOT C)，Z = E NOR (NOT C XOR D)。各 1 分。另收 Y = B NOR NOT C。
+429 s26-11 6(b) [2] 真值表 自己画并填双输入 NAND 真值表 | 四组输入完整 1 分，按 00、01、10、11 输出 1110 再 1 分。额外工作列不影响给分。
+430 s26-12 8(a) [2] 真值表 按三输入电路填写输出 A 和 B 两列 | 按 XYZ 从 000 到 111，A 为 00000011，B 为 00010100。每整列 1 分。
+431 s26-12 8(b) [1] 表达式 由三输入真值表写出 P 的逻辑式 | P = NOT (A XOR B)。每对相邻行只变 C 而 P 不变，可省去 C。等价式均可。
+432 s26-13 2(a) [2] 真值表 按给出的三输入电路填写两列输出 | A = NOT ((X NOR Y) AND Z)，B = (NOT Y) XOR Z。按 XYZ 从 000 到 111，A 为 10111111，B 为 10011001，每整列 1 分。
+433 s26-13 2(b) [1] 判断 写出该电路中没用到的两种逻辑门 | NAND 和 OR 须都对。上支虽有 AND 接 NOT，图中没有独立 NAND 门。

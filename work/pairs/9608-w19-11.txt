@@ -1,0 +1,420 @@
+Q2
+1 Von Neumann is an example of a computer architecture.
+(a) The diagram has registers used in Von Neumann architecture on the left and descriptions on
+the right.
+Draw one line to match each register with its correct description.
+Register Description
+Stores the data that has just been read from
+memory, or is about to be written to memory
+Current Instruction Register
+Stores the instruction that is being decoded
+and executed
+Memory Address Register
+Stores the address of the input device from
+which the processor accesses the instruction
+Program Counter
+Stores the address of the next instruction to
+be read
+Memory Data Register
+Stores the address of the memory location
+about to be written to or read from
+[4]
+Q3
+(b) Many components of the computer system transfer data between them using buses. One
+example of a bus is an address bus.
+(i) Name two other buses that exist within a computer and give the purpose of each.
+Bus 1 ___
+Purpose ___
+Bus 2 ___
+Purpose ___
+[4]
+(ii) State the benefit of increasing the address bus width from 16 bits to 32 bits.
+___ [1]
+(c) The following statements describe features of a low-level language.
+Complete the statements by writing the appropriate terms in the spaces.
+A ___ is a sequence of instructions that are given an
+identifier. These instructions may need to be executed several times.
+A ___ is an instruction that tells the assembler to do
+something. It is not a program instruction.
+The processor’s instruction set can be put into several groups. One of these groups is
+___ .
+[3]
+Q4
+2 Aaron uses a desktop computer to do school work.
+(a) Aaron has a mouse and keyboard that he can use as input devices and a monitor as an
+output device.
+(i) Identify two additional input devices Aaron could use with his desktop computer.
+1 ___
+2 ___
+[2]
+(ii) Identify two additional output devices Aaron could use with his desktop computer.
+1 ___
+2 ___
+[2]
+(iii) Aaron needs to store a large number of applications and data on his computer. He needs
+at least 50GB of secondary storage space.
+Identify one internal secondary storage device for Aaron’s computer.
+___ [1]
+(iv) Describe the internal operation of a trackerball mouse.
+___ [3]
+Q5
+(b) Aaron’s computer has an operating system (OS). The OS manages the running processes
+and provides a user interface.
+Describe these OS management tasks.
+Process management ___
+Provision of a user interface ___
+[6]
+(c) Aaron’s computer has a virus checker and backup software.
+Describe these utility programs.
+Virus checker ___
+Backup software ___
+[4]
+Q6
+(d) Aaron creates a web page using JavaScript code and HTML tags.
+Describe how the JavaScript code is translated using an interpreter.
+___ [2]
+Q7
+3 (a) A bank approves a customer for an account based on the criteria in the following table.
+Parameter Description of parameter Binary value Condition
+1 True
+A Employed
+0 False
+1 True
+B Self-employed
+0 False
+1 True
+C Over 21
+0 False
+1 True
+D Earn more than 30 000
+0 False
+1 True
+E Another account
+0 False
+A customer is approved (X = 1) if the person:
+• is over 21 and employed
+or
+• is over 21 and self-employed and
+• either earns more than 30 000
+or
+• has another account.
+Draw a logic circuit to represent the model.
+A
+B
+C X
+D
+E
+[5]
+Q8
+(b) Complete the truth table for the logic expression:
+X = (A AND C) OR (NOT A AND (B XOR C))
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q9
+4 Customers of a bank can access their account information by logging in on the bank’s website.
+(a) The bank has a client-server model of networked computers.
+(i) Describe, using the bank as an example, the key features of a client-server model.
+___ [3]
+(ii) Give two other examples of applications that can use the client-server model.
+1 ___
+2 ___
+[2]
+(b) The bank’s customers log in to the website using a web application.
+Explain why the web application uses server-side scripting.
+___ [3]
+Q10
+(c) The bank is upgrading its local area network (LAN) copper cables to fibre-optic cables.
+(i) State two benefits to the bank of upgrading to fibre-optic cable from copper cable.
+1 ___
+2 ___
+[2]
+(ii) State two drawbacks of upgrading to fibre-optic cables.
+1 ___
+2 ___
+[2]
+Q11
+(d) The bank uses a relational database, ACCOUNTS, to store the information about customers
+and their accounts.
+The database stores the customer’s first name, last name and date of birth.
+The bank has several different types of account. Each account type has a unique ID number,
+name (for example, regular or saving) and bonus (for example, $5.00, $10.00 or $15.00).
+A customer can have more than one account.
+Each customer’s account has its own ID number and stores the amount of money the
+customer has in that account.
+The bank creates a normalised, relational database to store the required information. There
+are three tables:
+• CUSTOMER
+• ACCOUNT_TYPE
+• CUSTOMER_ACCOUNT
+(i) Write the attributes for each table to complete the database design for the bank.
+CUSTOMER( ___
+___ )
+ACCOUNT_TYPE( ___
+___ )
+CUSTOMER_ACCOUNT( ___
+___ )
+[3]
+(ii) Identify the primary key for each table that you designed in part (d)(i).
+CUSTOMER ___
+ACCOUNT_TYPE ___
+CUSTOMER_ACCOUNT ___
+[2]
+(iii) Identify one foreign key in one of the tables that you designed in part (d)(i).
+Table name ___
+Foreign key ___
+[1]
+Q12
+(iv) The following table has definitions of database terms.
+Write the correct database term in the table for each definition.
+Definition Term
+All the data about one entity
+The data in one row of a table
+A column or field in a table
+[3]
+Q13
+5 (a) The bit depth of an image dictates how many different colours can be represented by each
+pixel.
+(i) State the number of different colours that can be represented by a bit depth of 8 bits.
+___ [1]
+(ii) One binary colour is represented by 0100 1110
+Convert the unsigned binary number 0100 1110 into denary.
+___ [1]
+(b) Convert the denary number −194 into 12-bit two’s complement.
+___ [1]
+(c) (i) Convert the Binary Coded Decimal (BCD) value 0110 1001 into denary.
+___ [1]
+(ii) Identify one practical application where BCD is used.
+___ [1]
+(d) One example of a character set used by computers is ASCII.
+Describe how one character is represented in a character set.
+___ [2]
+Q14
+(e) Data can be compressed using either lossy or lossless compression.
+Tick (✓) one box in each scenario to identify whether lossy or lossless compression should
+be used. Justify your choice.
+(i) A program written in a high-level language.
+Lossy Lossless
+Justification ___
+___ [2]
+(ii) A photograph that needs to be emailed to a friend.
+Lossy Lossless
+Justification ___
+___ [2]
+(iii) You need to upload a video that you have created to a website.
+Lossy Lossless
+Justification ___
+___ [2]
+M3
+1(a) 1 mark for each correct line 4
+Register Description
+Stores the data that has just been
+Current Instruction read from memory, or is about to be
+Register written to memory
+Stores the instruction that is being
+Memory Address decoded and executed
+Register
+Stores the address of the input
+device from which the processor
+Program Counter accesses the instruction
+Stores the address of the next
+instruction to be read
+Memory Data
+Register Stores the address of the memory
+location about to be written to or
+read from
+1(b)(i) 1 mark for naming, 1 mark for purpose for each bus 4
+• Data bus
+• Carries data between the processor and memory / carries data that is
+currently being processed.
+• Control bus
+• Transmits signals between the control unit and the other components
+1(b)(ii) Significant increase in the number of directly addressed memory locations // 1
+increases the number of directly addressable memory locations from 216 to232
+1(c) 1 mark for each correctly inserted term 3
+A macro is a sequence of instructions that are given an identifier. These
+instructions may need to be executed several times.
+A directive is an instruction that tells the assembler to do something. It is not
+a program instruction.
+The processor’s instruction set can be put into several groups. One of these
+groups is data movement // input and output // arithmetic operations //
+jump instructions // compare instructions // modes of addressing.
+M4
+2(a)(i) 1 mark per device to max 2 2
+e.g.
+• Trackpad/touchpad
+• microphone
+• touchscreen
+• scanner
+2(a)(ii) 1 mark per device to max 2 2
+e.g.
+• printer
+• speakers
+• touchscreen
+2(a)(iii) Magnetic hard disk drive // solid state drive 1
+2(a)(iv) 1 mark per bullet point to max 3 3
+• The ball touches horizontal and vertical rollers
+• When the ball rotates / moves
+• « one or both of the rollers rotate as well
+• Each roller connects to a shaft which spins a disk with holes
+• Infrared beams shine through the holes in the disks
+• As the ball moves the roller the beam is broken by the space between
+the holes
+• ... creating pulses of light
+• The distance and/or speed of the mouse is determined from the rate of
+the pulses
+• « by an on-board processor chip // by driver software in the computer
+2(b) 1 mark per bullet point to max 4 for each management task, max 6 in total 6
+Process management:
+• Manages the scheduling of processes
+• « allows multi-tasking / multi-processing
+• « ensures fair access
+• « handles priorities
+• Manages the resources the processes need
+• Enables processes to share information
+• Prevents interference between processes// resolution of conflicts
+Provision of a user interface:
+• Allows a user to communicate with the hardware // vice-versa
+• « by making navigation around the system easier
+• Provides facility for user inputting data
+• Provides facility for outputting to the user
+• By example e.g. command line / GUI / menu-driven
+M5
+2(c) 1 mark per bullet point to max 3 for each utility program, max 4 in total 4
+Virus checker:
+• Scans files stored on a computer system for malicious code
+• Scans files when they enter the system / memory stick inserted /
+download etc.
+• Sets up a schedule for virus-checking
+• Isolates / quarantines / deletes viruses
+• Regularly updates the virus definitions
+Backup software:
+• Creates a copy of the contents of a disk / partition. Can be set up to
+automatically backup // schedules backups
+• Allows the user to decide what is backed up, e.g. all data // all files that
+have changed since the last backup
+• Allows the user to set up an off-site backup
+• May encrypt the backup files
+• Restores the data if necessary
+2(d) 1 mark per bullet point to max 2 2
+• The code is translated one line at a time
+• ... and executed immediately
+• The interpreter stops as soon as it finds an error
+3(a) 1 mark for each gate 5
+• A AND C
+• B AND C
+• D OR E
+• (B AND C) AND (D OR E)
+• Final OR
+M6
+3(b) 1 mark for each pair of correct rows 4
+A B C Working space X
+0 0 0 0
+0 0 1 1
+0 1 0 1
+0 1 1 0
+1 0 0 0
+1 0 1 1
+1 1 0 0
+1 1 1 1
+4(a)(i) 1 mark per bullet point to max 3. If no application to the bank max 2 3
+• The bank's server holds the customer account data / website
+• ... and performs the requested tasks / processes. The computers used
+by the customers are the clients «
+• « that send requests to the server
+• « which returns the results of the request
+• « E.g. a customer asks for a list of recent transactions on their account.
+4(a)(ii) 1 mark per example to max 2 2
+e.g.
+• Sending and receiving email
+• A company or school centrally storing files
+• Using a print server
+• Using a file server
+4(b) 1 mark per bullet point to max 3 3
+• All data is held on the server // All processing is performed on the server
+• The server only sends the results of the query to the client
+• The client does not have access to all the data
+• ... which keeps the data more secure / consistent
+• Customers can be identified when they log in
+• «from a database of usernames and passwords
+M7
+4(c)(i) 1 mark per bullet point to max 2 2
+• Less interference in the signal
+• The signal does not degrade as quickly // Needs less signal boosting
+• More secure // more difficult to hack
+• Greater bandwidth // Faster transmission speeds possible
+4(c)(ii) 1 mark per bullet point to max 2 2
+• Initial installation cost is higher // Cable / hardware is more expensive to
+buy per metre
+• Specialists / trained personnel are needed to install / maintain
+• Difficult to terminate // The electronics at both ends are more complex
+• Fibres can break when bent
+• Only transmits data in one direction // Cannot transmit power, only data
+4(d)(i) 1 mark per table 3
+• Table CUSTOMER with fields FirstName, LastName, DateOfBirth,
+CustomerID
+• Table ACCOUNT_TYPE with fields AccountID, Name, Bonus
+• Table CUSTOMER_ACCOUNT with fields ID, CustomerID, AccountID,
+Amount
+CUSTOMER (CustomerID, FirstName, LastName, DateOfBirth)
+ACCOUNT_TYPE (AccountID, Name, Bonus)
+CUSTOMER_ACCOUNT (ID, CustomerID, AccountID, Amount)
+4(d)(ii) 1 mark for 1 or 2 correct Primary Keys, 2 marks for 3 correct Primary Keys 2
+CUSTOMER: CustomerID
+ACCOUNT_TYPE: AccountID
+CUSTOMER_ACCOUNT: ID
+4(d)(iii) 1 mark for both table name and Foreign Key 1
+Table: CUSTOMER_ACCOUNT
+Foreign Key: CustomerID / AccountID
+4(d)(iv) 1 mark for each correct term 3
+Definition Term
+All the data about one entity Table / Relation
+The data in one row of a table Tuple / Record
+A column or field in a table Attribute
+M8
+5(a)(i) 256 1
+5(a)(ii) 78 1
+5(b) 1111 0011 1110 1
+5(c)(i) 69 1
+5(c)(ii) Any scenario where a single digit needs to be transmitted / displayed 1
+e.g. calculator / digital clock
+5(d) 1 mark per bullet to max 2 2
+• Each character is represented by a unique
+• « denary / hexadecimal / binary number
+5(e)(i) 1 mark per bullet to max 2 2
+Lossless:
+• All the data is needed // the original file is fully restored
+• If any data is lost, the program will not run
+• Probably does not require significant reduction in file size // a program
+written in a high-level language is just text, so does not need much
+reduction in size
+5(e)(ii) 1 mark per bullet to max 2 2
+Lossy:
+• All the data is not required
+• The number of colours / resolution can be reduced without the user
+noticing
+• Email requires a significantly smaller file size // takes less time to
+transmit
+Lossless:
+• A high quality image may be needed
+• All of the data is needed // cannot afford to lose any data // the original
+file is fully restored
+5(e)(iii) 1 mark per bullet to max 2 2
+Lossy:
+• Some loss of quality will not be noticed // high quality video not needed
+on the website
+• A more significant reduction may be needed
+• Takes a shorter time to upload / download // requires less bandwidth
+Lossless:
+• A high quality video may be needed
+• Might only be a short video clip
+• All of the data is needed // cannot afford to lose any data // the original
+file is fully restored

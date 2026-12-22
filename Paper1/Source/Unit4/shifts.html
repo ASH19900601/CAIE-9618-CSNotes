@@ -1,0 +1,16 @@
+<figure id="shiftdemo">
+<figcaption>同一初值，各移 <output id="sCount">2</output> 位 <span>自拟演算 · 非 MS　橙色为补入，蓝色为循环移回</span></figcaption>
+<div class="scmd"><label>八位初值 <input type="text" inputmode="numeric" maxlength="8" value="11101001" id="sBits"></label><label>移位数 <select id="sPlaces"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label>
+<button id="sReset">还原</button><em role="alert" hidden id="bitsError">初值请填八个 0 或 1</em></div>
+<div class="bitread" aria-live="polite">
+<div class="shiftline"><strong>Original 原值</strong><div class="digits"><b>1</b><b>1</b><b>1</b><b>0</b><b>1</b><b>0</b><b>0</b><b>1</b></div><span>八位固定</span></div>
+<div class="shiftline"><strong>Logical left</strong><div class="digits"><b>1</b><b>0</b><b>1</b><b>0</b><b>0</b><b>1</b><b class="zero">0</b><b class="zero">0</b></div><span>右补 0</span></div>
+<div class="shiftline"><strong>Arithmetic left</strong><div class="digits"><b>1</b><b>0</b><b>1</b><b>0</b><b>0</b><b>1</b><b class="zero">0</b><b class="zero">0</b></div><span>右补 0，检查溢出</span></div>
+<div class="shiftline"><strong>Cyclic left</strong><div class="digits"><b>1</b><b>0</b><b>1</b><b>0</b><b>0</b><b>1</b><b class="back">1</b><b class="back">1</b></div><span>左端移到右端</span></div>
+<div class="shiftline"><strong>Logical right</strong><div class="digits"><b class="zero">0</b><b class="zero">0</b><b>1</b><b>1</b><b>1</b><b>0</b><b>1</b><b>0</b></div><span>左补 0</span></div>
+<div class="shiftline"><strong>Arithmetic right</strong><div class="digits"><b class="zero">1</b><b class="zero">1</b><b>1</b><b>1</b><b>1</b><b>0</b><b>1</b><b>0</b></div><span>左补原符号位</span></div>
+<div class="shiftline"><strong>Cyclic right</strong><div class="digits"><b class="back">0</b><b class="back">1</b><b>1</b><b>1</b><b>1</b><b>0</b><b>1</b><b>0</b></div><span>右端移到左端</span></div>
+</div>
+<small id="sExplanation">原值按补码读为 −23，算术左移两位得 −92，算术右移两位得 −6。</small>
+<small>考纲指令表只给出 LSL 和 LSR。<a href="Originals/syllabus.pdf#page=22">考纲 p.22</a>　<a href="https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/bitwise-and-shift-operators">移位说明</a>　<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Integer.html#rotateLeft(int,int)">循环移位说明</a></small>
+</figure>

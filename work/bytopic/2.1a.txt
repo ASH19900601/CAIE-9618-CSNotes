@@ -1,0 +1,60 @@
+201 s21-11 4(a) [2] 描述 Melinda 与朋友用 peer-to-peer 网络共享数据，描述该网络的主要特征
+1 mark per bullet point to max 2 • All computers are of equal status • Each computer provides access to resources and data // data is distributed • Computers can communicate and share resources • Each computer is responsible for its own security
+202 s21-11 4(b) [4] 优缺点 描述 Melinda 和朋友使用 peer-to-peer 网络的两个缺点
+1 mark per bullet point to max 2 per drawback • Reduced security // no central management of security • … only as secure as the weakest computer on the network • … each computer is at risk from viruses from other computers • No central management of backup • ... if the data from one computer is not backed up it is lost to all of them • No central management of files/software • … consistency may be difficult to maintain • … each computer may have different software from the others • Individual computers may respond slower • … because they are being accessed by other computers • In order to share files etc. all the computers involved need to be switched on • ... so the files etc. may not be always available
+203 w21-11 8(a) [3] 判断 学校在单栋楼内组网，选择 LAN 或 WAN 并说明理由
+1 mark per bullet point • LAN • Small geographical area • No leasing external infrastructure / transmission media // does not use internet to transmit within the building
+204 w21-12 3(b)(i) [2] 判断 Andy 家中多台设备无线接入同一路由器，判断网络拓扑并给出理由
+1 mark for identification of star topology 1 mark for justification Devices are connected directly to the router independently // all devices are only connected to the router
+205 w22-12 10(a) [1] 画图 星形 LAN 图已给交换机与服务器的连线，补全四台计算机的连接
+all four computers directly connected to the switch and no other connections.
+206 s23-12 1(a) [2] 优缺点 把计算机接入 LAN 有哪两个好处
+1 mark each to max 2  Allows the sharing of files/data // Allows communication between the devices  Allows the sharing of resources e.g. hardware / software (applications)  Allows central management // by example, backup, security, etc.
+207 s23-12 1(b) [2] 描述 给出 LAN 的两个特征
+1 mark each to max 2  Covers a small geographical area  The infrastructure is privately owned // not controlled by external organisations
+208 s23-12 1(c) [2] 画图 画一台服务器与四台计算机组成的星形拓扑
+1 mark each to max 2  Each computer directly connected only to the server ...  ... all components correctly labelled Computer Computer 4 1 Server Computer Computer
+209 s23-12 1(e) [2] 描述 描述 thick-client 模型
+1 mark each  The server performs minimal / some processing for the client  The clients also do most of their own processing/work independently // most of the resources are installed locally
+210 s23-13 2(a) [2] 比较 指出大学 WAN 与 LAN 两项差异
+1 mark each to max 2  WAN covers a large geographical area and LAN covers a small geographical area  LAN connections between devices are usually physical, whereas the WAN connections are often virtual  A LAN has a high data transfer rate, whereas a WAN has a low data transfer rate  The ownership of a LAN is private; the ownership of a WAN can be private or public  LAN is usually more secure than a WAN because protection is easier to implement
+211 s23-13 2(b)(i) [2] 描述 描述五台计算机组成的 mesh topology
+1 mark each to max 2  All computers are connected to at least one other device  There are multiple routes between devices  The computers can act as relays, passing packets on towards the final destination
+212 s23-13 2(b)(ii) [2] 优缺点 给出网状相比总线的两个好处
+1 mark each to max 2  If one line goes down there are more routes available  Improved security as not using one main line  No/fewer collisions  New nodes can be added without interruption or interfering with other nodes  More secure because data is sent over a dedicated connection
+213 s23-13 2(c) [2] 描述 说明 thin-client 模型中的服务器和客户机角色
+1 mark each to max 2  Server performs all processes required by the task and/or data storage  Clients only sends requests to the server and displays the returned results
+214 w23-11 2(d) [2] 优缺点 20 台电脑与一台交换机的教室，星形比总线好在哪里
+1 mark for each advantage and 1 mark for valid corresponding expansion • Star topology is more resilient to faults • …because there is no single cable and leads to less disruption to teaching • Higher performance as fewer collisions • ...because each device in the classroom is only connected to the switch • Easier to add new nodes • …because each device in the classroom connects directly to the switch • Easier to fault find compared to bus topology Answer
+215 w23-12 7(b)(i) [2] 画图 画路由器、两台笔记本和一台服务器的星形 LAN
+1 mark for server only connected to router 1 mark for two laptop computers connected only to router
+216 w23-12 7(b)(ii) [2] 描述 解释此星形 LAN 中两台笔记本间如何传数据
+1 mark for each bullet point (max 2) • The data from the sending laptop is transmitted to the router • The data has address of recipient • The router determines recipient’s destination address • ... by using a routing table • The router transmits data directly / only to recipient
+217 s24-11 5(a) [4] 应用 客户用手机应用访问银行账户，说明两端角色
+1 mark each:  Identification of server in the bank scenario  Description e.g. Receives requests, processes the requests  Identification of client in bank scenario  Description e.g. Sends request to the server, waits and outputs the response
+218 s24-11 8(a) [5] 判断 按中心设备、主线、多路径、单线损坏和碰撞判别拓扑，允许多选
+1 mark for each correct row: Statement Bus Star Mesh all devices connect to one central device  all devices connect to a central cable  multiple paths for the packets to travel  robust against damage because if any line fails,   the rest of the network retains full functionality most likely to lose data through collisions 
+219 s24-12 3(b) [4] 应用 薄客户端阅卷，写两项特征及在软件中的应用
+1 mark for characteristic 1 mark for description of application to examination software: Thin-client characteristic Description of use in this software Data is not stored on the Exam papers are stored on the server and client computer not on the examiner’s computer // exam papers are not permanently stored on the examiners’ computers Client computer is reliant on Examiners cannot mark if their device access to server cannot access the server / the server ‘goes down’ Client computer heavily The marking software will not operate reliant on network/internet without network/internet access connection Client computer requires few Examiners can use devices with low local resources/memory resources and the marking software will still function Client computer performs The marking software transmits requests, minimal functions/processes the server responds and sends the response to the user
+220 s24-13 5(b) [2] 描述 说明星形有线 LAN 中两设备间如何传包
+1 mark each:  Sending computer transmits packets directly to switch/router/central device  Switch/router/central device checks destination address of packet and forwards directly to that device
+221 w24-13 9(a) [2] 描述 给 WAN 的特征
+1 mark for each bullet point (max 2) • A WAN covers a large geographical area • External/public infrastructure is used • Non-dedicated hardware
+222 s25-12 6(a) [2] 比较 配送公司跨城市设点，说明 WAN 和 LAN 的两项区别
+1 mark each to max 2 • In a WAN devices can connect over a larger geographical area in a LAN devices connect over a smaller geographical area • A WAN may use non-dedicated hardware the hardware in a LAN is usually dedicated • A WAN uses external / not company owned transmission media // the transmission media for a LAN is usually company owned
+223 s25-12 6(d) [4] 画图 画总部星型网络并标注四台有线电脑、一台服务器、两台打印机、中央交换机和一个互联网接入设备
+1 mark each • Server directly connected to the switch • Four labelled computers all connected directly to the switch • Two printers each directly connected to the switch / server / a computer • Router / modem directly connected to the switch / server for internet access e.g. Example only
+224 s25-13 3(c) [4] 应用 解释多人网页游戏为何采用 client-server
+1 mark each to max 4 • A webserver stores all the data for each player • Each player is on a client computer // The player’s web browser is the client • that sends requests over the internet to the web server • the server performs the required action in the game • the server updates the data in the game • the server sends the results to the player
+225 w25-12 5(a) [2] 描述 描述 LAN 的特征
+1 mark per bullet point, max 2 marks • Covers a small geographical area • Normally privately owned / dedicated infrastructure • Can use wired or wireless communication
+226 w25-12 5(b) [2] 画图 补全五台电脑、一台交换机、一台服务器的星形布线
+1 mark per bullet point, max 2 marks • All computers directly connected to switch and no other connections • Switch connected directly to server
+227 w25-12 5(c) [3] 描述 交换机星形网中，两个主机如何传包
+1 mark per bullet point, max 3 marks • The sending device sends the packets to the switch • The switch checks the destination address on each packet • … and sends them only to the intended receiver
+228 s26-11 7(a) [2] 描述 校内游戏用 thin-client，给两个特征
+1 mark for each point to max 2 • Data is not stored on the client computer // all data is stored on the server • The client computer is reliant on access to server • The client computer is heavily reliant on the network connection • The client computer requires few local resources, for example, memory / processing power / storage • The client computer performs minimal functions / processes
+229 s26-11 7(b)(i) [5] 解释 用 Ethernet 在有线总线拓扑的两个节点间传数据
+1 mark for each point to max 5 Bus: • Both nodes are connected to a bus/cable • Data is broadcast on the cable • but is only accepted by the intended recipient Ethernet: • Uses the IP/MAC addresses of the two nodes • Ethernet transmits data as frames • Ethernet uses Carrier Sense Multi-Access / Collision Detection / CSMA/CD • The transmitting node listens to see if the line is free and only submits data when the line is free • The node waits a random time if a collision is detected and then tries to send again GUIDE Award a maximum of 4 marks if only Ethernet referenced
+230 s26-11 7(b)(ii) [2] 优缺点 给出总线拓扑的两个缺点
+1 mark for each point to max 2 • Bus networks are inefficient with a large number of nodes • because only one transmission can be on the line at once • Bus networks are inefficient with large numbers of simultaneous data transmissions • because of the need for nodes to wait for the line to be free • Bus networks are not easily scalable • If the bus/cable goes down the whole/part of the network is unusable • Transmissions are broadcast to all nodes, so could be privacy/confidentiality/security issues GUIDE The answer spaces are numbered, so mark the first answer in each space

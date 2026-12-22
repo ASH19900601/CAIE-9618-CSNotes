@@ -1,0 +1,423 @@
+Q2
+1 An image can be either a bitmap image or a vector graphic.
+(a) Vector graphics are made up of drawing objects and their properties.
+(i) State what is meant by a drawing object.
+___ [1]
+(ii) Identify four properties of a drawing object.
+1 ___
+2 ___
+3 ___
+4 ___
+[4]
+(b) Identify three items that are stored in a bitmap file header.
+1 ___
+2 ___
+3 ___
+[3]
+Q3
+(c) A bitmap image needs to be compressed before it can be sent by email.
+Describe one lossy and one lossless method of compressing the image.
+Lossy ___
+Lossless ___
+[4]
+Q4
+2 Joanne wants to record sound files and videos for uploading to a social media website.
+(a) The following table contains terms about sound representation and encoding.
+Complete the table by writing the definitions for each term.
+Term Definition
+Sampling ___
+Sampling resolution ___
+Sampling rate ___
+[3]
+(b) Joanne records a short video using interlaced encoding.
+Describe what is meant by interlaced encoding.
+___ [2]
+Q5
+3 Server-side scripting is used to access a company database over the Internet.
+Steps 1 to 6 describe the sequence of events.
+Four of the statements A, B, C, D, E and F are used to complete the sequence.
+Letter Statement
+A The web server processes the PHP code.
+B The server renders the HTML code and displays the web page.
+C The browser renders the HTML code and displays the web page.
+D The web server returns the (HTML) web page to the client web browser.
+E The web server accesses the page from its hard disk.
+F The web browser processes the PHP code.
+Write one of the letters A to F in each appropriate row to complete the sequence.
+1. The browser requests the web page from the web server.
+2. ___
+3. ___
+4. The web server produces the HTML code for the web page.
+5. ___
+6. ___
+[4]
+Q6
+4 Oliver needs to increase the secondary storage on his computer. He already has several hard
+disks.
+(a) Identify two other secondary storage devices that Oliver could use. Each device must be
+different.
+1 ___
+2 ___
+[2]
+(b) Oliver needs a scanner to make digital copies of some paper documents.
+Describe the basic internal operation of a scanner.
+___ [4]
+Q7
+(c) Oliver wants to upgrade the RAM in his computer. He is not sure whether his computer has
+Static RAM (SRAM) or Dynamic RAM (DRAM).
+Draw one or more lines from each type of RAM to its appropriate description(s).
+Type of RAM Description
+Is less expensive to manufacture
+SRAM Needs to be refreshed
+Has more complex circuitry
+DRAM Is often used as cache
+Has faster access time
+[2]
+Q8
+5 Complete the truth table for the following logic expression:
+X = NOT(A OR B) AND NOT(NOT(B OR C) AND (NOT A))
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q9
+6 (a) Complete the following sentences that describe parts of a processor in a Von Neumann
+model for a computer system.
+There are ___ buses that transfer data between components in a
+computer system.
+The width of the ___ determines the number of directly accessible
+memory locations.
+The ___ sends signals on the ___ to direct the
+operation of system components.
+___ pulses are used to synchronise the components on the motherboard.
+[5]
+(b) Describe the stages of the fetch-execute (F-E) cycle.
+___ [5]
+Q10
+7 (a) A computer has an operating system (OS).
+(i) State three memory management tasks performed by the OS.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) State two input/output device management tasks performed by the OS.
+1 ___
+2 ___
+[2]
+(b) Utility programs are also provided with the OS.
+Identify and describe two different utility programs.
+Utility program ___
+Description ___
+Utility program ___
+Description ___
+[4]
+Q11
+(c) Some operating systems include library programs.
+State three benefits to a programmer of using library programs.
+1 ___
+2 ___
+3 ___
+[3]
+Q12
+8 The following table shows part of the instruction set for a processor. The processor has one
+general purpose register, the Accumulator (ACC), and an Index Register (IX).
+Instruction
+Explanation
+Op code Operand
+Direct addressing. Load the contents of the location at the given
+LDD <address> address to the ACC
+Indirect addressing. The address to be used is at the given address.
+LDI <address> Load the contents of this second address to the ACC
+STO <address> Store the contents of the ACC at the given address
+ADD <address> Add the contents of the given address to the ACC
+INC <register> Add 1 to the contents of the register (ACC or IX)
+JMP <address> Jump to the given address
+The current contents of the main memory are:
+Address Instruction
+130 LDI 160
+131 ADD 153
+132 STO 153
+133 LDD 160
+134 INC ACC
+135 STO 160
+136 JMP 130
+…
+150 13
+151 23
+152 11
+153 0
+…
+160 150
+Q13
+Complete the trace table for two iterations of the loop.
+Memory address Instruction ACC address 150 151 152 153 160
+13 23 11 0 150
+[4]
+Q14
+9 An airline company uses a relational database to store data about passengers and flights.
+Part of the database is shown.
+PASSENGER(PassengerID, FirstName, LastName)
+FLIGHT(FlightID, FlightDate, FlightTime)
+PASSENGER_LIST(FlightID, PassengerID, SeatNo)
+(a) Complete the entity-relationship (E-R) diagram to show the relationships between the given
+tables.
+PASSENGER FLIGHT
+PASSENGER_LIST
+[2]
+(b) The following is example data for the table FLIGHT:
+FlightID FlightDate FlightTime
+MO126 05/05/21 09:00
+GK6708 06/09/21 00:30
+BA0897 08/12/21 15:30
+Write Data Definition Language (DDL) statements to define the table FLIGHT.
+___ [5]
+Q15
+10 Janaka is developing a new computer program. She decides to use an interpreter instead of a
+compiler.
+(a) State three benefits of using an interpreter.
+1 ___
+2 ___
+3 ___
+[3]
+(b) State one drawback of using an interpreter.
+___ [1]
+11 The Internet uses a client-server model.
+(a) Describe the role of clients and servers on the Internet.
+___ [2]
+(b) Computers on the Internet have IP addresses.
+Describe the format of an IP address.
+___ [3]
+M3
+1(a)(i) An individual shape (in a vector graphic) 1
+// a shape defined using mathematics/geometry
+// a distinct element within an image
+// possible to alter without affecting the other objects within the image
+1(a)(ii) One mark per bullet point to max 4 4
+E.g.
+• Line colour
+• Line width
+• Fill colour
+• Shape
+• Outline style
+• Dimensions / size
+• Position
+1(b) One mark per bullet point to max 3 3
+E.g.
+• Dimensions e.g.100 × 100 pixels // image size
+• File size
+• Colour depth // bit depth
+• Location/offset of data within the file
+• Compression type
+• Confirmation that it is a bitmap // filetype
+• Image resolution
+• Colour palette
+1(c) One mark per bullet point to max 2 for each method. 4
+Lossy
+• Reduce the resolution
+• …fewer pixels per unit measurement
+• …fewer pixels / binary numbers are stored
+• Reduce the colour depth
+• …reduce the number of bits per colour
+• …each pixel has fewer bits
+Lossless
+• RLE (Run Length Encoding)
+• ...looks for runs of consecutive pixels of the same colour
+• ...stores the colour value once and the number of times it occurs
+M4
+2(a) One mark per correct definition 3
+Term Definition
+Measuring the amplitude of the wave at
+Sampling
+regular/set time intervals
+Sampling The number of bits used to represent each
+resolution sample
+Sampling The number of samples taken per unit of
+rate time
+2(b) One mark per bullet point to max 2 2
+• The data from a single frame are encoded as two separate fields
+• One containing the data for the even numbered rows / lines and the other
+has the data for the odd numbered rows / lines
+• The image is rendered by alternating between the even field and the odd
+field (of each successive frame)
+• The viewer sees data from two frames simultaneously
+• The rate of picture display (the field rate) is twice the rate of image frame
+display (the frame rate)
+• Produces what appears to the eye to be a high refresh rate
+• Halves the transmission bandwidth requirements
+3 One mark for each correct letter in the correct position 4
+1 The browser requests the web page from the web server.
+2 E
+3 A
+4 The web server produces the HTML code for the web page.
+5 D
+6 C
+4(a) One mark per bullet point to max 2 2
+E.g.
+• Optical Disc Drive // CD/DVD Drive/Writer
+• Solid State Drive // USB Flash drive
+M5
+4(b) One mark per bullet point to max 4 4
+• Main component of a scanner is a CCD (Charge Couple Device) array
+• CCD is a collection of light sensitive diodes
+• Laser beam / light shines onto the source document/barcode
+• The scanned image reaches the CCD through mirrors and lenses
+• Sensors detect levels of reflected light
+• Brighter light results in greater electrical charge
+• Light intensity is converted (by software) to a digital value
+4(c) One mark for correct lines from each type of RAM 2
+M6
+5 One mark per pair of rows (shaded and unshaded) 4
+A B C Working space X
+0 0 0 0
+0 0 1 1
+0 1 0 0
+0 1 1 0
+1 0 0 0
+1 0 1 0
+1 1 0 0
+1 1 1 0
+6(a) One mark for each term in bold. 5
+There are three buses that transfer data between components in a computer
+system.
+The width of the address bus determines the number of directly accessible
+memory locations.
+The control unit sends signals on the control bus to direct the operation of
+system components.
+Clock pulses are used to synchronise the components on the motherboard.
+6(b) One mark per bullet point to max 5 5
+• The address in the program counter is the address of next item to be
+fetched
+• The address is copied into MAR ...
+• …using the address bus
+• The instruction from that address moved/copied from main memory to
+MDR ...
+• …using the data bus
+• The instruction is transferred from MDR to CIR
+• The processor’s instruction set is used to decode the instruction// the
+instruction is decoded in the CIR
+• …into op code and operand
+• The processor executes the instruction // the processor processes the
+data as required
+• The address in PC is incremented ready for next loop
+M7
+7(a)(i) One mark per bullet point to max 3 3
+• Prevents two processes occupying the same memory space
+• Organises memory e.g. paging/segmentation
+• Makes uses of virtual memory
+• Keeps track of allocated and free memory locations
+• Allocates memory to processes
+• Ensures fair use of memory
+• Releases memory when a process stops
+7(a)(ii) One mark per bullet point to max 2 2
+• Installs drivers
+• Sends/receives data from a buffer // buffer management //
+• Sends commands to the device
+• Receives/handles messages/signals/interrupts from the device
+• Control of hardware usage by processes
+• Device detection
+• Power management
+• Keep track of device status (free or busy)
+7(b) One mark for name and one for description × 2, max 4 4
+The description must match the name
+• Virus/Malware checker
+• …scans disk for viruses and reports, quarantines or deletes them
+• File compression
+• …reduces the size of a file
+• Back up
+• …creates a copy of data in case of loss, so that the images can be
+restored
+• Defragmenter
+• …finds files that are not stored in contiguous blocks and moves them
+together
+• Disk formatter
+• …creates a logical drive on a hard drive // reformats a previously used
+hard drive // creates logical partitions // prepares a disk for first use
+• Disk repair/Disk contents analysis
+• …attempts to recover damaged files // checks disk for space and usage //
+to identify/mark the errors / bad sectors
+M8
+7(c) One mark per bullet point to max 3 3
+• Already tested
+• Should be relatively free from errors // more robust
+• Used by many others
+• Make use of another programmer’s knowledge
+• Precompiled
+• Saves (programming/testing) time
+8 One mark for each set of rows (shaded and unshaded) 4
+Instruction
+ACC Memory address
+address
+150 151 152 153 160
+13 23 11 0 150
+130 13
+131 13
+132 13
+133 150
+134 151
+135 151
+136
+130 23
+131 36
+132 36
+133 151
+134 152
+135 152
+136
+M9
+9(a) One mark per correct relation 2
+9(b) One mark per bullet point 5
+• Create table FLIGHT with open and close brackets (and ;)
+• FlightID as VARCHAR restricted to max 6
+• FlightDate as DATE
+• FlightTime as TIME
+• Declaring FlightID as Primary Key
+Example
+CREATE TABLE FLIGHT (
+FlightID VARCHAR(6),
+FlightDate DATE,
+FlightTime TIME,
+PRIMARY KEY (FlightID));
+10(a) One mark per bullet point to max 3 3
+• Easier de-bugging
+• Errors can be corrected in real time
+• Errors are reported as the interpreter finds them.
+• An error can be corrected and translation continued from where it
+stopped
+• The effect of any change made to the code can be seen immediately
+• Parts of the program can be tested, without all the program code being
+available.
+10(b) One mark for a correct answer 1
+Source code is needed at run time
+// No executable file produced, (so source code can be edited)
+// Translation software needed every time the program is run
+// execution time increased
+M10
+11(a) One mark per bullet point to max 2 2
+• Web pages/files are saved on servers
+• Clients send requests to the web servers
+• Web servers process the requests
+• …and return the results to the client
+• ... client displays the results to the user
+11(b) One mark per bullet point to max 3 3
+IPv4
+• Four groups of (denary or Hexadecimal integers
+• Numbers between 0 and 255 / 0 and FF
+• Each stored in 1 byte / 8 bits // the whole is stored in 32 bits / 4 bytes
+• Separated by full stops
+• Correct example
+OR
+IPv6
+• Eight groups of (Hexadecimal) digits
+• Numbers between 0 and FFFF
+• Each stored in 2 bytes/16 bits // the whole stored in 128 bits / 16bytes
+• Separated by colons
+• The first instance of multiple groups of zero can be replaced by a double
+colon
+• correct example

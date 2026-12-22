@@ -1,0 +1,538 @@
+# 8.1a|Files and relational databases|文件存储的局限与解决方法|主记
+> 先说文件方式有什么问题，再说明关系数据库的哪项功能解决了它。说明题要把两边连起来。
+@ Issue 问题§File-based approach 文件式§Relational database 关系库
+: **Redundancy** 冗余§The same fact may be stored many times. [[786 810]]§Separate linked tables store each fact once, reducing redundancy. [[792 802 805 810 813]]
+: **Consistency** 一致性§One copy can be changed while another stays out of date. [[786 810]]§A fact needs updating only once. Related records stay consistent. [[792 802 805 810 813]]
+: **Program–data independence** 程序与数据独立§Changing a file layout may require programs to be rewritten. [[786 810]]§The DBMS manages data definitions separately so changes can be made without rewriting applications. [[792 802 805 810 813]]
+: **Queries** 查询§A new complex search can require a new program. [[786]]§Users can run complex queries more easily. [[792 802 805 813]]
+: **Privacy** 隐私§It is difficult to provide separate views. [[786]]§Views restrict each user to the required data. [[792 802 805 813]]
+- **Referential integrity** prevents invalid links between tables.|805 810
+- Queries can be independent of the physical structure of the data.|810 813
+- **Concurrent access** is possible.|813
++ Record locking prevents conflicting updates.|813
+& 主键值仍可在多行中充当外键。减少冗余的对象是同一事实的无用副本。涉及级联时需有相应规则。
+^ 786|5 类局限均有原因，取 3 点
+^ 792|冗余、一致、独立、查询、视图，共 5 类
+^ 802|冗余、一致、独立、视图各可成对，选 2 组
+^ 805|5 类取 3，完整性和一致性同属一点
+^ 810|3 类局限可选，写 1 项加 2 层解释
+^ 813|5 类另有并发，至少 6 类
+! w24·11 示例写数据冗余 1 分、分成相连的表 1 分、每个数据项只存一处 1 分。s23·13 按两组给分，不能把四个标题当两组解释。|810 802
+# 8.1a|Tables and keys|定义题与库内实例|主记
+## From a real object to a row · 对象、属性和记录
+- An **entity** is an object about which data can be stored.|789 803 806 816
++ A table represents an entity type, such as CUSTOMER.|789 816
+- An **attribute** is one item of data about an entity.|816
+- A **field** is a column in a table, for example CUSTOMER.CustomerID.|789|定义和示例各 1 分
+- A **tuple** is a single row or record describing one instance of an entity.|797 803 812
+= PHOTO_DATA 的完整样本行可写 ⟨ST23-56, BD987, 08:34, NIK-02⟩。只写照片编号没有给出整行。|797
+## Keys · 先判断在哪张表里
+- A **primary key** is the attribute or combination of attributes chosen to identify each tuple uniquely.|806
+- A **candidate key** is a minimal set of one or more attributes that could serve as the primary key.|798 812
+- A **foreign key** is a field or set of fields that references the primary key of another table.|789 803 806
+? 789|三组定义与同一题库内实例，分别 1＋1
+@ Term 术语§Example from HOUSE_RENTALS 租房库实例
+: Field 字段§CustomerID in CUSTOMER.|789
+: Entity 实体§A customer or a house.|789
+: Foreign key 外键§HouseID in RENTAL references HouseID in HOUSE. CustomerID in RENTAL links to CUSTOMER.|789
+! 区分整行、列和表。题干要 using an example from the database，就必须用题中的字段和表名。|789 797
+# 8.1a|Candidate, secondary and composite keys|候选键、辅助键与复合键|理解
+## Candidate and secondary keys · 唯一性与检索用途
+- A **secondary key** is an additional search field used to locate records alongside the primary key.|803 o112
+- Index the field to speed up searches on it.|o112 o118
+= A supplier’s contact name is searched frequently. Indexing that field allows faster retrieval by name.|o118
+~ s23·13 和旧卷 w21·12 也接受“未被选为主键的候选键”来解释 secondary key。w24·11 的 candidate key 亦列未选用字段的表述。|803 o112 812
+& “未选为主键的候选键”更准确的术语是 alternate key。问 secondary key 时优先写检索用途。索引可保存查找值及指向记录的引用，避免每次都逐行查找。
+= COMPANY 主键为 **CompanyID**。TELESCOPE 候选键可填 **SerialNumber** 或 **TelescopeID**。一个望远镜可关联多张照片。|799
+= CUSTOMER_CARD_DATA 已用 CardID 作主键。题目要另一个候选键，MS 选 **CardNumber**。|818
+## Composite key · 拆开会重复，合起来唯一
+? 794|单独不唯一 1 分，组合唯一 1 分
+- Neither ActorID nor FilmID by itself identifies a row in FILM_ACTOR.|794
+- An actor is recorded only once per film, so the pair is unique.|794
+$ FILM_ACTOR(__ActorID__, __FilmID__)|794
+= 两个多端都落在 FILM_ACTOR。演员能演多部片，一部片也能有多名演员。|793
+? 821|三个单字段主键全对 1 分，复合键 1 分
+$ USER(__Username__, …)↵CHARACTER(…, __CharacterID__, …)↵ITEM(__ItemName__, …)↵CHARACTER_ITEM(__CharacterID__, __ItemName__)|821
+# 8.1a|Finding foreign keys|先看题目要哪张表|应用
+> 若同一个 ID 既出现在原表，又出现在明细表，先看它在此表中是唯一标识一行，还是指向别表。两种身份也可能同时成立。
+? 790|2–3 项对得 1 分，4 项全对得 2 分
+@ Table 表§Field 字段§Role 在该表的身份
+: MANAGER§ManagerID§Primary key|790
+: SHOP§ManagerID§Foreign key|790
+: CAR§RegistrationNumber§Primary key|790
+: CAR§ShopID§Foreign key|790
+## Where is the key? · 外键所在的表
+= **BIRD_SEEN** contains both **BirdID** and **PersonID** as foreign keys.|800|两组各 1 分
+@ Table containing the FK 外键所在表§Foreign key 外键§Referenced table 指向的表
+: ORDER_ITEM§OrderID§ORDER|819
+: ORDER§CustomerID§CUSTOMER|819
+: CUSTOMER_CARD_DATA§CustomerID§CUSTOMER|819
+! s25·11 要两个不同的表，各举一个外键。相同字段名出现在两个不同表中可以分别作答。|819
+## What does it reference? · 外键引用的表
+? 815|每个外键和对应引用表合计 1 分
+= **SALE.BatchID** references **BATCH**.　**SALE.CustomerID** references **CUSTOMER**.|815|2 分
+! 这题问指向哪里，两个答案不能都填 SALE。观鸟库的题正好反过来，要求写外键存放位置。|800 815
+# 8.1a|Referential integrity|参照完整性与举例|主记
+- Each non-null foreign key value must match an existing primary key value in the referenced table.|801 806 812 824 829 859
++ This prevents **orphaned records** that point to missing data.|806 824 829
+- Reject additions, deletions or changes that would leave an invalid reference.|801 806
+- Keep related data consistent and up to date.|801 806 812 824 829 855
+- **Cascading updates** propagate an amended primary key to related records.|801 806 824 829 855 859
+- **Cascading deletes** remove dependent records when their parent is removed.|806 824 829 855 859
+- Valid relationships help queries return accurate and complete results.|801 806
+? 824|通则与库内例子各最多 2 分，总共 3 分
+$ PLACEMENT(__PlacementID__, ~~StudentID~~, ~~CompanyID~~, StartDate, EndDate, Complete)|824
+- **PLACEMENT.CompanyID** must refer to a valid **COMPANY.CompanyID**.|824
+- With cascade update, changing CompanyID in COMPANY changes the matching values in PLACEMENT.|824
+- With cascade delete, removing a STUDENT row removes that student’s related PLACEMENT rows.|824
+= 图书馆题可解释外键必须有有效主键对应，避免借阅记录指向不存在的书或学生。|829
+! 只背“保持一致”不能包办 3 分。w24·13 的三个给分位是强制参照完整性、级联更新或删除、外键有对应主键。|859
+& 级联取决于约束设置。禁止删除仍被引用的记录也能维护参照完整性。
+# 8.1a|Reading an E–R diagram|关系方向与多对多拆分|理解
+> 两边分开问。固定一个 A，最多对应几个 B？再固定一个 B，最多对应几个 A？图中橙色分叉贴近“多”的一端，普通线端是“一”。
+? 787|每种关系举一个符合商店规则的例子
+@ Cardinality 基数§Tables 实体对§Why 题设依据
+: 1:1 一对一§CUSTOMER — LOGIN_DETAILS§Only the current login details are kept. Payment details also fit.|787
+: 1:M 一对多§CUSTOMER — ORDER§One customer can place several orders.|787
+: M:M 多对多§ORDER — PRODUCT§An order can contain several products. Each product can occur in several orders.|787
+- A direct **many-to-many** relationship needs a linking table in this design.|788 820
++ Give each original table a one-to-many relationship with the linking table.|820
+* CHARACTER CHARACTER_ITEM ITEM|1>2 3>2
+= One character may own many items. The same item can be bought for different characters. Each linking row identifies one such pairing.|820
+? 828|关系各 1 分，用文字解释须交代两个方向
+* PLAYER CHARACTER GROUP|1>2 2=3
+- One player can create many characters, each of which has one creator.|828
+- A group can contain many characters, and a character can join many groups.|828
+! 本题问概念关系，第二条可直接写 M:M，MS 也接受 PLAYER 与 GROUP 的 M:M。先按文字评分，图可辅助说明。要求实现规范化关系时再加关联表。|828 788
+# 8.1a|From keys to relationships|写方向也写键的连接|应用
+? 795|主键、外键、两个方向各 1 分
+- **StaffID** is the primary key of STAFF.|795
++ It is referenced by the foreign key **StaffID** in DEVICE.|795
+- One staff member may have many devices.|795
+- Each device belongs to only one staff member.|795
+= 同一写法换对象。SHIP 到 CONTAINER 为 1:M，SHIP 的主键 ShipID 由 CONTAINER 的同名外键引用。|825|2 分
+? 827|两组关系 2 分，正确配键与解释机制各 1 分
+@ Order in the question 题目顺序§Degree 关系§Implementation 怎样关联
+: CUSTOMER → BORROW§1:M§CustomerID in BORROW can repeat. Each value refers to one CUSTOMER primary key.|827
+: TOY_INSTANCE → TOY§M:1§Many individual toys can share one ToyID. This foreign key refers to TOY.ToyID.|827
+= **EXAM → EXAM_QUESTION** 是 1:M。**PERFORMANCE → SHOW** 是 M:1，同一剧目可以有多场演出。|808 809
+? 814|每组关系与主外键各 1 分，合计最多 6 分
+* CUSTOMER JOB JOB_EMPLOYEE / . LOGIN_DATA EMPLOYEE|1>2 2>3 6>3 6-5
+- CUSTOMER 1:M JOB. The customer’s primary key is a foreign key in JOB.|814
+- EMPLOYEE 1:1 LOGIN_DATA. The employee’s key is a foreign key in LOGIN_DATA.|814
+- JOB and EMPLOYEE each have a 1:M relationship with JOB_EMPLOYEE. Their primary keys are foreign keys there.|814|两组最多 4 分
+& 实现 1:1 时，可让 LOGIN_DATA 中的员工外键同时唯一。普通外键本身只保证有匹配值。
+# 8.1a|E–R diagrams by pattern|找出共同的多端|理解
+> 先圈出所有引用别人主键的字段。两个外键在一张表时，两条分叉常常都落在这里。下面按题意重新布局，表的位置不会改变关系。
+? 793|演员和电影各自有多条出演记录
+* ACTOR FILM_ACTOR FILM_FACT|1>2 3>2
+? 807|两条关系全部正确才得 1 分
+* TUTOR COURSE_SCHEDULE COURSE_INFORMATION|1>2 3>2
+? 823|每条一对多 1 分
+* STUDENT PLACEMENT COMPANY|1>2 3>2
+? 826|三个外键指向三张不同的表
+* . PRODUCT . / CUSTOMER COMPLAINT STAFF|2>5 4>5 6>5
+= COMPLAINT 每行记录一项投诉。客户、产品、职员可以分别对应多条投诉。三条线都在 COMPLAINT 一侧分叉。|826
+! 表名里有没有下划线不能决定哪端是“多”。看题干允许的次数和键的引用。|793 807 823 826
+# 8.1a|E–R diagrams with four tables|四张表的连线与多画扣分|理解
+? 791|顾客购买，明细再连植物
+* CUSTOMER PURCHASE / PLANT PURCHASE_ITEM|1>2 2>4 3>4
+? 796|客户办派对，照片还对应相机
+* CUSTOMER PARTY / CAMERA_DATA PHOTO_DATA|1>2 2>4 3>4
+? 811|维修与零件通过明细联系
+* CUSTOMER REPAIR / PART REPAIR_PART|1>2 2>4 3>4
+? 817|每条 1 分，多画任何一条最多 2 分
+* CUSTOMER CUSTOMER_CARD_DATA / ORDER ORDER_ITEM|1>2 1>3 3>4
+! 最后一题付款卡属于顾客，明细属于订单。原表没有让订单关联到某一张付款卡，不要凭生活经验再补连线。|817
+# 8.1a|Orders, items and suppliers|同类五表图的两种给分|应用
+? 804|4 条关系共 3 分
+* CUSTOMER SHOP_ORDER ORDER_ITEM / . SUPPLIER ITEM|1>2 2>3 6>3 5>6
+- One CUSTOMER can place many SHOP_ORDER records.|804
+- One SUPPLIER can supply many ITEM records.|804
+- Both SHOP_ORDER and ITEM have one-to-many links to ORDER_ITEM.|804|两条合计 1 分
+? 822|4 条关系各 1 分
+* CUSTOMER ORDER ORDER_PRODUCT / . SUPPLIER PRODUCT|1>2 2>3 6>3 5>6
+@ From 一端§To 多端§Check 核对
+: CUSTOMER§ORDER§顾客可以反复下单。|822
+: ORDER§ORDER_PRODUCT§一张订单有多行明细。|822
+: PRODUCT§ORDER_PRODUCT§同一产品可以出现在不同订单中。|822
+: SUPPLIER§PRODUCT§一名供应商提供多款产品。|822
+> 画完后固定任意一行明细。它只指向一张订单和一种商品，因此两条关系的多端都要落在明细表。
+# 8.1b|Normal forms|逐层判断依赖|理解
+> 遇到拆表，先写出一行究竟记录什么，圈出能唯一确认这一行的最少字段，再追问其他字段依赖谁。
+@ Stage 阶段§Condition 条件§What to inspect 看哪里
+: **1NF**§Values are atomic. There are no repeating groups of attributes. [[831 832 833 834 836 838 844]]§同一格是否塞了多个答案？是否横着重复一整组字段？
+: **2NF**§The table is in 1NF and has no partial key dependencies. [[831 832 833 834 836 844]]§复合键拆开后，非键列是否只靠一部分就能确定？
+: **3NF**§The table is in 2NF and has no transitive dependencies of non-key attributes. [[830 831 832 833 834 844]]§某个非键字段是否通过另一个非键字段才能确定？
+= w21·12 按题面顺序，去掉 partial key dependencies 勾 **1NF → 2NF**，去掉 repeating groups 勾 **0NF → 1NF**，去掉 non-key dependencies 勾 **2NF → 3NF**。|831
+! s23·11 的连线必须全对。1NF 连无重复组，2NF 连无部分依赖，3NF 连卷面剩下的 fully dependent on the primary key。单独解释 3NF 时补 no transitive dependencies。|836 833
+? 832|最高范式 1 分，说明最多 2 分
+= **3NF**. Mark depends on both StudentID and TestID. There are no repeating groups or transitive dependencies.|832
+? 830|必须有库内实例
+= **In 3NF**. Non-key fields depend on the whole key and not on other non-key fields. In CUSTOMER, the customer details depend on CustomerID.|830
+! w25·11 还接受没有直接多对多关系。该卷把无部分依赖、无非键依赖列作同一给分位，另写无重复组。|844
+# 8.1b|Removing repeating groups|从不规范的原表到 1NF|理解
+? 838|问题、对应字段、原子性和修改方法
+- Identify a repeating group in the student record.|838
+- The repeated fields are **Subject** and **SubjectCode**.|838
+- Make each field atomic.|838
++ Split StudentName into FirstName and LastName in this design.|838
+- Identify a primary key for the revised table.|838
+> 从同一名学生的一串课程中取一对课程名与课程代码，单独写一行。再换下一对。下面用题中第一名学生示范，学生编号为自拟。
+@ StudentID 学生§FirstName 名§LastName 姓§Subject 科目§SubjectCode 科目号
+: S01§Yuwei§Chen§English§EN
+: S01§Yuwei§Chen§Maths§MA
+: S01§Yuwei§Chen§Computer Science§CS
+& 仅摘出与拆分相关的列。原表的 DateOfBirth 和 TutorGroup 也要保留。若每人每科仅一行，可用 (StudentID, SubjectCode) 作主键。题目只要求 1NF。
+? 843|订单有多件商品，说明直接放进订单表的问题
+- With a single set of item fields each order could hold only one item.|843
+- Storing more items this way would repeat groups of attributes in ORDER.|843
+- This violates 1NF, leaving the database unnormalised.|843
+> 订单表一行代表一次下单。明细表一行代表订单中的一项。问为什么要拆开时，把两种记录的含义说清。
+# 8.1b|Where each field belongs|租车与冰淇淋批次拆表|应用
+& 以下关系模式用实线标主键、虚线标外键。新增编号为可用设计示例。字段名称沿用题目。
+? 837|只要三张表、主键下划线、两个外键、原字段归位各 1 分
+$ CAR(__CarRegistration__, CarModel, CarColour)↵CUSTOMER(__CustomerID__, CustomerFirstName, CustomerLastName,↵         EmailAddress, TelephoneNumber)↵BOOKING(__BookingID__, ~~CarRegistration~~, ~~CustomerID~~, StartDate, EndDate)|837
+* CAR BOOKING CUSTOMER|1>2 3>2
+- Vehicle details depend on the registration. Customer details belong in CUSTOMER.|837
+- BOOKING links a customer to a car and records the start and end dates.|837
+! 题干要求用原有字段名。MS 新增了 BookingID 和 CustomerID 作标识符，不能用 CustomerFirstName 当作唯一顾客标识。|837
+? 842|只处理 BATCH，不能写入 CUSTOMER 或 SALE
+$ ICE_CREAM(__IceCreamID__, Type, Flavour, Size, SellingPrice)↵BATCH(__BatchID__, ~~IceCreamID~~, EndDate)|842
+- Give the product table a primary key. Store the matching foreign key in BATCH.|842
+- Keep the product description and price with the product, and the end date with its batch.|842
+> 样本里同款香草冰淇淋有两个批次。类型、口味、大小和售价随产品，保质到期日随批次，先用这两行判断字段归属。
+# 8.1b|One row per association|树的位置和答题分数放在哪里|应用
+? 835|选择一条完整路线，最多 3 分
+- Remove the direct many-to-many relationship between OWNER and TREE.|835
+- Remove TreeID and TreePosition from OWNER.|835
+- Add a linking table holding OwnerID, TreeID and TreePosition.|835
+- Use OwnerID and TreeID together as the primary key.|835
+$ OWNER(__OwnerID__, FirstName, TelephoneNo)↵TREE(__TreeID__, ScientificName, MaxHeight, FastGrowing)↵OWNER_TREE(__OwnerID__, __TreeID__, TreePosition)|835
+= OWNER_TREE 中两个带实线的字段也分别是外键。MS 也允许为关联表新增一个命名主键。|835
+~ 第二套 MS 路线把 TreePosition 和 OwnerID 放进 TREE。另建树种表，保存 ScientificName、MaxHeight、FastGrowing，以 ScientificName 或合适编号为主键。|835
+? 839|三表 3NF，共 6 分
+$ USER(__Username__, Email, DateOfBirth, Rating)↵QUIZ(__QuizID__, Date, Filename)↵USER_QUIZ(__Username__, __QuizID__, Score)|839
+- Username identifies a user. Store the user’s email, date of birth and rating there.|839
+- Give each quiz an identifier and retain its date and file name.|839
+- Each linking row records one user’s score for one quiz.|839
+- The two identifiers form the composite key and also reference their parent tables.|839
+= MS 也可选唯一的日期或文件名识别测验，或用年龄表示年龄条件。更换主键时要同步修改关联表外键。|839
+> Rating 跟用户走，Score 跟这名用户做的这次测验走。两个相同的数字可能放在不同的表，判断依据是它依赖谁。
+# 8.1b|Extending an existing design|报考逐题成绩与剧院座位|应用
+> 两题都先有一次事件，再有这次事件下的多条明细。原题已给的表尽量复用。下列新增表名和编号是按各自 MS 要求设计的示例。
+? 840|补学生、报考关系、逐题分数，最多 5 分
+$ STUDENT(__StudentID__, StudentName)↵ENTRY(__EntryID__, ~~StudentID~~, ~~ExamID~~)↵QUESTION_MARK(__EntryID__, __ExamQuestionID__, Mark)|840
+- STUDENT identifies each student.|840
+- ENTRY links the student’s primary key to an ExamID from EXAM.|840
+- QUESTION_MARK links an entry to a row in EXAM_QUESTION and stores the mark for that question.|840
+* STUDENT ENTRY EXAM / . QUESTION_MARK EXAM_QUESTION|1>2 3>2 2>5 6>5 3>6
+= ENTRY 表的两个外键分别指学生与考试。最后一表两个主键组成字段也同时是外键，逐题分数才不会混在一起。|840
+? 841|一张预订单可包含多个座位，最多 5 分
+$ CUSTOMER(__CustomerID__, FirstName, LastName, Email)↵BOOKING(__BookingID__, ~~CustomerID~~, ~~PerformanceID~~)↵BOOKING_SEAT(__BookingID__, __SeatID__)|841
+- BOOKING refers to the customer and one scheduled PERFORMANCE.|841
+- BOOKING_SEAT links each booking to the selected SEAT records.|841
+* CUSTOMER BOOKING PERFORMANCE / . BOOKING_SEAT SEAT|1>2 3>2 2>5 6>5
+! 一部剧可有多场，订的是某场演出。用 PerformanceID 连接，不能只给 ShowID。最后一表的两个字段也分别引用原表。|841
+# 8.1b|Design a library database|按 6 分要求检查借阅设计|应用
+? 845|三表设计，实线主键，虚线外键
+$ STUDENT(__StudentID__, FirstName, LastName, Class)↵BOOK(__BookID__, Author, Title, Category, Pages)↵BORROW(__BorrowID__, ~~StudentID~~, ~~BookID~~, DateBorrowed, Late)|845
+* STUDENT BORROW BOOK|1>2 3>2
+## Check against the question · 一项一项验收
+- Give the three tables meaningful names.|845
+- Choose a suitable primary key for each table.|845
+- BOOK includes the author, title, category and number of pages.|845
+- STUDENT includes both parts of the student’s name and their class.|845
+- BORROW includes both identifiers, the borrowing date and a way to record lateness.|845
+- Mark both foreign keys in BORROW and match them to their parent keys.|845
+! MS 拒绝书名或姓名作主键。可使用合适的复合借阅键，也接受记录借出、应还及实际归还日期以判断逾期。|845
+> 同一个学生可以在不同日期再借同一本书。只用 (StudentID, BookID) 无法分辨两次借阅，示例另用 BorrowID。题目规定 14 天，Late 可以用布尔字段表示。
+? 829|沿用上面的数据库写 2 分
+= Every StudentID and BookID in BORROW must refer to an existing student and book. This prevents orphaned borrowing records.|829|2 分
+# 8.2|Data dictionary and logical schema|数据字典与逻辑模式|主记
+@ Feature 特征§Data dictionary 数据字典§Logical schema 逻辑模式
+: Meaning 含义§Stores **metadata**, or data about the data. [[848 849 850 854 856 858 866]]§Models the logical structure of the database. [[849 851 852 856 858 866]]
+: Contents 内容§Describes the characteristics of the stored data. [[854 858]]§Shows entities, attributes and relationships independently of a particular DBMS. [[851 856 858 866]]
+: Use 用途§Records the definitions below. [[846 848 850]]§Models the situation and guides physical design. [[851 858]]
+: Example 示例§The type and validation rule of a field. [[848 850 858 862 866]]§An E–R diagram can represent the design. [[849 851 858]]
+## Items stored · 名称要写完整
+- **Table names** and **field names**.|846 848 849 850 854 858 o115|s21·11/13 分列
+- The **data type of each field**.|846 848 850 854 858 862 866 o115
+- **Validation rules** for fields.|846 848 850 858 862 866
+- **Primary keys** and **foreign keys**.|846 848 849 850 858 866 o115|s21·11/13 分列
+- **Relationships** between tables.|846 848 850 858 862
+- **Views**.|862
+! s25·13 已给属性名、表名、主键和外键。另写 relationships、views、validation rules 或字段的数据类型，四选三。|862
+? 866|两项新例子合计 1 分，其余 4 空各 1 分
+= **data dictionary → primary keys / validation rules → logical → access rights → developer interface**。中间斜线在这里代表两个分别填写的例子。|866
+! 每空只看首答。表名、字段名、关系已给定。metadata 不能代替名称或实例。key 不够具体，data type 要写成 data type of each field。|866
+# 8.2|DBMS tools|数据字典实例、查询处理与开发界面|主记
+## Query processor · 从条件到结果
+- Accept search criteria from the user.|853 856
+- Process the SQL query and retrieve data meeting the criteria.|849 853 856
+- Organise and return the results for display.|853 856
+## Developer interface · 建立和维护对象
+- Create, modify and delete tables and other database objects.|849 856 863 864
+- Define or change relationships.|864
+- Create forms for data entry.|849 856 863 864 866
+- Add controls such as drop-down boxes and buttons.|863 864|s25·13 举例可另得 1 分
+- Design reports to present output in an organised way.|849 856 863 864 866
+- Add menus for choosing actions or running queries.|863 864
+- Inspect stored data and metadata.|864
++ Create and run SQL queries to do so.|864
+= s22·12 的六空依次为 **data dictionary → field names → primary keys → logical schema → query → interface**。第 2、3 空可互换。|849
+? o115|已给字段名、主键和验证规则，写三组内容和用途
+@ Item 内容§Purpose 用途
+: Table names 表名§Identify the tables.|o115
+: Foreign keys 外键§Identify links between tables.|o115
+: Field data types 字段类型§Prevent entry of data of the wrong type.|o115
+: Access rights 权限§Specify different levels of access.|o115
+~ 该旧卷还有 passwords 配合只允许授权人员访问的说法。|o115
+& 这条旧卷答案不能推出应在数据字典保存明文密码。优先用前三组。
+# 8.2|Data protection in a DBMS|按题目限制选择保护方法|应用
+## Data security · 方法和作用配对
+- **Access rights**. Give accounts permission to read, edit or have no access to particular tables.|847 857 860 865 866
+- **Views**. Limit the visible rows or fields to those a user needs.|847 857 860 865
+- **Authentication**. A password, biometric check or second factor limits unauthorised access.|860 865
+- **Encryption**. Convert the data to ciphertext.|857 860 865
++ Only a holder of the decryption key can understand the stored contents.|857 860 865
+- **Scheduled backups**. Store regular copies in a separate location.|857 865
++ Restore the data after loss or damage.|857 865
+- **Record or table locking**. Prevent conflicting simultaneous changes.|857
++ One user’s update is not overwritten by another.|857
+? 847|车店经理只可访问所辖店铺
+= Give each manager a separate account. Assign the required read/write permissions and a view restricted to the manager’s shops.|847
+? 860|游戏 USER 表，每组 1＋1，写两组
+= Restrict permission to read or edit USER. Give other users a view that excludes USER data.|860
+! w23·12 排除身份认证，只列名称最多 2 分。w25·13 要两种措施，说明必须落在顾客资料上。|857 865
+## Data integrity · 题目切换到完整性时
+- Keep data consistent by enforcing referential integrity and cascading appropriate changes.|855 859 861
+- Apply validation rules and verification procedures.|738 855 861
+- Normalise the database.|861
+> 安全题先找“谁能读写、丢了怎样恢复”。完整性题先看错误资料能否写入、相关记录会不会互相矛盾。
+# 8.2|Backup decisions|把备份安排和理由配成三组|应用
+? o20|学校数据库，三项决定与理由各 1 分
+## When and where · 频率、时段和位置
+- **Frequency**. Back up at the end of every day.|o20
++ Student progress can change daily, so recent changes need protection.|o20
+- **Time of day**. Schedule the backup overnight.|o20
++ Users are unlikely to need the database then.|o20
+- **Location**. Keep a copy off site.|o20
++ Damage to the school building would not destroy both copies.|o20
+## Other decisions · 同一题的其他可选安排
+- **Medium**. Choose storage with enough capacity, such as an external hard drive.|o20
+- **Scope**. Copy changed files because many files remain unchanged on a given day.|o20
+- **Responsibility**. Assign the task to a named person so it is not overlooked.|o20
+- **Procedure**. Document the steps and ensure that staff understand them to avoid missing files.|o20
+! 每个决定必须有对应理由。每天备份解决更新频率，夜间备份解决使用冲突。单独写 daily at night 不会自动形成两组完整解释。|o20
+= 在 9618 题里，定期、自动、异地保存和数据丢失后的恢复是可以组合使用的说明。|857 865
+& 如果只复制有变动的文件，恢复时还需要相应的基础副本。
+# 8.3|Choosing the SQL operation|从题目动词判断改结构还是改数据|理解
+> 先说清操作对象。是创建整个库，还是表的结构发生变化，还是只增删改表中的行？以下按考纲第 26–27 页与真题写法归类。
+@ Purpose 任务§SQL pattern 要用的语句§Question clue 看题里的对象
+: **DDL** 建库§⟨CREATE DATABASE⟩§给出整个数据库的名字。 [[867 889]]
+: **DDL** 建表§⟨CREATE TABLE⟩§给出一组字段及样本，要求定义整张表。 [[874 894 896 912]]
+: **DDL** 改表§⟨ALTER TABLE … ADD⟩§加一个字段或在现有表上增加键约束。 [[873 892 895 915]]
+: **DML** 读行§⟨SELECT … FROM⟩§要查询结果、统计或排序。 [[875 897 913]]
+: **DML** 加行§⟨INSERT INTO … VALUES⟩§给定一条新记录的实际值。 [[871 882 906]]
+: **DML** 改值§⟨UPDATE … SET … WHERE⟩§指定现有记录，要改变它的若干值。 [[905 916]]
+: **DML** 删行§⟨DELETE FROM … WHERE⟩§按条件移除整行。 [[908]]
+## Database names · 一分题
+SQL 867
+SQL 889
+! 数据库名紧跟 DATABASE。s26·13 把 DATABASE 分写成两个词是一个错误。|919
+& 下列 SQL 用来逐题练习。日期界定符、布尔值、货币类型和保留字表名依卷面。不同题的同名表结构可能不同。练习区展开每一道 SQL 题都能看到完整示例或逐行改正。
+# 8.3|Data types in CREATE TABLE|先用样例排除错误类型|理解
+@ Example 样本§Type 类型§Reason 判断依据
+: 0123、0035§CHAR(4)§BirdID 是编号，保留前导零。 [[885]]
+: 15B5L、3F§VARCHAR(5)§HouseID 长短不一，且可能含字母。 [[868]]
+: RemoteWorker§BOOLEAN§样本用 Yes / No，题目按逻辑值处理。 [[912]]
+: Mark、Quantity§INTEGER§记录整数分数或件数。 [[874 898]]
+: MonthlyCost§REAL§444.50 有小数部分。 [[868]]
+: ShowDate、StartTime§DATE、TIME§日期和时间分成两列。 [[896]]
+? 868|按正确补完的行给分
+SQL 868
+= 按空填 **TABLE RENTAL → VARCHAR → REAL → PRIMARY KEY**。题面已经给了 (5)、(RentalID) 和 NOT NULL。|868
+~ MonthlyCost 还接受 CURRENCY。|868
+? 885|表和括号、编号类型、另外两列类型、主键
+SQL 885
+& Name、Size 的长度是按样本选择的示例，MS 允许合适的字符类型。不要把样本的最长名字当作固定考点。
+# 8.3|Column and key constraints|建表时把约束写在括号内|应用
+? 874|表与括号、两个整数、TestID 类型、复合主键、两个外键
+SQL 874
+> 一行是某人参加某次测试的结果。主键只有一个，由两列组成。两个外键分别回到 STUDENT 和 TEST。
+? 898|两个编号、数量、约束和复合主键
+SQL 898
+! RepairNumber 样本有 0022。键的定义也要放在 CREATE TABLE 的圆括号内。各项用逗号分隔，最后一条约束后不加逗号。|898
+? 896|表框架、字段与类型、主键、外键各 1 分
+SQL 896
+= PerformanceID 的样本是 0001，ShowID 有 MK12。都是标识符，不拿来运算。|896
+# 8.3|Using sample data in a definition|按卷面字段逐项验收|应用
+? 894|三项各 1 分，所有字段与类型及逗号合为一项
+SQL 894
+= ExamID 的样本以 00 开头。Level 与 TotalMarks 才是整数。|894
+? 912|完整括号及逗号、两组字段类型、主键
+SQL 912
+= Department 示例只有 E、A、F。允许把 PRIMARY KEY 直接写在 StaffID 的定义中。|912
+? 902|表、字符类、合适约束、其余类型、主键各 1 分
+SQL 902
+! w24·13 先定义题目给的原 BATCH，下一小问才拆表。SellingPrice 这里沿用 MS 的货币类型。|902 842
+& 考纲列出的类型有 CHARACTER、VARCHAR(n)、BOOLEAN、INTEGER、REAL、DATE、TIME。遇到题面只允许选清单里的类型时，从该清单选。
+# 8.3|ALTER TABLE|新增字段、加键与删列|理解
+## New column · 给已有表加字段
+? 873|改哪张表、字段名、数据类型各 1 分
+SQL 873
+@ Existing table 表§Column definition 新字段§What it records 含义
+: DEVICE§⟨ADD Returned BOOLEAN⟩§是否归还设备。 [[879]]
+: CONTAINER§⟨ADD InspectionDate DATE⟩§上次检查日期。 [[910]]
+: PHOTOGRAPH§⟨ADD Resolution VARCHAR(11)⟩§包含乘号或分隔符的分辨率。 [[884]]
+~ Resolution 还接受 TEXT。|884
+= 一次加两列时，w22·11 给分按表名、整数列和日期列拆开。|881
+SQL 881
+## Existing column · 字段已有，只差约束
+SQL 892
+SQL 895
+- Alter the table containing the foreign key. Reference the parent table and its primary key.|892 895
+? o121|在已有表上添加主键，表与约束各 1 分
+SQL o121
+~ 旧 MS 还接受 ADD UNIQUE。|o121
+& UNIQUE 不能完整代替 PRIMARY KEY 的定义。问主键直接写 ADD PRIMARY KEY。
+## Drop a column · 删列
+SQL o120
+! DROP 在此删属性，DELETE FROM 删记录。两种操作的对象不同。|o120 908
+# 8.3|INSERT INTO|按列名和类型放入新记录|应用
+? 871|空格分别填 INSERT INTO 与 VALUES
+SQL 871
+= 车牌、厂牌、型号、价格、店铺编号按 CAR 的列顺序排列。价格是数值。|871
+? 882|插入对象、VALUES 的格式与值、顺序各 1 分
+SQL 882
+- Keep the two text values in quotation marks and the real and Boolean values unquoted.|882
+= 如果省略列名，所有值仍须跟原表的字段顺序一致。|882 906
+? 906|三段文本同一分，数量和价格同一分
+SQL 906
+! ProductID 是 ⟨'002323'⟩，不能丢开头的 00。ProductName、SupplierID 也要引号。50 和 5.00 放入数量和价格两列，不能对调。|906
+~ MS 的两个示例写成 ⟨'Blue ball point 2 mm'⟩。QP 第 15 页在 2 和 mm 之间没有空格，以上跟题面。|906
+> 先用手指从左到右把列名与每个值对齐，再检查引号。不要因为编号看起来全是数字就改为整数。
+# 8.3|UPDATE and DELETE|改字段值与删记录|应用
+? 905|表、两个新值、筛选条件各 1 分
+SQL 905
+! SET 里用逗号分开赋值，WHERE 里用引号保留角色编号的前导零。|905
+## Linked questions · 前后两问的类型必须一致
+? 915|加列 2 分，顺序错或多出语句最多 1 分
+SQL 915
+? 916|改表内值 3 分，顺序错或多出语句最多 2 分
+SQL 916
+= 两问是一套。字符型 ⟨CHAR(3)⟩ 配 ⟨'Yes'⟩。若定义为 ⟨BOOLEAN⟩，则写 ⟨SET Returned = TRUE⟩。|915 916
+! MS 前一问举 BOOLEAN，后一问示例用字符串。评分说明要求实际赋值匹配上一问类型，不能把两个示例直接拼到一起。|915 916
+## Delete complete records · 删除整条记录
+? 908|DELETE FROM 与表名 1 分，条件 1 分
+SQL 908
+> 读一遍 WHERE。它决定哪些行发生变化。核对的是“已完成”还是“未完成”，以及题目要改字段还是删整行。
+# 8.3|COUNT, SUM and AVG|总行数、总件数和平均值|理解
+> 每一行如果已经代表一次记录，就数行。每行另有数量列，题目要商品总件数就把数量相加。别只凭题目中有 total 就选 SUM。
+? 872|四空各 1 分，订单号需要引号
+SQL 872
+? 875|函数与字段、查询与表、测试条件各 1 分
+SQL 875
+? 891|统计、别名、表、严格晚于，各 1 分
+SQL 891
+! after 用 >，不包含当天。要求结果有合适名称时用 AS 给计算列命名。日期字符串沿用本卷示例。|891
+## Prefix matching · 通配符放在前缀后
+SQL 880
+= 填空依次是 **COUNT → PhotoID → PHOTO_DATA → 'CAN%'**。本卷也接受 ⟨'CAN*'⟩。|880
+SQL 883
+= 四空为 **COUNT → TelescopeID → CompanyID → 'HW%'**。统计对象是望远镜，筛选条件却是公司编号。|883
+& 例如有两条明细，Quantity 分别是 3 和 5。COUNT(Quantity) 为 2，SUM(Quantity) 为 8。COUNT(字段) 只计该字段非空的行。
+# 8.3|Combining conditions|日期边界、布尔值与文本|理解
+## Either or both? · 任一满足还是同时满足
+SQL 887
+= 马的等级只能取一个值。题目接受初级或中级，两个条件用 **OR**。|887
+? 909|COUNT、别名、基本筛选、其余两个条件各 1 分
+SQL 909
+! 学生、公司、已完成三项必须同时成立。只按 StudentID 和 CompanyID 筛选还会算入未完成记录。|909
+## Same table name, different data · 两份发票表不要串用
+SQL 899
+SQL 900
+= w24·11 找未支付的金额，用 **AmountDue** 与 **FALSE**。w24·12 样本 Paid 存 Y/N，用 **Amount** 与 **'Y'**，日期要覆盖整年。|899 900
+## Date boundaries · 两端都包含
+SQL 901
+SQL 877
+~ s22·12 另接受 BETWEEN 连接首尾日期。该卷也给过把 ReleaseDate 与月份文字直接作等值比较的写法。|877
+& 日期字段上优先给出明确的起止日期。#日/月/年# 是这些题采用的日期格式。比较另一年度时两端要同时更换。
+# 8.3|INNER JOIN|联表时先找成对的键|理解
+> 圈出要显示的列和要筛选的列。若它们分属两张表，先找共同标识，再分别写连接条件和业务条件。
+? 876|依据题面保留 INNER JOIN 框架，逐空 1 分
+SQL 876
+= 四空为 **FILM_ACTOR.ActorID → FILM_FACT → FILM_ACTOR.FilmID → 'Cinderella'**。第一空也可简写 ActorID。|876
+? 878|统计某位员工拥有的设备，逐空 1 分
+SQL 878
+= **COUNT → STAFF → ON → AND**。StaffID 用来联表，FirstName 和 LastName 用来选人。|878
+? 869|姓名、两个表、押金条件、联结各 1 分
+SQL 869
+! 本题表中 DepositPaid 为 BOOLEAN，MS 使用 No。题目要未付款的两列姓名。|869
+& 可用 INNER JOIN … ON，也可在 FROM 中用逗号列出两表并在 WHERE 中写等值连接。需要额外筛选时再用 AND 连接。两种形式选择一种写完整。
+# 8.3|Joining before an aggregate|两张表，求一个总数|应用
+? 890|合计数量、两个表、连接键、顾客条件各 1 分
+SQL 890
+= OrderNo 把订单与明细连起来。Quantity 在 ORDER_ITEM 里，顾客条件在 SHOP_ORDER 里。|890
+? 904|计数 1 分，表与联结共 1 分，用户名条件 1 分
+SQL 904
+! 题目只要 KAT123 这个玩家买的物品总数。每个角色的物品都在统计内，没有要求按 CharacterID 分组。|904
+? 911|COUNT、两张表、连接、船名各 1 分
+SQL 911
+= 要数的是集装箱，筛选条件却是船名。用 ShipID 联结，不能拿船名连 ContainerID。|911
+> 三题都是两个表。第一题加数量列，后两题数符合条件的记录。没有“分别对每一个……”时，先检查结果是否应该只有一个值。
+# 8.3|GROUP BY|问每一组时该按谁分|理解
+## One table · 一张表的分组
+SQL 870
+= 按题卷的空格补 **RegistrationNumber → CAR → GROUP BY**。原查询只要求返回计数。|870
+SQL 893
+= 此题另外要求显示玩家编号。SELECT 里写 PlayerID，GROUP BY 也用 PlayerID。|893
+## Two tables · 连接后分组
+? 886|原题用逗号列两表，五空各 1 分
+SQL 886
+= **COUNT → BIRD_SEEN → BIRD_SEEN.PersonID → BIRD_SEEN.BirdID → GROUP BY**。先选 J_123 的观察，再按 Size 分组。|886
+? 897|计数与别名、表、联结、选出并分组剧名
+SQL 897
+! 问演出场数，COUNT 的字段要来自 PERFORMANCE。问的是每一个剧目，SELECT 和 GROUP BY 要保留 Title。|897
+> 先想结果一行代表什么。每位玩家一行就按玩家分组，每种体型一行就按 Size 分组。总数列的别名只是标题。
+# 8.3|Grouped customer totals|按顾客统计，别混用选列和筛选|应用
+? 903|所选三项含别名共 1 分，另看连接、条件和分组
+SQL 903
+= **Paid** 表示是否付款。题干虽另外解释了 Complete，本问没有要求只取已完成的订单。|903
+? 907|姓名与带标题的计数、连接、未取、按顾客分组
+SQL 907
+= 此题看 **Collected**。每行是一张订单，直接数 OrderID。|907
+? 914|姓名、编号、总天数缺一不给选列分，另有别名、联表和分组
+SQL 914
+! **CustomerID** 在两表同名，必须带表名。s26·11 示例二在 INNER JOIN 前多了逗号，评分说明禁止混用两套联表形式，示例已去掉该逗号。|914
+~ 这三题 MS 可按顾客 ID 分组，s25·13 也接受姓名。上例把姓名和 ID 都列入，避免把同名顾客放进一组。|903 907 914
+& 题面沿用 ORDER 作表名。实际数据库中它可能是保留字，需要按采用的 SQL 方言给表名加标识符引号。
+# 8.3|ORDER BY with and without grouping|筛选、分组和排序的先后|应用
+? 913|只选三列，另给两表、连接、边界、降序各 1 分
+SQL 913
+= 要求只显示商品编号、名称、投诉详情。Rating 参与筛选与排序，不能擅自加到结果列。5 也包括在内。|913
+? 918|姓名与计数、别名、联结、分组、按 ID 降序
+SQL 918
+! 最后一行要求 **PLAYER.PlayerID DESC**。写成按角色数量排序会改掉题意。只有 PlayerID 在两个表都出现，必须说明来自哪张表。|918
+? 920|名称与计数、别名、联结、分组、按名称升序
+SQL 920
+= 按系名排序是 **ASC**，该卷示例也认可省略 ASC。可用合适的另一列名替代 SubjectCount。|920
+~ s26·12 的 MS 示例按 PlayerName 单独分组。s26·13 另接受按系 ID 分组、用逗号和 WHERE 连接、别名在前的赋值写法，或将 == 用作相等比较。|918 920
+& 上面的玩家示例以编号和姓名共同分组，让重名玩家保持分开。改写原卷时要保留原来的排序字段与方向。
+# 8.3|Correcting SQL|逐行改错与评分限制|理解
+? 888|四处修改分别计分
+SQL 888
+- Replace SUM with **COUNT** to count riders.|888
+- Qualify the two **StudentID** fields so that the tables are joined.|888
+- Replace OR with **AND** before the date condition.|888
+- Put quotation marks around **'Beginner'**.|888
+? 917|只写错误行号与相应正确行，配对各 1 分
+SQL 917
+= 02 样本 00123 要保留 0。05 原表字段叫 Level。08 主键字段需要括号。09 要指出引用的 PLAYER 表与 PlayerID。|917
+! 02 多写 NOT NULL 可忽略，05 和 08 不能多写。示例第 08 行保留逗号，因为下一行还有外键。|917
+? 919|四组行号和改正，每组 1 分
+SQL 919
+= 01 DATABASE 合写。03 NONULL 改为 NOT NULL。04 缺少逗号。07 REFERENCES 后要补表名。|919
+! 第 04 行不能擅自加 NOT NULL。题目要求行号时，把正确内容写到对应行，不能只给重新建好的整张表。|919
+> 按顺序检查题面原字段、样本能否装入类型、括号与逗号、键的引用对象。改查询时再检查统计函数、连接和过滤条件。

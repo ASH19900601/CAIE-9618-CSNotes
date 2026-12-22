@@ -1,0 +1,44 @@
+<div class="parityLab">
+<div class="ptitle"><b>偶校验 · w25·12</b> <span>据题面重排 · 计数为演算</span></div>
+<div id="parGrid" class="parGrid" aria-label="偶校验块，点任一位翻转"></div>
+<div class="parBtns"><button id="correctPar">修正原题</button><button id="resetPar">还原题面</button><span>点数字可翻转任意位</span></div>
+<div id="parMsg" aria-live="polite"></div>
+</div>
+<style>
+.parityLab{padding:15px 18px;background:#f3f7fc;border:1px solid #cfdbe9;color:#29496e;font-size:14px}
+.ptitle{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap}.ptitle span,.parBtns span{font-size:13px;color:#506781}
+.parGrid{display:grid;grid-template-columns:2fr repeat(8,1fr) 1.4fr;gap:4px;text-align:center;align-items:stretch;margin:10px 0}
+.parGrid b,.parGrid span{display:grid;place-items:center;font-size:14px;padding:3px 0}.parGrid button{font:600 18px/1.65 Consolas,monospace;border-radius:2px;padding:0;background:white}
+.parGrid .parEdge{background:#e4edf9;color:#234365}.parGrid .parOdd{background:#ffe6c4;color:#7c4108}.parGrid .parCross{color:#92231b;outline:2px solid #b6362a;outline-offset:-3px;border-radius:12px;background:#fff0e9}
+.parBtns{margin-bottom:9px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}.parBtns button{padding:3px 8px}
+@media(max-width:520px){.parityLab{padding:8px}.parGrid{gap:2px;grid-template-columns:42px repeat(8,minmax(0,1fr)) 30px}.parGrid b,.parGrid span{font-size:11px}.parGrid button{font-size:15px}}
+</style>
+<script>
+(()=>{
+const get=id=>document.getElementById(id);
+const paper=['10110111','01110000','00011011','01110100','10100000'];
+let bits;
+function draw(){
+const rows=bits.map(r=>r.reduce((x,y)=>x+y));
+const cols=bits[0].map((v,j)=>bits.reduce((total,r)=>total+r[j],0));
+const odd=x=>x%2?' class="parOdd"':'';
+let html='<b>行／列</b>'+cols.map((v,j)=>'<b'+odd(v)+'>'+(j===7?'校验':j+1)+'</b>').join('')+'<b>1 数</b>';
+bits.forEach((r,i)=>{
+html+='<b'+odd(rows[i])+'>'+(i===4?'校验字节':i+1)+'</b>';
+r.forEach((v,j)=>{
+let status=rows[i]%2&&cols[j]%2?'parCross':(rows[i]%2||cols[j]%2?'parOdd':i===4||j===7?'parEdge':'');
+html+='<button class="'+status+'" aria-label="第'+(i+1)+'行第'+(j+1)+'列，当前为'+v+'" data-cell="'+(i*8+j)+'">'+v+'</button>';
+});
+html+='<span'+odd(rows[i])+'>'+rows[i]+'</span>';
+});
+get('parGrid').innerHTML=html+'<b>1 数</b>'+cols.map(v=>'<span'+odd(v)+'>'+v+'</span>').join('');
+let a=rows.flatMap((x,i)=>x%2?[i+1]:[]),b=cols.flatMap((x,i)=>x%2?[i+1]:[]);
+get('parMsg').textContent=a.length===1&&b.length===1?'若仅有一位出错，定位到第 '+a[0]+' 行、第 '+b[0]+' 列。':a.length||b.length?'有 '+a.length+' 行、'+b.length+' 列不符，无法按单比特错误定位。':'各行各列均满足偶校验。';
+}
+function start(correct){bits=paper.map(s=>[...s].map(Number));if(correct)bits[1][4]=1;draw()}
+get('parGrid').onclick=e=>{if(!e.target.matches('button'))return;const pos=Number(e.target.dataset.cell);bits[Math.floor(pos/8)][pos%8]^=1;draw();get('parGrid').querySelectorAll('button')[pos].focus({preventScroll:true})};
+get('correctPar').onclick=()=>start(true);
+get('resetPar').onclick=()=>start(false);
+start(false);
+})();
+</script>

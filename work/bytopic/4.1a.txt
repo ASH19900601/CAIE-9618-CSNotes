@@ -1,0 +1,96 @@
++348 s25-11 6(a)(ii) [3] 解释 程序员比较 1 GB 与 2 GB RAM，解释容量怎样影响计算机性能
+1 mark each to max 3 • More RAM means more currently running data and instructions can be stored • without needing to use virtual memory • without having to fetch the data from secondary storage first • which has a slower access time • Less latency / delay waiting for instructions / data
+434 s21-12 5(a) [5] 填空 补出协调事件、提供脉冲、传输数据、传输地址、进行算术和逻辑运算的计算机部件
+1 mark for each term correctly inserted The control unit/bus transmits the signals to coordinate events based on the pulses of the (system) clock. The data bus carries data to components, while the address bus carries the address where data is being written to or read from. The arithmetic logic unit/ALU performs mathematical operations and logical comparisons.
+435 s21-12 5(b) [4] 描述 分别描述处理器核心数、时钟频率怎样影响 Seth 的笔记本性能
+1 mark per bullet point to max 3 per factor. max 4 overall. Number of cores: • Each core processes one instruction per clock pulse • More/multiple cores mean that sequences of instructions can be split between them • … and so more than one instruction is executed per clock pulse // more sequences of instructions can be run at the same time • More cores decreases the time taken to complete task Clock speed: • Each instruction is executed on a clock pulse // one F-E cycle is run on each clock pulse • ... so the clock speed dictates the number of instructions that can be run per second • The faster the clock speed the more instructions can be run per second
+436 w21-12 8(a)(ii) [1] 描述 除 MAR、MDR 和 Index Register 外，举出另一种 Von Neumann 专用寄存器
+1 mark for a correct register e.g. Program Counter (PC) Current Instruction Register (CIR) Status register Interrupt register
+437 s22-11 6(b) [2] 解释 指出一个影响计算机系统性能的因素，并说明具体影响
+1 mark for factor 1 mark for impact e.g.  Clock speed…  …higher clock speed means more FE cycles per second  Number of cores…  …means more instructions can be carried out simultaneously  Bus width …  …allows the transfer of more data each time // allows more memory locations to be directly accessed  Cache …  … the higher capacity the more frequently used instructions it can store for fast access
+438 w22-11 5(a) [1] 定义 说明 Von Neumann 模型中 stored program concept 的含义
+Instructions and data are stored in the same memory space / in main memory.
+439 w22-11 5(b)(i) [3] 描述 说明 CPU 中 PC、IX 和 SR 三个专用寄存器的作用
+1 mark for each special purpose register: Program Counter (PC): • to store the address / location / memory location of the next instruction to be fetched Index Register (IX): • to store a value that is added to an address to give another address Status Register (SR): • to store flags which are set by events // from the results of arithmetic and logic operations and interrupt flags
+440 w22-11 5(b)(ii) [1] 填表 为系统时钟和 MAR 各勾选一种使用的系统总线
+1 mark for both rows: CPU component Data bus Address bus Control bus System clock ✓ Memory Address Register (MAR) ✓
+441 w22-11 5(b)(iii) [2] 描述 描述 CPU 中 Control Unit 的用途
+1 mark for each bullet point (max 2): • to coordinate / synchronise the actions of other components in the CPU • to send / receive control signals along the control bus • to manage the execution of instructions (in sequence) • to control the communication between the components of the CPU
+442 w22-11 7(d) [2] 解释 解释增大 cache memory 为何能提高 CPU 性能
+1 mark for each bullet point (max 2): • cache is fast access memory (close to the CPU) • cache stores frequently used instructions / data • ... more cache means more instructions / data can be transferred faster • ... less swapping between RAM and cache • prevents the CPU idling while waiting for data
+443 w22-11 7(e) [2] 应用 为 3D 打印机和显示器各写一种可物理连接计算机的外设端口
+1 mark for each device. • 3D printer: USB port / COM port • Monitor: HDMI / VGA / USB / DisplayPort Answer
+444 w22-13 4(a)(i) [2] 描述 分别概括 MAR 和 MDR 的作用
+1 mark for each register: MAR: • holds address in memory from which data will be read / to which data will be written MDR: • holds the data/instructions which has been read from or is to be written to the address in the MAR
+445 w22-13 4(b) [2] 描述 说明 system clock 的用途
+1 mark for each bullet point (max 2): • synchronise operations • ... by creating timing signals • to keep track of the date and time / timestamp files • to process operations in the correct order / sequence
+446 w22-13 4(c) [2] 应用 除更换为固态存储外，推荐一项提速的硬件升级并解释
+1 mark for identification of a correct upgrade: 1 mark for a corresponding explanation: Examples: • increase quantity of RAM • ... so allowing more applications to reside in memory at the same time, saving disk access times • increase the size of cache memory • ... so that the CPU can continue working without waiting for data • increase clock speed • ... so that more instructions are performed in a time period • increase the number of processors / cores • ... so that more instructions are performed in parallel Answer
+447 s23-12 5(a) [2] 描述 举出控制总线承载的两类信号
+1 mark each to max 2 Examples:  Interrupt  Timing  Read  Write
+448 s23-12 5(b) [4] 应用 描述两项笔记本硬件升级，解释为何提高性能
+1 mark for description; 1 mark for corresponding explanation Examples  Increase number of cores  Each core can independently carry out a process at the same time // so that more instructions are performed in parallel  Increase RAM capacity  ... allowing more applications to reside in memory at the same time, saving disk access times  Increase cache memory  More data can be stored in fast access so less time is spent accessing from RAM  Increase clock speed  More Fetch-Decode-Execute (FDE) cycles can run each second / per unit time
+449 s23-12 5(c)(i) [1] 描述 连接打印机的 USB 端口如何传数据
+1 mark for a correct answer  1 bit is transferred at a time  Can be synchronous or asynchronous  USB-3 is full duplex and earlier versions are half-duplex
+450 s23-12 5(c)(ii) [1] 描述 除 USB 外，给显示器选一个合适接口
+1 mark for identification of a suitable port Examples  HDMI  DisplayPort
+451 s23-13 7(b) [4] 解释 CU、系统时钟和控制总线怎样配合传输数据
+1 mark each to max 4  The system clock gives out timing signals  … which are sent on the control bus  …to synchronise the other system components  The Control Unit initiates data transfer  …by generating signals that are sent on the control bus to other components
+452 w23-11 5(a) [4] 描述 除 MDR、IX、ACC 外列两个专用寄存器并写作用
+1 mark for identification of the register and 1 mark for role (max 2 for each register) • Program Counter (PC) • stores the address where the next instruction is to be read from • Memory Address Register (MAR) • stores the address of the memory location (or an I/O component) currently being read from or written to • Current Instruction Register (CIR) • holds the instruction currently being decoded and/or executed • Status Register • Contains bits which can be referenced individually and set or cleared depending on the operation e.g. overflow, underflow
+453 w23-11 5(b) [2] 描述 说明 Immediate Access Store
+1 mark for each bullet point (max 2) • Immediate Access Store holds all the data / instructions / programs currently in use • Immediate Access Store is volatile memory • Immediate Access Store has fast access times
+454 w23-11 5(c)(i) [1] 解释 单核由 2.1 GHz 提至 4 GHz 的性能变化
+1 mark for each bullet point (max 1) • The CPU can now perform nearly twice as many F-E cycles per second • Instead of 2.1 billion F-E cycles per second, the CPU can now perform 4 billion FE cycles per second
+455 w23-11 5(c)(ii) [5] 解释 同为 2.1 GHz，双核为什么未必有单核两倍快
+1 mark for each bullet point (max 5) • Multiple cores introduce additional overheads • …because of the need for communication between cores • Software may not be designed for multiple cores… • …so one of the cores will be left idle • Memory access speed may not match speed of cores… • …so causing delay • The two computers may have more differences than just the cores • …one may have more RAM which allows faster multitasking • ...one may have a GPU • ...etc. Answer
+456 w23-12 8(c)(i) [1] 应用 选择连接光盘读写器的端口
+1 mark for each bullet point (max 1) • USB / Universal Serial Bus • HDMI
+457 w23-12 8(c)(ii) [3] 应用 写光盘时地址总线、数据总线与缓冲区各做什么
+1 mark for each component (max 3) Buffers • A buffer temporarily holds data until it is ready to be transmitted to the device Address Bus • The address of the data to be written to the device (in RAM) is carried on the address bus Data Bus • All data to be written to the device / buffer is carried on the data bus Answer
+458 w23-13 7(d) [3] 应用 为 VR 头显选笔记本接口并给出理由
+1 mark for naming a correct port 2 marks for matching justification • USB • …has fast data transfer speeds for data (to the headset) • …is a universal/popular cable // universal standard • HDMI • …allows video and audio to be transferred (on the same cable) • …convenience of HDMI as no need for two cables Answer
+459 w23-13 9(a)(i) [3] 描述 除寄存器和总线外，列出 Von Neumann 模型三个部件
+1 mark for each bullet point (max 3). • Control unit (CU) • Arithmetic and Logic Unit (ALU) • Immediate Access Store (IAS) • (System clock)
+460 w23-13 9(a)(ii) [2] 比较 专用与通用寄存器的两项差异
+1 mark for each bullet point (max 2). • Special purpose registers hold the status of a program whereas general purpose registers hold the temporary data while performing operations. • Special purpose registers are specialised for a specific use, whereas general purpose registers are used for any purpose. • General purpose registers can be used by most instructions, whereas special purpose can only be used by certain instruction
+461 w24-11 3(a) [2] 描述 分别写出系统时钟和 CU 的用途
+1 mark for system clock and 1 mark for Control Unit System clock • To synchronise operations • ... by creating and transmitting timing signals on the control bus Control Unit • Sends/receives control signals along control bus • Reads an instruction from the contents of the memory location whose address is stored in PC • Coordinates/synchronises the activity of other components in the CPU • Manages the execution of instructions • Controls communication between the components in the CPU
+462 w24-11 3(b)(i) [2] 解释 除核心数外，给一个处理器性能因素并说明原因
+1 mark for the feature, 1 mark max for the matching reason e.g. Feature: clock speed • Higher clock speed means that more F-E cycles are executed per second // Higher clock speed results in more throughput Feature: bus width • Larger bus width means that more data transferred at the same time
+463 w24-11 3(b)(ii) [3] 解释 插入闪存盘后自动识别，给端口及连接过程
+1 mark for correct port. 2 marks for explanation Port: USB / Universal Serial Bus Explanation: • A voltage change occurs when the drive is plugged in • The computer detects this voltage change • The code of the device is transferred to computer • … the OS finds the code of the device in the list of devices • … and loads the appropriate device driver
+464 w24-11 8(a) [2] 描述 描述 Status Register 的用途
+1 mark for each bullet point (max 2) • To store the value of flags/bits • … that can be changed/set/cleared after arithmetic / logical operations • To allow flags to be checked • … to change instruction sequence
+465 w24-11 8(b) [2] 比较 通用与专用寄存器的两项差别
+1 mark for each bullet point (max 2) • Special purpose registers have a specified role in the machine whereas general purpose registers can be used for all purposes defined by the programmer • Special purpose registers hold the state of the program’s execution while general purpose registers hold the program’s data during operations
+466 w24-12 3(a) [4] 填表 写出 PC、MAR、MDR、IX 的功能
+1 mark for each correct purpose Register Purpose Program Counter Stores the address of the next instruction to be (PC) fetched/executed Memory Address Stores the address of the memory location Register (MAR) where data will be read from/written to Stores the data read from the address in the Memory Data MAR // stores the data to be written to the Register (MDR) address in the MAR Stores a number that will be added to the Index Register (IX) operand, to form the address of the data
+467 w24-12 3(b) [4] 优缺点 2560 × 1600 带扬声器的显示器，为何使用 HDMI 而非 VGA
+1 mark for each bullet point (max 4) e.g. • HDMI has faster transfer rates than VGA • … needed due to high resolution / large number of pixels of monitor // HDMI supports the high resolution of the monitor • HDMI supports video and audio transfer between computer and monitor speakers • … so no separate sound cable is needed unlike VGA • HDMI is digital interface therefore no data is lost in transfer to analogue and back • HDMI is less prone to error/crosstalk/external interference
+468 s25-11 6(a)(iii) [2] 解释 解释两台电脑总线宽度不同如何影响性能
+1 mark each to max 2 e.g. • Wider data bus means more data can be transferred between components at a time • there is less delay / latency when fetching data for a running process • Wider address bus means larger memory addresses can be used • allowing more memory locations to be accessed directly • so less likely to run out of memory
+469 s25-12 1(a) [3] 改错 从六条 Von Neumann 模型描述中找出三条错误，写出编号和改正后的说法
+1 mark for each correct row Incorrect Corrected statement statement number 1 The Program Counter (PC) stores the address of the next instruction to be fetched from memory. 3 The Control Unit (CU) sends signals to other components on the control bus. 4 The Memory Data Register (MDR) holds data to be stored in the memory address in the MAR. // The Memory Data Register (MDR) holds data read from the memory address in the MAR
+470 s25-13 2(a)(i) [2] 解释 CU 怎样和系统时钟配合
+1 mark each to max 2 - max 1 for each set of marks • The control unit synchronises the actions of the processor • by sending a command / signal on each timing signal produced by the system clock • using / along the control bus
+471 s25-13 2(b) [2] 优缺点 描述一个使用 cache 的好处
+1 mark each • Using cache memory improves system performance • because cache is fast access memory close to the CPU • which stores frequently used instructions / data • so that they can be accessed faster than from RAM
+472 s25-13 2(c) [2] 描述 HDMI 如何连接计算机和显示器
+1 mark each to max 2 e.g. • HDMI transfers both audio and video using a single cable • HDMI has a high bandwidth • Data is transmitted in a stream • of uncompressed digital signals • HDMI uses a technology called Transition-Minimized Differential Signalling (TMDS)
+473 w25-11 6(a) [2] 填表 给出 ACC 和 CIR 的职责
+1 mark for each correct description, max 2 marks Register Role stores the intermediate results of arithmetic and logical ACC operations // holds the result of a calculation CIR holds the instruction currently being decoded and/or executed
+474 w25-11 6(b) [2] 优缺点 增加处理器核心数有哪些缺点
+1 mark per bullet point, max 2 marks e.g. • Latency may be increased • … because the cores must communicate with one another • There is a potential for dead-lock situations • … where one core may wait for information from other cores which in turn are waiting for the first one • Not all software is designed to use multi-cores • ... so some of the additional cores would be idle • Increased heat generation • ... which could cause damage to other components
+475 w25-12 3(a)(ii) [2] 描述 除 ACC、IX 外，列两个专用寄存器
+1 mark per bullet point, max 2 marks • Program counter (PC) • Memory Data Register (MDR) • Memory Address Register (MAR) • Current Instruction Register (CIR) • Status Register
+476 w25-12 3(c) [4] 解释 比较新旧双核电脑主频由 1.8 到 2.3 GHz、缓存由 16 到 32 MB 的影响
+1 mark per bullet point, max 2 marks for each Clock Speed: • Processor can perform more F-E cycles per second • ... so more instructions / data can be processed each second Cache Memory: • Can store more of the most frequently used instructions • … which reduces the need to access slower RAM
++480 w21-12 8(a)(i) [4] 描述 描述 Von Neumann 模型中 MAR 与 MDR 在 fetch-execute cycle 的作用
+1 mark for each bullet point to max 2 for each register MAR • Stores the next address to be fetched • ... held in the Program Counter (PC) • The data at this address is then fetched MDR • Stores the data from the address pointed to by the MAR • The data in it is copied to the Current Instruction Register (CIR)
++481 s22-11 6(a)(i) [5] 描述 描述基本冯·诺依曼模型中各寄存器在取指执行周期的作用
+1 mark per bullet point to max 5  The Program Counter (PC) holds the address of the next instruction …  …and the contents are incremented / changed to the next address each cycle  The Memory Address Register (MAR) holds the address to fetch the data (from the PC)  The Memory Data Register (MDR) holds the data at the address in MAR  The instruction is transferred to Current Instruction Register (CIR) for decoding and execution
++494 s25-12 1(b) [2] 描述 除 PC、MAR、MDR、ACC 外再列一个寄存器，描述其在取指执行周期的作用
+1 mark for name, 1 mark for corresponding role e.g. • Current Instruction Register // CIR • To store the instruction to be decoded / executed next • Status register // SR • To contain bits that can be referenced individually to indicate a state or event • Interrupt register • To store details of any interrupts that have occurred
++497 w25-13 6(b) [4] 描述 描述 MAR 和 MDR 在取指执行周期中的作用
+1 mark for each bullet point, max 4 marks • MAR stores the address of the next instruction / data to be read from / or written to memory • The address is received from the Program Counter (PC) • The MDR stores the data / instruction in the address stored in the MAR which has been read / written • The instruction passes to the CIR for decoding and executing

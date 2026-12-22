@@ -1,0 +1,463 @@
+﻿# 5.1-A|The purpose of an operating system|操作系统的用途和五项管理|主记|01
+L 599 591 593 603 595|先分清题目要用途、管理名称，还是具体任务。五项管理按所管的对象区分，详细过程见 5.1-B、5.1-C。
+## Why a computer needs an OS · 操作系统的用途
+M 599|State one purpose of an operating system.
+- It provides a **user interface**.|599 591 603
++ so that the user can communicate with the hardware.|603
+- It provides a **platform** on which application software can run.|599 591 610
+- It hides the complexity of the hardware from the user.|599
+## Key management tasks · 名称和对应工作
+n [[591]] Q2(b) [4] 列出四项。[[593]] Q4(a) [4] 只写名称最多 2 分，每项描述最多 2 分。名称后跟同一行的动作。
+@ 26 74|Management task§What the OS does
+: Memory management↵内存§Allocates RAM to processes so that they can store and access data. [[591 593 595 603 608]]
+: Process management↵进程§Decides which process to run next and gives each process a fair share of processor time. [[591 593 598 602 603 607]]
+: File management↵文件§Creates files and folders. Allows the user to rename, edit and delete them. [[591 593 603]]
+: Hardware management↵硬件与输入输出§Receives data from input devices and sends data to output devices. [[591 593 596 603]]
+: Security management↵安全§Creates user accounts and manages passwords. [[591 593 610]]
+- **Error checking and recovery** is also accepted as a management task.|591 597
+n [[595]] 连线题每条 1 分。外接设备驱动 → hardware，验证身份 → security，动态分配 RAM → memory，进程间传递数据 → process。“标记未分配的文件空间”在此表没有对应项。
+## Describing the purpose · 怎样把 1 分展开到 5 分
+? 603|1 mark for each point, max 5|Both computers have an operating system. Describe what the operating system is for.
+- The OS provides a **user interface** so the user can communicate with the hardware.|603|2 分
+- It **manages memory** so data can be stored and accessed, allowing several programs to run at the same time.|603|3 分
+> 这两句在本题分别拆成 2 个和 3 个意思。还能选文件管理和具体操作、外设输入输出、进程管理和公平使用处理器。
+! [[597 610]] 已给 hardware management，另写两项。[[606]] 已给 memory management，另写三项。该卷把 hardware、peripheral 和 input/output management 合作一项。
+# 5.1-B|Memory and process management|内存、进程和多任务|主记|02
+L 594 598 602 607 608 600|内存管理决定数据放在哪里，进程管理决定谁在什么时候用处理器。同一道题问两者时，分别交代它们怎样支持多任务。
+## Memory management · RAM 如何分配和收回
+M 608|1 mark for each task, max 2. [[594]] 组织及分配 RAM，最多 2 分
+- Allocate RAM **dynamically** to programs or processes.|593 594 595 608
+- Free the memory when a process closes.|594 608
+- Prevent one process from accessing or overwriting another process’s area of RAM.|594 600 608
+- Access the data held in RAM when it is needed.|608
+S Organisation and transfer · 存储组织与数据调动
+- Divide RAM into blocks.|594
+- Control the movement of data between RAM, the processor and virtual memory.|593 594
++ Bring data in from secondary storage when needed, using paging or segmentation.|594
+## Process management · 调度和资源分配
+M 598|1 mark for each point, max 5. [[602]] 同类问法，最多 4 分
+S Scheduling · 谁先运行
+- **Schedule processes** by deciding which one to run next.|593 598 600 602 607
+- Manage the queue of processes.|598
+- Take priorities into account when scheduling processes.|598 607
+- Move processes between states.|607
+- Allocate **time slices** to processes.|607
+- Give each process fair access to the processor.|598 602 603
+- Handle interrupts.|598 602
+S Resources and communication · 资源与通信
+- Allocate the resources each process needs.|598 602 607
++ for example, allocate memory to a process.|598
+- Resolve conflicts when two processes require the same resource.|598 602 607
+- Allow processes to exchange data.|595 598 602 607
+- Support multitasking by sharing processor time.|593 598 602
+! [[607]] 题目要两项具体任务。**Resource management** 单写是 NE，**allows multiprogramming** 只说好处。检查优先级可算调度。问进程时别拿内存管理的任务作答，问内存时也别写文件或进程管理。
+## How the two support multitasking · 两边都要写
+? 600|1 mark for each point, max 3 per task, max 4 overall|Explain how memory management and process management each allow several programs to run concurrently.
+@ pair 50 50|Memory management§Process management
+: Keep the data of several running programs in RAM at the same time.§Pause one process while another runs.
+: Prevent a program from overwriting another program’s data.§Decide which process should run next.
+: Decide which processes to keep in main memory.§Switch between processes to share processor time.
+: Make efficient use of the available memory.§Use a scheduling policy to allocate CPU time.
+> 最直接的 2＋2 写法是让多个程序的数据同时留在 RAM、彼此不覆盖，再写处理器按调度决定先后、轮流切换进程。
+# 5.1-C|File, hardware and security management|文件、外设与安全管理|主记|03
+L 592 601 596 604 609 605|文件管理按存放、组织、操作归类。外设管理按连接、传送、处理请求归类。安全管理按身份、权限和记录归类。
+## File management · 文件存在哪里，怎样访问
+M 592|1 mark for each point, max 4. [[601]] 最多 2 分
+S Storage and organisation · 存放和组织
+- Divide secondary storage into **file allocation units**.|592 601
+- Allocate space to individual files.|592 601
+- Specify a file system, such as FAT or NTFS.|592 601
+- Create and maintain a directory structure.|592 601
+- Set file naming conventions.|592 601
+S Access and operations · 访问和操作
+- Control access rights so that authorised users can share files.|592 601
+- Specify the operations available on a file, such as open, close, copy, move, create or delete.|592 601
+- Control how other software accesses a file.|601
+- Allow users to search for a file.|601
+n [[592]] 列出 open、copy、delete 仍是“文件操作”一个给分点。[[593]] 描述具体管理任务时，创建和重命名分列。
+## Hardware management · 计算机如何和外设配合
+M 596|1 mark for each point, max 4. [[604 609]] 各写两项
+B Install and load device drivers.|593 595 596 604 609
++ so that the computer can communicate with its peripherals.|596 604
+B Transfer data to and from peripheral devices.|593 596 604 609
++ for example, receive data from a keyboard and send output to a printer.|596
+B Manage buffers during data transfer.|596
++ so that devices with different transfer speeds can exchange data smoothly.|596
+- Handle hardware interrupts.|596 604 o501
+- Send control signals to the device.|o501
+- Manage the queue of requests for the device.|o501
+- Translate data received from input or output devices.|609
+- Use **hardware abstraction** to hide hardware differences from applications.|609
+- Manage power, for example by putting a device to sleep.|609
+> 第四单元 USB 题写识别设备和加载驱动的过程。这里问 OS 的任务，写安装驱动及其作用，或管理缓冲区及其作用。
+## Security management · 身份、权限与记录
+M 605|1 mark for each task, max 2
+- Prevent unauthorised access.|605
++ by authenticating users and processes.|595 605
+- Set access rights and permissions.|605
+- Make provision for recovering lost data.|605
+- Apply operating system security updates.|605
+- Audit activity and keep logs.|605
+- Provide and update a firewall or anti-malware software.|593
+# 5.1-D|Utility software|工具名称、用途和性能|主记|04
+L 620 636 611 618 613|名称与基本用途放在一张表。题干问怎样提升性能时，要继续写它节省了哪种资源或缩短了哪段时间。
+## Purpose of utility software · 总体用途
+M 620|1 mark for each point, max 2. [[636]] 只问 1 分
+- Utility software helps users configure, analyse, optimise and maintain a computer system.|620 636
++ for example, by checking the system for faults.|620
++ or by making memory allocation more efficient.|620
+## Matching each utility to its purpose · 连线、举例
+n [[611]] Q2(a) [4]、[[618]] Q1(a) [5] 各连对一条得 1 分。表里加粗的是要会认的工具名称。
+@ 30 70|Utility software§Purpose
+: **Disk formatter**↵磁盘格式化§Initialises a disk so that it is ready to store files. [[611 616 618 623 624 637]]
+: **Defragmentation software**↵碎片整理§Reorganises the parts of each file into **contiguous blocks**. [[611 615 618 619 635]]
+: **Back-up software**↵备份§Makes a copy of data so it can be restored if the original is lost. [[611 615 618 628]]
+: **Disk contents analysis**↵磁盘内容分析§Checks the disk for problems, including bad sectors. [[616 623 o87]]
+: **Disk repair**↵磁盘修复§Checks for inconsistencies on a disk and attempts to correct them. [[611 616 618 o75 o87]]
+: **Virus checker**↵病毒检查§Scans for malicious program code. [[616 618]]
+: **File compression**↵文件压缩§Reduces file size so that less storage space is needed. [[616 623]]
+: **Disk clean-up**↵磁盘清理§Removes unwanted or temporary files to release storage space. [[613]]
+! [[618]] 右边的 decrease the file size 对应压缩，左栏没有这个工具，留空。[[616]] 题干已给 back-up 和 defragmentation，另写一个工具。
+## How performance improves · 软件名称和性能解释配对
+? 613|1 mark for the name and 1 for the explanation, max 2 per utility|Identify two utility programs and explain how each can improve the performance of a computer.
+B Defragmentation software
++ reduces disk head movement by storing each file in consecutive blocks, reducing access time.
+B Virus checker
++ removes malicious programs that use memory, leaving more RAM for other programs.
+B Disk repair
++ identifies and marks bad sectors so the computer avoids using them.
+B Disk contents analysis
++ helps optimise the use of storage, reducing access times.
+B Disk clean-up
++ frees storage space by deleting temporary files.
+> 选两种工具，各给一个相配的机制。RAM 是运行程序使用的内存，storage space 是磁盘上的存储空间。
+# 5.1-E|Disk utilities and back-up software|格式化、修复、备份与恢复|主记|05
+L 624 637 628 633 o75 o87|从题目需要的结果选工具。新盘准备使用、已有文件受损、从副本恢复是三种不同的需求。
+## Disk formatter · 准备新硬盘
+? 624|1 mark for each point, max 3. [[637]] 同类题最多 2 分|Downloaded program files will be stored on a new hard disk. Explain why a disk formatter is needed.
+- Prepare the disk for its first use.|624 637 623 o87
+- Check the disk for errors.|624
+- Create the file system on the disk.|624 637 623
+- Set up a **file allocation table** for a FAT file system.|624 637
+S Preparing the volume · 设置磁盘卷
+- Set a volume label.|637
+- Create a boot sector.|637
+- Create partitions.|623 637
+- Erase existing data as part of preparing the disk.|623 637
+n [[637]] 建文件系统、设置目录结构或分配表在这份 MS 中属于同一项。[[624]] 新盘题把新文件系统和分配表分开给分。
+& 此处按原题的磁盘准备范围整理。快速格式化后，旧数据仍可能被恢复。
+## Disk contents analysis and disk repair · 分析与修复
+M o75|1 mark for each point, max 3
+- Check for disk errors, inconsistencies or bad sectors.|o75 o87 623
+- Attempt to correct errors on the disk.|o75 o87 611 618
+- Recover data from damaged areas or reconstruct damaged directory entries.|o75 623
+- Mark bad sectors as unusable.|o75 613 623
+n [[o87]] 三个工具怎样配合 [3]。**Analysis** checks for errors. **Repair** attempts to fix them. **Formatting** prepares the disk for use again.
+## Back-up software · 副本怎样保护原始文件
+M 628|1 mark for each point, max 2
+- Make a duplicate copy of the data at regular intervals.|615 628
+- Make the copies automatically.|628
++ so that the user does not have to remember to start the back-up.|628
+- Restore the data if the original is lost or corrupted.|611 615 618 628
+? 633|1 mark for each type of software|Image files on a restaurant’s menu touchscreen have been corrupted. Name two utility programs that could recover them.
+- **Disk repair** or **disk contents analysis**
+- **Back-up software**
+> 这份 MS 把分析和修复放在同一个给分点。第二个答案写备份软件，已有副本就可用来恢复图像。
+# 5.1-F|Defragmentation and performance|机械硬盘碎片整理|理解|06 04
+L 619 635 615 623|看图时沿同一个文件读。比较整理前后，为了读完这个文件，磁头要去哪些位置。
+## Why defragmentation helps · 原因、动作和结果
+? 635|1 mark for each point, max 3. [[619]] 同问 3 分|Explain how defragmenting a hard disk improves the performance of a computer.
+S Before defragmentation · 整理前
+- As files are saved and deleted, parts of a file can become scattered across the disk.|623 635
++ The disk head has to move between these locations to read the whole file.|635
+S What the utility does · 怎样整理
+- Move the parts of each file into **contiguous blocks**.|611 613 615 618 619 623 635
+- Free space can also be collected into a single block.|615 619 635
+S Effect on access time · 性能为什么提高
+- The drive no longer needs to search for the next scattered fragment.|619
+- Less disk head movement is needed to read or write the file.|613 619 623 635
+- Reading or writing takes less time.|613 615 619 623 635
+% MS/disk
+> 看 A 文件。整理前读完 A1 要越过其他块去找 A2，再找 A3。整理后可以顺序读完。题中依赖磁头移动的解释适用于机械硬盘。
+! [[635]] 只描述整理过程是 **NE**。文件连续与空闲空间合并属于同一给分位。补上 **less head movement** 和 **shorter access time**。
+## When the question changes · 换问法，换得分句
+M 615|Back-up and defragmentation, max 2 marks for each
+@ pair 50 50|Back-up§Defragmentation
+: Copy the data at regular intervals.§Place each file in contiguous blocks.
+: Restore it after loss or corruption.§Reduce file access time.
+? 623|1 mark for the utility, 2 for the explanation|Name one utility program whose purpose is unrelated to security and explain why it is needed.
+B Defragmentation software
++ Saving and deleting files can cause fragmentation.
++ Reorganising the fragments reduces head movement and file access time.
+B File compression
++ It reduces the size of files, saving storage space.
++ Smaller files take less time to transmit.
+> 从两组中选一组写。也可选磁盘分析或修复、磁盘格式化，配 5.1-E 的相应用途。题干已排除安全工具。
+# 5.1-G|Program libraries|程序库的定义、调用与优点|主记|07
+L 621 626 638 612 614 634 631|定义题先写库里有什么，再写其他程序怎样使用。优点题看分数，问一个好处并解释时，选加粗句和紧跟的展开。
+## What a program library is · 定义与使用
+M 621|1 mark for each point, max 2. [[626 638]] 定义各 1 分
+- A **program library** is a collection of pre-written subroutines.|612 621 626 638
++ which can be called from other programs.|612 621 626
++ after the library has been imported or referenced.|612 621
+n [[612]] Jennifer 的作业 [2]。She can **import** the library into her program and **call** a function when she needs it.
+## Benefits of using library routines · 优点和对应解释
+M 631|1 mark for one benefit and 1 for the corresponding expansion
+B Less code has to be written because routines are already available.|614 625 629 631 634 o502
++ This saves development time.|614 625 629 631 634 o502
+B Library routines are pre-tested.|614 625 629 631 634 o502
++ Less time is needed for testing.|614 625 629 631 634
++ The routines are more likely to work correctly, making the program more robust.|614 625 629 631 634
+B Complex routines are available.|614 625 629 631 634 o502
++ The programmer can include functions they may not have the skills to write.|614 625 629 631 634 o502
++ A library function can simplify a calculation or graphics task.|o502
+- Programs using an updated library can benefit automatically from its improvements.|614 625 634
+- A routine used by many people is likely to have been thoroughly tested.|o502|1＋1 分
+~ The library creator can maintain the routines for the programmer.|625
+~ A single call makes the source easier to read because the routine need not be written out in full.|625 631|w25·11 可拆 2 分
+~ A routine can use a different programming language, giving access to its special features.|631|1＋1 分
+~ Code conforming to industry standards can make the program more robust.|o502|1＋1 分
+! [[614 625]] 编程省时和测试省时属于同一点。[[634]] 分开给分。[[631]] 已测试和有文档可作为同一组理由，说明怎样减少测试时间。
+& 更新自动生效的前提是程序用到了更新后的库。已编进原可执行文件的旧代码不会随库文件自动替换。
+## Marks across papers · 每卷能写多少
+^ 614|省时、可靠、自动更新、复杂计算，4 选 3
+^ 625|同上四类，4 选 2
+^ 629|现成代码、省开发时间、少测试、可靠、复杂功能，至少 4 点
+^ 631|省编码、已测试、复杂功能，3 对中写 1 对
+^ 634|编写和测试分计，另有可靠、更新、复杂功能，5 选 3
+^ o502|省时、充分测试、简化程序，3 对选 2 对
+# 5.1-H|Creating and using library routines|团队共建程序库与例程的缺点|应用|08
+L 630 632 631|自己建库要交代团队如何复用同一个例程。使用别人的例程时，缺点必须配上相应后果。
+## Building a library in a team · 团队共建
+? 630|1 mark for each point, max 3|Three programmers are developing software together. Explain the benefits of creating their own program library.
+B Subroutines can be shared and reused.
++ Team members can use them while working independently.
++ They save time by avoiding repeated coding and testing.
+- Shared routines keep different programs consistent across the team.
+- Programmers can contribute specialist routines that others can use.
+> 题干说三个人自己建库。把“谁写、谁能用、为什么省时”连起来。现成库已经测好的理由不能代替团队分工。
+## Drawbacks of using a library routine · 问题和后果
+? 632|1 mark for a drawback and 1 for the matching expansion|Describe one drawback of using a library routine when developing software.
+B There may be compatibility issues.
++ The routine may fail to work with the current program.
+B The routine may not meet the program’s exact requirements.
++ The programmer will have to modify and test it.
+~ The routine may not have been thoroughly tested. It may contain undetected bugs or malicious code.|632|1＋1 分
+~ Another developer may change the routine later. This could cause unexpected errors or results.|632|1＋1 分
+> 选一个问题展开。若写 compatibility，就解释它和当前程序一起用时会出什么问题。第二个独立缺点不算第一个缺点的解释。
+## Which points fit the question? · 问法与分值
+n [[631]] 使用现成例程的优点见 5.1-G ②。这里单列自己建库和使用例程的风险。
+^ 630|共享、独立工作、省时、一致性、专长，5 选 3
+^ 632|兼容性、需求不符，2 对中写 1 对
+# 5.1-I|Dynamic Link Library (DLL)|动态链接库的维护、分发与运行|主记|09
+L 617 622 627 639 o27 o94|先看题干问普通程序库还是 DLL。DLL 的特点在于库代码独立，程序运行时再链接。
+## Benefits specific to a DLL · 优点和对应展开
+? 627|1 mark for each point, max 4|A programmer is writing software for a robot. Explain the benefits of using a DLL in place of an ordinary library.
+B The main program need not be recompiled after a compatible DLL update.|617 622 627 639
++ The DLL can be updated independently of the calling program.|617 622 627 639
++ The update applies to all programs that use that DLL.|627 639
+B The application programmer need not maintain the library routines.|617 622 627 639
++ The DLL is separate from the program and can be maintained by its creator.|617 622 627 639
+> 这一问的 MS 只列上面五点。先写维护和更新，写完四点即可。文件大小和内存需求见下一组。
+M 622|Two benefits. 1 mark for each benefit and 1 for each matching expansion
+B The executable file is smaller.|617 622 639
++ It need not contain all the library routines, which are linked at run time.|617 622 639
+B Less main memory is required.|617 622 639
++ The DLL need only be loaded when required.|617 622 639
+~ Several running applications can share one loaded DLL, reducing memory usage.|622 639|s23·12 可拆 2 分
+^ 617|独立维护、免重编、文件小、内存少，4 选 2
+^ 622|可从前后两个框的 4 对中选 2 对
+^ 627|上框的 5 个意思选 4，不能依赖下框
+^ 639|独立维护、免重编、文件小、内存少，4 对选 1 对
+## Drawbacks · 运行时依赖
+M o27|One group only. 1 mark for the problem and 1 for its consequence
+B The DLL must be present at run time.|o27 o94
++ If it is missing, a file-not-found error can prevent the program from running.|o27 o94
+B Someone else may change the DLL.|o27 o94
++ The program may then behave differently.|o27 o94
+B The DLL can become corrupted.|o27 o94
++ The game may stop working.|o27 o94
+~ The executable is not self-contained because it still requires its DLL files at run time.|o27|1＋1 分
+~ Linking software must be available at run time to load the required library.|o27|1＋1 分
+~ Malicious changes to a DLL could introduce a virus or corrupt files.|o27|1＋1 分
+^ o27|文件缺失或改动损坏，选一组展开
+^ o94|缺失、外部更改、文件损坏，3 选 2
+n [[o94]] 原卷问 DLL，评分栏里写成了 DDL。答题写 **DLL**。
+# 5.2-A|Language translators|三种翻译器与两组填空|主记|10
+L 657 659 641 642 643 654|先看源程序用什么语言，再看代码何时被翻译和执行。两组填空需要的词已加粗。
+## Why translation is needed · 为什么需要翻译器
+M 657|1 mark for each point, max 2
+- Programmers use high-level languages, while processors execute **machine code**.
+- A translator converts a high-level program into a low-level form.
++ so that the computer can **process the instructions**.
+! [[657]] 单写 **read** 不够。把目的写到电脑能处理或执行指令。[[659]] 问解释器和编译器以外的翻译器，答案是 **Assembler**。
+## Compiler vs interpreter · 翻译、报错和执行
+n [[642 643]] 分别描述两类工具如何工作，各 2 分。[[641 654]] 表中部分描述来自填空题题干，答案词见表后。
+@ 17 42 41|§Compiler§Interpreter
+: Translation↵翻译§**Compilers** attempt to translate the entire source program. [[641 642 654]]§**Interpreters** translate and execute one statement before moving to the next. [[641 643 654]]
+: Errors↵报错§An error report is produced at the end of translation. [[642 654]]§The interpreter **stops** and displays an error when it encounters one. [[643 654]]
+: Correction↵改错§Correct the source code and recompile the program. [[644 649 656]]§Correct the error **immediately** and continue from that point. [[640 641 649 654 655]]
+: Output↵结果§Successful translation produces **an executable file** which can run without the **source code**. [[641 642 654]]§The current statement is executed as part of interpretation. [[641 643]]
+- An **assembler** translates assembly language into **machine code**.|641 659
+## Missing terms · 按原段落的填空顺序
+M 641|1 mark for each term
+- **Compilers** → **executable** → **Interpreters** → **machine code**
+~ This MS also accepts **object code** in the second gap.|641
+M 654|1 mark for each term
+- **an executable file** → **source code** → **stops** → **immediately**
+& 目标文件还可能需要链接。问能直接交给用户运行的文件时，写 executable file。
+## Identifying the translator · 用题干线索连线
+M o503|1 mark for each correct line
+@ pair 66 34|Context 题干线索§Translator
+: A web page contains a client-side script.§Interpreter
+: The source instructions consist of opcodes and operands.§Assembler
+: The original source is required at run time.§Interpreter
+: Copies of the executable are distributed without the source.§Compiler
+# 5.2-B|Interpreter vs compiler during development|开发、改错和局部测试|主记|11
+L 658 649 651 644 656 647|同一道差别从两侧看。题目要比较时用 whereas 连起一行。要求一项好处并展开时，写完整的一对。
+## Benefits and matching explanations · 对齐同一项差别
+? 658|1 mark for each benefit and 1 for the matching expansion, max 4|Describe two benefits of an interpreter over a compiler when developing a program.
+@ 16 45 39|§Interpreter§Compiler
+: Errors↵定位§『优』**Stops at the first error.** [[643 649 651 658]]↵• … The programmer can identify the line that failed. [[649 658]]§Attempts to translate the entire program before reporting errors. [[642 649 654]]
+: Reports↵连带报错§『优』**Displays one error at a time.** [[640 649 651 655 658]]↵• … Individual errors are easier to fix without dependent errors. [[646 647 651 658]]§『缺』One error can trigger several misleading error messages. [[644 656]]
+: Changes↵修改§『优』**Code can be corrected in real time.** [[640 646 647 649 651 655 658]]↵• … The effect is visible immediately. [[646 647 649 651 658]]§『缺』After a change, the code must be recompiled. [[644 649 656]]↵• Changes can only be seen after running the program again. [[649]]
+: Restart↵继续执行§Execution can continue where it stopped. [[640 647 649 655]]§The compiled program has to be run again from the start. [[649]]
+: Partial code↵未完成的程序§『优』**Incomplete code can be tested.** [[640 646 647 649 655 658]]↵• … A section can be checked before the rest works. [[646 647 649 658]]§『缺』It is difficult to test unfinished sections on their own. [[644 649 656]]
+> 选左栏两组加粗句，各接自己的展开。[[651]] 已给 easier to debug，写“遇错暂停 → 立即改并看效果”或“一次报一个错 → 减少连带报错”。
+## How much to write · 同一张表对应三种问法
+M 649|1 mark for each point, max 4。用上表组合成比较句
+- An interpreter makes debugging easier.|649
++ It translates line by line and stops at an error, whereas a compiler translates the program as a whole.|649
++ Errors can be corrected immediately, whereas the compiler needs to recompile the amended source.|649
++ Execution can resume at the same point, whereas the compiled program must be rerun.|649
+n [[644 656]] 问编译器缺点时，可选右栏标“缺”的三项。另有下列时间成本。
+- Compiling a large amount of source code takes time.|644 656
+~ Compilation errors can prevent the program from running.|644 656
+~ Errors cannot be corrected in real time during compilation.|644 656
+~ The compiler may take longer to produce object code than an interpreter.|644 656
+& 解释器可以直接执行语句。比较开发成本时，写大程序编译耗时或修改后要重编，意思更明确。
+^ 649|便于调试、逐行停错、一次一错、立即改、原处继续、局部测试，至少 5 点
+^ 658|4 对选 2 对，须写对应效果
+^ 651|两种原因选 1 种展开
+^ 644|编译耗时、修改重编、连带报错、局部测试困难，4 选 2
+^ 656|同上 4 选 2
+# 5.2-C|Choosing a translator|开发、最终测试与交付|应用|12
+L 646 640 655 648 652 653|题目中的 while writing、testing the final program、ready to be sold 分别对应开发、最终测试、交付。
+## While writing a program · 两种选择怎样给理由
+? 646|No mark for the choice. 1 mark for each justification, max 3.|A team is writing a program for a client. Choose a compiler or an interpreter for this stage and justify your choice.
+S Interpreter · 可按开发进度分段测试
+- Test the sections that are ready, even if another section does not work.|646 647
+- Make corrections while debugging each stage.|646 647
++ See the effect of each change immediately.|646 647
+- Avoid dependent error messages.|646 647
+S Compiler · 理由必须配合所选工具
+- Investigate several reported errors together.
+- Produce an executable file.
++ Use it for repeated tests without recompiling unchanged code.
+> 原题接受两种选择。只选一种，再写这一组的三点。[[647]] 游戏还在编写时问 interpreter，展开一组即可。
+## Testing the final program · 反复测试
+M 653|1 mark for each point, max 2
+- A compiler produces an executable file.|640 646 648 653 655
++ The same unchanged program can be tested repeatedly without translating it again.|640 646 648 653 655
++ This saves time during repeated testing.|653
+## Distribution · 程序销售与交付
+? 652|1 mark for each point, max 3. 题干已给 produces an executable file|A completed program will be sold to customers. Why does producing an executable make a compiler suitable at this stage?
+B Distribute the program without supplying its source code.|648 652 655
++ Customers cannot directly edit or copy the original source code.|648 652
+B The user does not need the compiler to run the program.|640 648 652
++ The user spends no time retranslating the program.|652
+S Hardware versions · 游戏题的硬件要求
+- Compile versions for different hardware specifications.|648
++ This can increase sales revenue.|648
+^ 653|可执行文件、重复测试、节省时间，3 选 2
+^ 648|可执行文件、保护源码、免翻译器、重复测试、不同硬件与收入
+^ 652|免交源码、保护源码、免翻译器、节省时间，4 选 3
+## Using both translators · 同题要求两种工具
+M 655|Max 2 for each translator. [[640]] 同为 4 分，单边最多 3 分
+@ pair 50 50|While writing · Interpreter§When complete · Compiler
+: Use the interpreter to test partially completed code.§Compile the finished program into an executable.
+: Correct errors as they occur and continue from that point.§Run repeated tests without translating it each time.
+! [[655]] 务必两边各写 2 分。[[640]] 可写 2＋2 或 3＋1，同一个改错理由重复换词只得一次分。
+# 5.2-D|Partial compilation and interpretation|部分编译、部分解释|理解|13
+L 645 650 660 o119 o103|题目问 how，写翻译的两步。问 why，写两步带来的效果。只写过程无法交代原因。
+## Java translation · 先编译，再运行
+M o119|Two marks from the translation process
+- Java uses a two-stage translation process.|o119
+- The **Java compiler** translates source code into intermediate code called **bytecode**.|o119|编译器与中间码可分写
+- The **Java Virtual Machine (JVM)** interprets the bytecode at run time.|o119
+% MS/java
+> 编译器的输出是中间代码。换一台机器时，复用同一份 bytecode，由目标平台上的 JVM 处理。回答时把每一步的输入、执行者和输出对应起来。
+## Why use both stages? · 理由题要写效果
+? 660|1 mark for each reason, max 2|Explain why a high-level language may use both partial compilation and interpretation.
+S Portability · 可移植性
+- The same intermediate code can run on different platforms because it is interpreted on the target system.|645 650 660 o103
+S Optimisation · 处理器优化
+- Generating machine code at run time allows it to be optimised for that CPU.|645 650 660
+S Efficiency · 执行效率
+- The source code does not need to be recompiled for every run, saving time.|650 660
+! [[645]] MS 只列跨平台和 CPU 优化，两点都写。[[660]] 明确问 **why**，只写先编译后解释不够。
+& 上图按旧题的 Java 过程作图。运行时生成本机代码是另一种优化方式，答题时按具体问法选点。
+## A benefit and a drawback · 各写一边
+M o103|1 mark for a benefit, 1 for a drawback
+@ pair 50 50|Benefit§Drawback
+: 『优』The same program can be interpreted on different platforms.§『缺』The intermediate code still needs to be interpreted on the user’s computer, which can slow execution.
+: —§『缺』Additional CPU resources may be needed.
+^ 645|只列 2 点，两点都要写
+^ 650|三项理由中选 1 项
+^ 660|三项理由中选 2 项
+^ o103|优点固定，缺点 2 选 1
+# 5.2-E|Features of an IDE|编写、初步纠错与代码呈现|主记|14
+L 662 664 665 668 669 670 673|Integrated Development Environment（IDE）。输入代码时看提示，写错语法时看标记，阅读代码时看结构，运行时的调试工具见 5.2-F。
+## Coding and initial error detection · 输入和初步纠错
+M 668|Context-sensitive prompts 与 single stepping 各最多 2 分
+B Context-sensitive prompts|662 663 664 665 668 669
+- Prompts appear as the programmer types the code.|664 665 668 669
++ They suggest ways to complete the current statement.|663 664 665 668 669
+n [[668]] 同题另一半考 single stepping，见 5.2-F ①。
+S Other coding features · 其他编写功能
+- Use the **editor** to enter source code.|664
+- **Auto-complete** suggests or fills in the next part of a statement.|662 664
+- **Auto-correct** corrects spelling mistakes, leaving fewer errors for the programmer to fix.|662 669
+- **Dynamic syntax checking** highlights or underlines syntax errors as code is typed.|663 664 665
+> 提示看“接下来可以输入什么”，语法检查看“已经输入的语句哪里违反规则”。
+## Presentation · 如何看清代码结构
+n [[666 673]] 各列两项，每项 1 分。[[670]] 已给 prettyprint，另写一项名称并描述，1＋1 分。
+@ 30 70|Feature§Description
+: **Prettyprint**↵语法着色§Use colour to distinguish keywords, helping the programmer identify mistakes. [[662 664 666 669 673]]
+: **Expand and collapse code blocks**↵展开与折叠§Hide sections that are not being edited to see the overall structure. Expand a block to see its contents. [[662 664 666 669 670 673]]
+: **Auto-indentation**↵自动缩进§Indent code blocks as the programmer types, making the structure easier to follow. [[664 666 670 673]]
+## One feature for each purpose · 名称和说明配对
+? 669|1 mark for each feature and 1 for its matching description|Give a different IDE feature for each of coding, presentation and debugging. Explain how it helps the programmer. Do not use translators.
+@ 20 31 49|Purpose§IDE feature§Matching description
+: Coding↵编码§Context-sensitive prompts§Suggest how to finish the statement while the programmer types.
+: Presentation↵呈现§Prettyprint§Colour keywords so that errors are easier to spot.
+: Debugging↵调试§Breakpoints§Pause at a chosen line so the programmer can check variable values.
+! [[662]] 要调试以外的三项功能。[[664]] writing、testing 各最多 2 分。[[665]] 已给四个工具的名称，分数只看描述。
+# 5.2-F|Debugging tools|断点、单步、监视窗口|应用|15
+L 674 672 671 663 668 661 667|看清 identify 和 explain how to use 的区别。问使用方法时，写程序员在哪停、怎样执行、观察什么。
+## How each tool is used · 名称后紧跟动作
+? 674|Mark in pairs, max 4. Names alone score at most 2.|A student is developing a program in an IDE. Explain how the student can use its debugging tools.
+B Single stepping|661 663 664 665 667 668 669 672 674
++ Run one statement at a time and inspect its effect on the output, variables or program flow before executing the next line.|664 665 668 669 672 674
+B Breakpoints|661 663 664 665 667 669 671 672 674
++ Set a breakpoint on a chosen line. Run to that line and check the current variable values or control flow.|663 664 665 669 671 672 674
+B Report window (variable watch window)|661 663 664 667 671 672 674
++ Select a variable or data structure and watch how its value changes during execution.|663 664 671 672 674
+- Display the values of **variable expressions**.|667
+! [[674]] **Check for errors** 是 NE。必须说学生怎样使用工具。[[671]] 已给 single stepping，改写 breakpoint 或 report window 及其用法。
+n [[668]] 单步执行要写“一次执行一行”和“看到每条语句的效果”，合计 2 分。[[661 667]] 只问名称时列两个不同工具。
+## Tracing a counter · 怎样实际使用
+% MS/debug
+> 若循环总数不对，可先用断点停在循环入口，检查初值。用单步执行更新语句，通过监视窗口对照更新前后的值。实际考试按题干选择两种工具，各配一个操作。
+M 672|1 mark for each point, max 4
+- Set a breakpoint and run the program up to the selected line.|672|工具和操作可拆 2 分
++ Inspect the program state at that point.
+- Single-step through the following statements and observe how each changes the values.|672|名称、执行与观察分列
+## Matching features and descriptions · 五条连线共 4 分
+M 663|连对 1、2、3、4、5 条分别得 1、2、3、3、4 分
+@ 36 64|IDE feature§Matching description
+: Context-sensitive prompt§Predicts the code being entered.
+: Dynamic syntax check§Marks statements that break the language’s syntax rules.
+: Breakpoint§Stops execution at a selected line.
+: Single stepping§Executes one line and pauses.
+: Report window§Displays the contents of variables and data structures.

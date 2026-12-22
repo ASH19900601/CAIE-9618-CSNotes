@@ -1,0 +1,388 @@
+Q2
+1 A computer has an operating system (OS) and utility software.
+(a) The following table lists key management tasks performed by an operating system and
+their descriptions.
+Complete the table by writing the missing management task names and descriptions.
+Management task Description
+Memory management
+Provides user accounts and passwords
+Handles the signals sent when the attention of the processor is
+required elsewhere
+Provision of a software
+platform
+[4]
+(b) A hard disk formatter and a hard disk defragmenter are two examples of utility software.
+(i) Describe the actions performed by a hard disk formatter and a hard disk defragmenter.
+Hard disk formatter ___
+Hard disk defragmenter ___
+[4]
+Q3
+(ii) Identify three other examples of utility software that can be installed on the computer.
+1 ___
+2 ___
+3 ___
+[3]
+Q4
+2 Frankie is a software developer. He is developing a program to manage customer records for a
+client with an online retail business. He must ensure that data stored about each customer are
+both secure and private.
+(a) State the difference between security and privacy.
+___ [2]
+(b) Computer systems can be protected by physical methods such as locks.
+Describe two non-physical methods used to improve the security of computer systems.
+1 ___
+2 ___
+[6]
+Q5
+(c) A computer uses parity blocks to check the data that has been received is the same as the
+data that has been transmitted.
+The following is an example of a parity block.
+Parity Data bit
+1 1 1 1 0 0 0 1
+0 0 0 0 1 1 1 0
+1 1 0 1 1 0 0 1
+Parity 1 1 0 1 1 0 0 1 byte
+(i) Describe how a parity block check can identify a bit that has been corrupted during
+transmission.
+___ [4]
+(ii) Give a situation where a parity block check cannot identify corrupted bits.
+___ [1]
+Q6
+(d) One principle of the ACM/IEEE Software Engineering Code of Ethics is to always act in the
+best interest of the client.
+Explain how Frankie can ensure that he is acting in the best interest of his client.
+___ [3]
+(e) When the program is complete, Frankie uses a compiler to prepare the program for the client.
+Explain why Frankie uses a compiler instead of an interpreter.
+___ [3]
+Q7
+3 A company uses a relational database, EMPLOYEES, to store data about its employees and
+departments.
+(a) The company uses a Database Management System (DBMS).
+(i) The DBMS has a data dictionary.
+Describe what the data dictionary stores.
+___ [2]
+(ii) The DBMS has a query processor.
+Describe the purpose of a query processor.
+___ [2]
+(b) Relationships are created between tables using primary and foreign keys.
+Describe the role of a primary and a foreign key in database relationships.
+___ [2]
+Q8
+(c) In the company:
+• An employee can be a manager.
+• A department can have several managers and several employees.
+• An employee can only belong to one department.
+The EMPLOYEES database has three tables:
+EMPLOYEE_DATA( EmployeeID, FirstName, LastName, DateOfBirth, Gender,
+DepartmentNumber)
+DEPARTMENT(DepartmentNumber, DepartmentName)
+DEPARTMENT_MANAGER(DepartmentNumber, EmployeeID, role)
+Complete the entity-relationship (E-R) diagram for the EMPLOYEES database.
+EMPLOYEE_DATA
+DEPARTMENT_MANAGER DEPARTMENT
+[3]
+(d) Give three reasons why the EMPLOYEES database is fully normalised.
+1 ___
+2 ___
+3 ___
+[3]
+Q9
+(e) Part of the EMPLOYEE_DATA table is shown.
+EmployeeID FirstName LastName DateOfBirth Gender DepartmentNumber
+156FJEK Harvey Kim 12/05/1984 Male S1
+558RRKL Catriona Moore 03/03/1978 Female F2
+388LMDV Oscar Ciao 01/01/1987 Male F2
+(i) Write a Data Definition Language (DDL) statement to create the EMPLOYEES database.
+___ [1]
+(ii) Write a DDL statement to define the table EMPLOYEE_DATA, and declare EmployeeID
+as the primary key.
+___ [5]
+Q10
+(iii) Write a Data Manipulation Language (DML) statement to return the first name and last
+name of all female employees in the department named Finance.
+___ [5]
+Q11
+4 A program is written in assembly language.
+(a) The op codes LDM and LDD are used to load a register. The op code LDM uses immediate
+addressing, and the op code LDD uses direct addressing.
+Describe what happens when the following instructions are run.
+LDM #300
+LDD 300
+[2]
+(b) Assembly language instructions can be grouped by their purpose.
+The following table shows four assembly language instructions.
+Tick (✓) one box in each row to indicate the group each instruction belongs to.
+Jump Arithmetic Data Instruction Description instruction operation movement
+LDR #3 Load the number 3 to the
+Index Register
+ADD #2 Add 2 to the Accumulator
+JPN 22 Move to the instruction at
+address 22
+DEC ACC Subtract 1 from the
+Accumulator
+[3]
+Q12
+(c) The processor handles interrupts within the fetch-execute cycle.
+(i) Give one example of a hardware interrupt and one example of a software interrupt.
+Hardware ___
+Software ___
+[2]
+(ii) Explain how the processor handles an interrupt.
+___ [5]
+Q13
+5 Xander creates a presentation that includes images, video and sound.
+(a) The images are bitmap images. A bitmap image can be made up of any number of colours.
+Each colour is represented by a unique binary number.
+Draw one line from each box on the left, to the correct box on the right to identify the minimum
+number of bits needed to store each maximum number of colours.
+Maximum number of colours Minimum number of bits
+1 68
+2
+256
+3
+127
+7
+2
+8
+249 9
+[3]
+Q14
+(b) One of the videos has a frame rate of 40 fps (frames per second).
+(i) State what is meant by 40 fps.
+___ [1]
+(ii) One video uses interlaced encoding, and a second video uses progressive encoding.
+Describe two differences between interlaced and progressive encoding.
+1 ___
+2 ___
+[4]
+(c) The sound track has a sampling rate of 88.2 kHz and a sampling resolution of 32 bits.
+State what is meant by a sampling rate of 88.2 kHz and a sampling resolution of 32 bits.
+Sampling rate of 88.2 kHz ___
+Sampling resolution of 32 bits ___
+[2]
+M3
+1(a) 1 mark for each correct entry 4
+Management task Description
+Memory management Handles the allocation of memory to
+processes // Ensures two programs do
+not attempt to use the same memory
+locations // Keeps track of allocated and
+free memory locations
+Security management Provides user accounts and
+passwords
+Interrupt processing Handles the signals sent when the
+attention of the processor is required
+elsewhere
+Provision of a Provides an environment within which
+software platform programs can be run
+1(b)(i) 1 mark per bullet point to max 2 for formatter, max 2 for defragmenter 4
+hard disk formatter
+• Makes existing data inaccessible
+• Partitions the disk into logical drives
+• Sets up the (specified) file system
+• Prepares the disk for initial use
+• May check for errors on the disk
+hard disk defragmenter
+• Re-organises the disk contents
+• Moves split files so they are contiguous
+• Creates a larger area of (contiguous) free space
+1(b)(ii) 1 mark per bullet point 3
+For example:
+• Backup software
+• File compression
+• Virus checker
+• Disk contents analysis / repair
+M4
+2(a) 1 mark per bullet point 2
+• Security: keep data safe from accidental/malicious damage/loss
+• Privacy: keep data confidential // only seen by authorised personnel
+2(b) 1 mark for identifying method 2 marks for description to max 2 × 3 6
+For example:
+• User accounts
+• User has a username and password Access to resources can be limited
+to specific accounts
+• Cannot access system without valid username and password // prevents
+unauthorised access to the system
+• Firewall
+• All incoming and outgoing network traffic goes through firewall
+• Blocks signals that do not meet requirements
+• Keeps a log of signals
+• Applications can have network access restricted
+• Anti-malware
+• Scans for malicious software
+• Quarantines or deletes any malicious software found
+• Scans can be scheduled at regular intervals
+• Should be kept up to date
+• Auditing
+• Logging all actions/changes to the system
+• In order to identify any unauthorised use
+• Application Security (accept equivalent)
+• Applying regular updates / patches
+• Finding, fixing and preventing security vulnerabilities in any (installed)
+application
+2(c)(i) 1 mark per bullet to max 4 4
+• Each byte has a parity bit // horizontal parity
+• An additional parity byte is sent with vertical (and horizontal) parity
+• Each row and column must have an even/odd number of 1s
+• Identify the incorrect row and column
+• The intersection is the error
+2(c)(ii) 1 mark for correct answer 1
+• Errors in an even number of bits (could cancel each other out)
+M5
+2(d) 1 mark per bullet point to max 3 3
+For example: He should ...
+• ...Keep the client’s personal data private
+• ...Involve the client in the development // «Communicate with the client
+• «Provide the solution that the client asked for
+• ...Keep the project running on time // budget
+• ...Keep the client informed of any problems/delays
+2(e) 1 mark per bullet point to max 3 3
+• He uses a compiler because it creates a separate executable file
+• The executable means the client cannot access the source code // edit
+the program
+• The executable means the client does not need the IDE / compiler
+• It will (probably) be faster to run the executable than to interpret the
+source code every time the program is run
+3(a)(i) 1 mark per bullet point 2
+• Stores all the information about the database // data about the
+data // metadata about the data
+• For example, fields, data types, validation, keys
+3(a)(ii) 1 mark per bullet point to max 2 2
+• Allows the user to enter criteria
+• Searches for data which meets the entered criteria
+• Organises the results to be displayed to the user
+3(b) 1 mark per bullet point to max 2 2
+• Primary key uniquely identifies each tuple // Each tuple in the table is
+unique
+• Primary key can be used as a foreign key in another table
+• «.. to form a link/relationship between the tables
+By example:
+• Identification of a primary key in a table
+• Describing that primary key in another table as a foreign key
+M6
+3(c) 1 mark for each correct link 3
+3(d) 1 mark per bullet point to max 3 3
+• There are no repeating groups (1NF)
+• There are no partial dependencies (2NF)
+• There are no non-key dependencies // There are no transitive
+dependencies (3NF)
+3(e)(i) 1 mark for correct answer 1
+CREATE DATABASE EMPLOYEES;
+3(e)(ii) 1 mark per bullet 5
+• Create table EMPLOYEE_DATA with open and close brackets
+• EmployeeID as VarChar restricted to max 7, Gender as a
+VarChar restricted to max 6, DepartmentNumber as a VarChar
+restricted to max 2
+• FirstName and LastName as VarChar (any max lengths must
+be reasonable)
+• Date of birth as Date
+• Declaring EmployeeID as PK
+CREATE TABLE EMPLOYEE_DATA (
+EmployeeID VarChar(7),
+FirstName VarChar,
+LastName VarChar,
+DateOfBirth Date,
+Gender VarChar(6),
+DepartmentNumber VarChar(2),
+PRIMARY KEY (EmployeeID)
+);
+M7
+3(e)(iii) 1 mark per bullet 5
+• Select FirstName and LastName only
+• From both tables
+• Where DepartmentName = “Finance”
+• AND Gender = “Female”
+• Joining tables (either AND, or inner join)
+SELECT FirstName, LastName
+FROM EMPLOYEE_DATA, DEPARTMENT
+WHERE DepartmentName = "Finance"
+AND Gender = "Female"
+AND DEPARTMENT.DepartmentNumber =
+EMPLOYEE_DATA.DepartmentNumber;
+4(a) 1 mark per bullet 2
+• LDM #300 The (denary) number 300 is loaded (into the register)
+• LDD 300 The contents of address 300 are loaded (into the
+register)
+4(b) 1 mark for JPN correct 3
+1 mark for both of ADD and DEC correct
+1 mark for LDR correct
+Description Jump Arithmetic Data
+instruction operation movement
+LDR #3 Load the number 3 9
+to the Index Register
+ADD #2 Add 2 to the 9
+Accumulator
+JPN 22 Move to the 9
+instruction at
+address 22
+DEC ACC Subtract 1 from the 9
+Accumulator
+M8
+4(c)(i) 1 mark for hardware interrupt 1 mark for software interrupt 2
+For example:
+Hardware interrupt
+• Printer out of paper
+• No CD in drive
+Software interrupt
+• A running program needs input
+• Runtime error, e.g. division by zero
+4(c)(ii) 1 mark per bullet to max 5 5
+• At the start / end of each fetch-execute cycle the processor checks
+for interrupt(s)
+• Check if an interrupt flag is set // Check if bit set in interrupt register
+• Processor identifies source of interrupt
+• Processor checks priority of interrupt
+• If interrupt priority is high enough // Lower priority interrupts are
+disabled
+• Processor saves current contents of registers // saves current job
+on stack
+• Processor calls interrupt handler / Interrupt Service Routine (ISR)
+• Address of ISR is loaded into Program Counter (PC)
+• When servicing of interrupt complete, processor restores
+registers // job from stack is restored
+• Lower priority interrupts are re-enabled
+• Processor continues with next F–E cycle
+M9
+5(a) 1 mark for each correctly linked box on the right 3
+Maximum number Minimum number
+of colurs of bits
+1
+68
+2
+256
+3
+127
+7
+2
+8
+249
+9
+5(b)(i) 1 mark for correct answer 1
+40 images or frames are displayed/recorded each second
+5(b)(ii) 1 mark per bullet to max 4 4
+• Progressive – each frame contains (all the lines for) the complete
+image
+• Interlaced – each frame contains half the (number of lines) of the
+complete image
+• Progressive – frames are not divided into fields
+• Interlaced – each frame divided into two fields // One field contains
+the data for the even numbered rows / lines and the other has the
+data for the odd numbered rows / lines.
+• Progressive – complete frames are displayed in sequence
+• Interlaced – data from two frames is displayed simultaneously
+• Progressive – the number of images stored is the same as the
+frame rate // the rate of picture display is the same as the frame
+rate.
+• Interlaced – the rate of picture display (the field rate) is twice the
+rate of image frame display (the frame rate).
+• Progressive means the entire frame is refreshed each time
+• Interlaced means only half the frame is refreshed
+• Progressive has high bandwidth requirements
+• Interlaced halves the transmission bandwidth requirements.
+M10
+5(c) 1 mark per bullet 2
+88.2 kHz
+• The sound wave is sampled 88200 times per second
+32 bits
+• Each sample is stored as a 32-bit binary number

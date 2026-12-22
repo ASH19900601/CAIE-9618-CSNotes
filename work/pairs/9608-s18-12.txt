@@ -1,0 +1,402 @@
+Q2
+1 An operating system (OS) is usually pre-installed on a new computer.
+(a) The OS performs a number of different tasks such as file management and peripheral
+management.
+(i) State three file management tasks the OS performs.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) State three printer management tasks the OS performs.
+1 ___
+2 ___
+3 ___
+[3]
+(b) Utility software is usually pre-installed on a new computer.
+(i) The following table lists four programs. Put one tick (3) in each row to indicate whether
+or not the program is utility software.
+Program True False
+Database
+Virus checker
+Web browser
+Backup software
+[4]
+(ii) Name two other utility programs.
+Program 1 ___
+Program 2 ___
+[2]
+Q3
+Question 2 begins on the next page.
+Q4
+2 (a) A greenhouse control system has four input parameters (H, D, T, W) and two outputs (X, Y).
+Description of Parameter Binary value Condition parameter
+0 Too low
+H Humidity
+1 Acceptable
+0 Night
+D Day
+1 Day
+0 Too high
+T Temperature
+1 Acceptable
+0 Closed
+W Windows
+1 Open
+The watering system turns on (X = 1) if:
+either it is daytime and the temperature is too high
+or the humidity is too low.
+The fan turns on (Y = 1) if the temperature is too high and the windows are closed.
+Draw a logic circuit to represent the greenhouse control system.
+H
+X
+D
+T Y
+W
+[6]
+Q5
+(b) Complete the truth table for the logic expression: X = NOT A AND (B NAND C)
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q6
+3 Parity bits can be used to verify data.
+(a) The following binary number is transmitted using odd parity.
+Add the missing parity bit.
+Parity
+bit
+0 1 0 0 0 0 0
+[1]
+(b) In the following data transmitted, the first column contains the parity bits, and the last row
+contains the parity byte. A device transmits the data using even parity.
+Circle the error in the data transmitted.
+Parity Data bit
+1 0 1 0 1 1 1 1
+0 1 1 0 0 1 1 0
+1 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+Parity 0 0 0 0 1 0 0 1 byte
+[1]
+(c) The following table shows five error detection measures.
+Put one tick (3) in each row to indicate whether the measure is validation or verification.
+Measure Validation Verification
+Checksum
+Format check
+Range check
+Double entry
+Check digit
+[5]
+Q7
+4 (a) The Accumulator is a register. The current contents of the Accumulator are:
+1 1 0 1 1 0 1 1
+The current contents of the Accumulator represent an unsigned binary integer.
+(i) Convert the value in the Accumulator into denary.
+___ [1]
+(ii) Convert the value in the Accumulator into hexadecimal.
+___ [1]
+(iii) The current contents of the Accumulator represent a two’s complement binary integer.
+Convert the value in the Accumulator into denary.
+___ [1]
+(b) The binary integer represents a character from the computer’s character set.
+(i) Define the term character set.
+___ [1]
+(ii) Explain the differences between the ASCII and Unicode character sets.
+___ [2]
+(iii) The ASCII code for ‘A’ is 41 in hexadecimal.
+Calculate the ASCII code in hexadecimal for ‘Z’. Show your working.
+Working ___
+ASCII code in hexadecimal for ‘Z’ ___
+[2]
+Q8
+5 A student has recorded a sound track for a short film.
+(a) Explain how an analogue sound wave is sampled to convert it into digital format.
+___ [3]
+(b) Explain the effects of increasing the sampling resolution on the sound file.
+___ [2]
+(c) The original sound was sampled at 44.1 kHz. The sample rate is changed to 22.05 kHz.
+Explain the effects of this change on the sound file.
+___ [3]
+Q9
+(d) The student uses sound editing software to edit the sound file.
+Name two features of sound editing software the student can use to edit the sound file.
+Describe the purpose of each feature.
+Feature 1 ___
+Purpose ___
+Feature 2 ___
+Purpose ___
+[4]
+Question 6 begins on the next page.
+Q10
+6 A web page includes the following HTML and JavaScript code.
+01 <html>
+02 <body>
+03
+04 <p>Enter your mark</p>
+05 <input id="Mark" value="0">
+06 <button onclick="calcGrade()">Enter</button>
+07
+08 <script>
+09 function calcGrade() {
+10 var mark, grade;
+11 mark = document.getElementById("Mark").value;
+12 if (mark >= 90) {
+13 grade = "A"
+14 } else if (mark >= 80) {
+15 grade = "B"
+16 } else if (mark >= 70) {
+17 grade = "C"
+18 } else if (mark >= 60) {
+19 grade = "D"
+20 } else if (mark >= 50) {
+21 grade = "E"
+22 } else {
+23 grade = "U"
+24 }
+25 alert("Your grade is " + grade)
+26 }
+27 </script>
+28
+29 </body>
+30 </html>
+(a) Give the identifier of two variables used in the JavaScript code.
+1 ___
+2 ___
+[2]
+(b) Give the line number where the JavaScript code produces an output.
+___ [1]
+(c) Describe the purpose of the statement on line 11.
+___ [2]
+Q11
+(d) (i) State whether this JavaScript code will be run client-side or server-side.
+___ [1]
+(ii) Explain the difference between client-side scripting and server-side scripting.
+___ [3]
+Q12
+7 A social media website has a relational database, WEBDATA, that stores the site’s information.
+The database has three tables to store users’ details, and details of the images and text that they
+post.
+USER(UserName, FirstName, SecondName, DateOfBirth)
+PHOTO(PhotoID, UserName, Comment, UploadDate)
+TEXTPOST(PostID, UserName, DateOfPost, TheText)
+(a) (i) Explain how the relationship between the tables USER and PHOTO has been implemented.
+___ [2]
+(ii) Draw the entity-relationship (E-R) diagram to show the relationships between the three
+tables.
+[2]
+(b) A database administrator decides to enforce referential integrity.
+Use an example from the database WEBDATA to explain what is meant by referential
+integrity.
+___ [3]
+Q13
+(c) The database has been normalised to Third Normal Form (3NF).
+Define the three stages of database normalisation.
+1NF ___
+2NF ___
+3NF ___
+[3]
+(d) The following shows sample data from the USER table.
+UserName FirstName SecondName DateOfBirth
+gem123 John Smith 01/01/1995
+purpleSky Muhammed Ali 23/02/1956
+OpenWindow Sunny Amir 03/03/1997
+bluebird127 Raziya Bello 04/03/1982
+(i) Write an SQL script to create the USER table.
+___ [5]
+Q14
+(ii) The database administrator needs to alter the USER table. A new field, Country, needs
+to be added.
+Write an SQL script to add the field Country to the USER table.
+___ [2]
+M3
+1(a)(i) 1 mark per bullet to max 3 3
+• Storage space divided into file allocation units
+• Space allocated to particular files
+• Maintains/creates directory structures
+• Specifies the logical method of file storage (e.g. FAT or NTFS)
+• Provides file naming conventions
+• Controls access // implements access rights // implements password
+protection // Makes file sharing possible
+• Specifies tasks that can be performed on a file (e.g. open, close,
+delete, copy, create, move etc.)
+1(a)(ii) 1 mark per bullet to max 3 3
+• Installs printer driver
+• Sends data to the printer / buffer to print // sends documents to the
+print queue
+• Sends commands to printer
+• Receives and handles (error) messages/signals/interrupts from the
+printer
+1(b)(i) 1 mark for each correct box ticked. 4
+Program True False
+Database 9
+Virus checker 9
+Web browser 9
+Backup software 9
+1(b)(ii) 1 mark for each valid utility program to max 2 2
+e.g.
+• System clean up
+• Automatic update
+• Disk contents analysis / Disk checking / Disk repair
+• File compression
+• Disk formatter
+• Firewall
+• Disk Defragmenter
+M4
+2(a) 1 mark for each gate with the correct inputs. 6
+Final two gates must also have the correct output.
+2(b) One mark for each pair of rows. 4
+Working space
+A B C X
+0 0 0 1
+0 0 1 1
+0 1 0 1
+0 1 1 0
+1 0 0 0
+1 0 1 0
+1 1 0 0
+1 1 1 0
+M5
+3(a) 1 mark for correct parity bit 1
+Parity bit
+0 0 1 0 0 0 0 0
+3(b) 1 mark for the correct bit circled. 1
+Parity
+Data
+bit
+1 0 1 0 1 1 1 1
+0 1 1 0 0 1 1 0
+1 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+Parity
+0 0 0 0 1 0 0 1 byte
+3(c) 1 mark per each correct row 5
+Measure Validation Verification
+Checksum 9
+Format check 9
+Range check 9
+Double entry 9
+Check digit 9
+4(a)(i) 219 1
+4(a)(ii) DB 1
+4(a)(iii) −37 1
+4(b)(i) 1 mark from: 1
+• The symbols that the computer recognises/uses
+• A list of characters recognised by the computer hardware and
+software
+M6
+4(b)(ii) 1 mark per bullet to max 2 2
+• UNICODE has greater range of characters than ASCII
+• UNICODE represents most written languages in the world while ASCII
+does not ASCII used for English only
+• ASCII uses 7 or 8 bits or one byte whereas UNICODE uses up to 4
+bytes per character
+• UNICODE is standardised while ASCII is not
+4(b)(iii) 1 mark for correct working, 1 mark for correct answer 2
+Working:
+Code for Z = Code for A + 2510
+Code for Z = 4116 +2510
+Code for Z = 4116 + 1916
+Code for Z = 5A16
+Answer: 5A16
+5(a) 1 mark per bullet to max 3 3
+• Amplitude (of the sound wave) measured
+• At set / regular time intervals / per time unit / time period
+• Value of the sample is recorded as a binary number
+5(b) 1 mark per bullet to max 2 2
+• (Increasing the sampling resolution means) more bits per sample //
+larger range of values
+• Larger file size
+• More accurate representation of sound
+5(c) 1 mark per bullet to max 3 3
+• Fewer samples (per unit time)
+• File size will decrease
+• Larger gaps / spaces between samples // Greater quantization errors
+• Sound accuracy will reduce // not as close to original sound
+M7
+PPUBLISHEDD
+QuestionQ Answerr Markks
+5(d) 1 mark forr naming feaature/tool, 11 mark for description.d Max 2 feattures 4
+e.g.
+• F ading
+• CChange the volumev of aa section of the sound forf it get louuder/quieterr
+• RRemoving soound / elemments
+• DDelete sectioons of the soound wave, for example, backgroound noise
+• CCopy
+• RRepeat elemments of the sound wavve
+QuestionQ Answerr Markks
+6(a) 1 mark eaach 2
+• m ark
+• g rade
+6(b) 25 1
+6(c) 1 mark peer bullet 2
+• T akes the vaalue enteredd in the textt box / inputt field 'Mar k'
+• Stores (it) in the variablee mark // AssignsA (it) to the variaable mark
+6(d)(i) Client-sidee 1
+6(d)(ii) 1 mark peer bullet to maxm 3 3
+• CClient-side (sscript) is runn on the commputer makking the reqquest
+• ««when the (web( page) data is receeived by thee computerr
+• Server-side (script)( is ruun on the weeb server
+• T he results area sent to tthe computeer that made the requeest
+QuestionQ Answerr Markks
+7(a)(i) 1 mark peer bullet 2
+• U serName iss the primarry key in USSER
+• U serName iss (included as) a foreiggn key in PHHOTO
+7(a)(ii) 1 mark forr each correect relationsship 2
+M8
+7(b) 1 mark per bullet to max 2 for explanation 3
+• Referential integrity is making sure tables do not try to reference data
+which does not exist // A value of one attribute of a table exists as a
+value of another attribute in a different table
+• A primary key cannot be deleted unless all dependent records are
+already deleted
+• Cascading delete
+• A primary key cannot be updated unless all dependent records are
+already updated
+• Cascading update / edit
+• Every foreign key value has a matching value in the corresponding
+primary key
+• The foreign keys must be the same data type as the corresponding
+primary key
+1 mark for a suitable example
+e.g.
+• A UserName cannot be deleted from the USER table if they have a
+related photo/textpost
+• If UserName is updated in USER table, it must also be updated in
+PHOTO and TEXTPOST tables
+• Cannot create/edit a record in TEXTPOST / PHOTO without a matching
+entry in USER table
+7(c) Max 1 mark from each bulleted group 3
+1NF
+• No repeated groups of attributes
+• All attributes should be atomic
+• No duplicate rows
+2NF (in 1NF and)
+• No partial dependencies
+3NF (in 2NF and)
+• No non-key dependencies
+• No transitive dependencies
+7(d)(i) 1 mark per bullet 5
+• CREATE TABLE USER and ();
+• UserName, FirstName and SecondName as VARCHAR and commas
+• DateOfBirth as DATE and comma
+• PRIMARY KEY(UserName)
+• An appropriate NOT NULL
+CREATE TABLE USER(
+UserName: varchar(15) NOT NULL,
+FirstName: varchar(25),
+SecondName: varchar(25),
+DateOfBirth: Date,
+PRIMARY KEY(UserName)
+);
+M9
+7(d)(ii) 1 mark per bullet 2
+• ALTER TABLE USER
+• ADD COUNTRY varchar;
+ALTER TABLE USER
+ADD Country varchar;

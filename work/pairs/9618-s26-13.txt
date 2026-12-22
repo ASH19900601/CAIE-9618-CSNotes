@@ -1,0 +1,490 @@
+QP2
+1 Validation and verification can be used to protect the integrity of data.
+Complete the description of methods of ensuring data integrity by writing the missing terms.
+___ is a method of verification where the data is
+entered by a user and then manually compared to the original data to make sure that they are
+the same.
+A verification method used during data transfer calculates a value from the data
+which is transferred with the data. The receiver performs the same calculation
+and compares the result with the value transferred.
+This method of verification is ___ .
+There are several methods of data validation. ___
+check compares the data entered to a list of possible values that can be entered. If the data is
+not one of these values it is rejected.
+___ check can be used to make sure data
+entered has the correct combination of letters, numbers and symbols. For example, a code may
+need to be two capital letters, one number followed by one symbol.
+___ check is used to make sure the correct
+quantity of characters has been entered. For example, a name must be more than one character
+and less than or equal to 100 characters.
+[5]
+QP3
+2 (a) Complete the truth table for the given logic circuit.
+X
+A
+Y
+B
+Z
+working space X Y Z A B
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[2]
+(b) State two logic gates that are not in the circuit in 2(a).
+___ [1]
+QP4
+3 An animation is a sequence of bitmap images with a sound recording played at the same time.
+(a) The sound is recorded with a sampling resolution of 2 bytes.
+State what is meant by a sampling resolution of 2 bytes.
+___ [1]
+(b) (i) Explain how the data for the bitmapped images are encoded.
+___ [3]
+(ii) The bitmap images have a bit depth of 2 bytes. Each image is 2048 pixels wide by
+1536 pixels high. One second of video contains eight individual bitmap images.
+There is no sound recording in this part of the video.
+Calculate an estimate for the file size of one second of the video in mebibytes (MiB).
+Show all of your working.
+working: ___
+answer ___ MiB
+[2]
+QP5
+(c) The sound and images are compressed independently before being transmitted over the
+internet to public cloud storage.
+(i) Explain the different ways that lossless compression can be used to compress the
+images and the sound file.
+image file ___
+sound file ___
+[4]
+(ii) State what is meant by a public cloud.
+___ [1]
+(iii) Give two benefits to the animation creator of using public cloud storage for
+the animation.
+1 ___
+2 ___
+[2]
+QP6
+4 A database needs designing for a school library.
+The library stores data about books including the author, title, category and number of pages.
+The library will also store data about the students and the books they have borrowed. The data
+needs to include the student’s name and student’s class.
+Books are borrowed for 14 days. A book is late if it has not been returned within the 14 days. The
+database needs to store whether the book is late, or not late.
+(a) Create a 3-table design for the library database normalised to Third Normal Form (3NF).
+Give your table design in the format:
+TableName(Field1, Field2, Field3, …)
+A primary key is underlined with a solid line.
+A foreign key is underlined with a broken line.
+table 1 ___
+table 2 ___
+table 3 ___
+[6]
+(b) Explain the reasons why the library database should enforce referential integrity.
+___ [2]
+QP7
+Turn over
+QP8
+(c) The school is also creating a database to store data about the departments, the staff and
+classes in the school. The database is called SCHOOLDATA. The database has four tables:
+STAFF(StaffID, FirstName, FamilyName, DepartmentID)
+DEPARTMENT(DepartmentID, DepartmentName, DepartmentLeader)
+CLASS(ClassID, YearGroup, SubjectCode)
+SUBJECT(SubjectCode, SubjectName, DepartmentID)
+(i) The table shows some sample data for SUBJECT.
+SubjectCode SubjectName DepartmentID
+CS1 Computer Science IGCSE ITCS
+CS2 Computer Science IAS-level ITCS
+MA3 Mathematics IGCSE MTS
+ME4 Media IGCSE ITCS
+The Structured Query Language (SQL) scripts to create the database and the table
+SUBJECT are shown.
+01 CREATE DATA BASE SCHOOLDATA;
+02 CREATE TABLE SUBJECT(
+03 SubjectCode VARCHAR NONULL,
+04 SubjectName VARCHAR
+05 DepartmentID VARCHAR,
+06 PRIMARY KEY (SubjectCode),
+07 FOREIGN KEY (DepartmentID) REFERENCES (DepartmentID)
+08 );
+The SQL scripts contain four errors.
+Give the line number of each error and the corrected line.
+error line 1 ___
+corrected line ___
+error line 2 ___
+corrected line ___
+error line 3 ___
+corrected line ___
+error line 4 ___
+corrected line ___
+[4]
+QP9
+(ii) Write an SQL script to return each department’s name and the number of subject codes
+for that department.
+The result needs to include a suitable field name for the number of subject codes.
+Order the results in ascending order of department name.
+___ [5]
+QP10
+5 A student uses a laptop for school work. The laptop contains system software including an
+Operating System (OS) and utility software.
+(a) Hardware management is one key management task that the OS performs.
+(i) Identify two tasks the OS performs as part of hardware management.
+1 ___
+2 ___
+[2]
+(ii) Identify two other key management tasks that the OS performs.
+1 ___
+2 ___
+[2]
+(b) A disk formatter is an example of utility software.
+(i) State the purpose of utility software in a computer.
+___ [1]
+(ii) Describe the purpose of a disk formatter.
+___ [2]
+(c) The student is writing a computer program in a high-level language.
+The student imports routines from program libraries into their program.
+(i) Define the term program library.
+___ [1]
+QP11
+(ii) Describe one benefit of the student using a Dynamic Link Library (DLL) instead of a
+non-Dynamic Link Library.
+___ [2]
+6 (a) Draw one or more lines to match each denary number with its equivalent unsigned binary,
+hexadecimal or Binary Coded Decimal (BCD) value(s).
+Denary number Equivalent unsigned value
+Hexadecimal:
+121
+BCD:
+3120
+00010101100001010001
+Binary:
+289
+110000110000
+Hexadecimal:
+22516
+57F4
+Binary:
+15851
+11110111101011
+BCD:
+0011000100100000
+[4]
+QP12
+(b) Complete the binary addition. Show all of your working.
+1 1 0 1 0 1 0 0 1 1 1 1
++ 1 1 1 1 1 1 0 0 1 1 1 1
+[2]
+(c) Convert the two’s complement integer 011010110001 into denary.
+___ [1]
+(d) Tick (3) one box to identify the smallest integer that can be represented by a 16-bit two’s
+complement integer.
+0000000000000000
+1111111111111111
+0111111111111110
+1000000000000000
+[1]
+QP13
+7 A program is written in assembly language.
+(a) Complete the table by writing the name of each mode of addressing.
+mode of addressing description
+The operand is an address where the data is stored.
+The operand is an address that stores the address where
+the data is stored.
+The operand is an address. The address where the data is
+stored is calculated by adding the operand to the content of
+the index register.
+The operand is the data to be used.
+[4]
+(b) Explain how bit manipulation can be used to monitor or control a device.
+___ [3]
+(c) Identify one similarity and one difference between a right logical shift and a right
+arithmetic shift.
+similarity ___
+difference ___
+[2]
+QP14
+8 A computer is used to record sound.
+(a) The computer has Programmable Read Only Memory (PROM).
+Complete the table by naming and describing two other types of ROM.
+type of ROM description
+[4]
+(b) The sound is recorded using a microphone.
+Describe the principal operation of a microphone.
+___ [3]
+QP15
+(c) The computer outputs the sound through external speakers. The computer transfers the
+data to a buffer before the speakers output the sound.
+Describe the purpose of the buffer.
+___ [3]
+QP16
+
+
+1 [5] M5: 1 mark for each correct term
+Visual check is a method of verification where the data is entered by a user and then
+manually compared to the original data to make sure that they are the same.
+A verification method used during data transfer calculates a value from the data which is
+transferred with the data. The receiver performs the same calculation and compares the
+result with the value transferred. This method of verification is checksum.
+There are several methods of data validation. Existence check compares the data
+entered to a list of possible values that can be entered. If the data is not one of these
+values, it is rejected.
+Format check can be used to make sure data entered has the correct combination of
+letters, numbers and symbols. For example, a code may need to be two capital letters,
+one number followed by one symbol.
+Length check is used to make sure the correct quantity of characters has been entered.
+For example, a name must be more than one character and less than or equal to 100
+characters.
+2(a) [2] M6: 1 mark for each correct column
+X Y Z Working space A B
+0 0 0 1 1
+0 0 1 0 0
+0 1 0 1 0
+0 1 1 1 1
+1 0 0 1 1
+1 0 1 1 0
+1 1 0 1 0
+1 1 1 1 1
+2(b) [1] M6: 1 mark for two correct
+NAND and OR
+GUIDE Both are needed.
+3(a) [1] M6: 1 mark for:
+Each sample is stored as a 16-bit binary number // there are 2^16 / 65536 different
+amplitudes that can be recorded
+GUIDE Accept 2 bytes Or any
+equivalent.
+3(b)(i) [3] M7: 1 mark each to max 3
+• Image is a series of pixels
+• … where each pixel has one colour
+• Each colour has a unique binary number
+• The binary number/code of the colour of each pixel is stored in sequence
+3(b)(ii) [2] M7: 1 mark for working 1 mark for answer
+• 2048 * 1536 * 2 * 8 / 1024 / 1024
+• 48 MiB
+3(c)(i) [4] M7: 1 mark each
+max 2 for image and max 2 for sound
+Image e.g.
+• Run-length encoding / RLE
+• Store each colour and the number of times it appears consecutively
+Sound e.g.
+• Reduce amplitude values (dynamic range) to only those sounds used in the actual
+recording …
+• … reducing sampling resolution without impacting the sound
+• Record changes in amplitudes instead of each individual amplitude …
+• …each change requires less bits than a new amplitude
+GUIDE Accept RLE for sound but do not
+allow for both parts
+3(c)(ii) [1] M7: 1 mark for:
+• Storage located on a remote server that anyone can sign up to and use
+GUIDE Not commercial sites
+3(c)(iii) [2] M8: 1 mark each to max 2
+• Animator can access anywhere that has internet access // animator can work on the
+animation in different locations as long as they have internet
+• Animator can access from any device // animator can work on different devices
+• Animator can give authentication/access to selected people without having to
+transfer the files/animation individually // Online collaboration with colleagues
+• Storing data in the cloud reduces the need for large amounts of internal storage on
+the local devices
+• The cloud company manages backups etc.
+• The Animator not responsible for security
+• More storage capacity readily available if needed
+4(a) [6] M8: 1 mark each
+• 3 tables with suitable names e.g. Student, Book, Borrow
+• All tables given have a suitable PK
+• Book has fields: author, title, category, number of pages
+• Student has fields: Fname LName, class
+• Borrow has fields: book PK, student PK, date borrowed, field to identify book is late
+• FKs in borrow are clearly identified as the Book PK and the Student PK
+e.g.
+Book(BID, Author, Title, Category, Pages)
+Student(SID, FName, LName, Class)
+Borrow(BwID, StudentID, BookID, DateBorrowed, Late)
+GUIDE Allow composite primary key for
+Borrow table.
+Borrow table must contain
+sensible linking related fields
+Do not accept Title or Name as
+PKs.
+Allow alternatives to late e.g.
+DateBorrowed, DateDueBack,
+DateReturned.
+4(b) [2] M8: 1 mark each to max 2
+• Ensure consistency of data // up-to-date // not redundant data
+• Ensure relationships between data remain valid and prevent orphaned records
+• If a change is made in one place it is made everywhere else // cascading
+updates/deletes
+• Every foreign key has a corresponding primary key
+4(c)(i) [4] M9: 1 mark for each error line and correction
+• Line 01
+CREATE DATABASE SCHOOLDATA;
+• Line 03
+SubjectCode VARCHAR NOT NULL,
+• Line 04
+SubjectName VARCHAR,
+• Line 07
+FOREIGN KEY (DepartmentID) REFERENCES DEPARTMENT(DepartmentID)
+GUIDE Do not award mark for Line 04 if
+extra Not Null has been added
+4(c)(ii) [5] M10: 1 mark for each correct point
+• Selecting department name and counting subject code …
+• Using suitable field name
+• From statement where with join / other join method
+• Grouping by department name / department ID
+• Ordering by department name in ascending order
+Example 1:
+SELECT DepartmentName, COUNT(SubjectCode) (MP1)
+AS “NumberSubjectCodes” (MP2)
+FROM DEPARTMENT, SUBJECT
+WHERE DEPARTMENT.DepartmentID = SUBJECT.DepartmentID (MP3)
+GROUP BY (DepartmentID) MP4)
+ORDER BY DepartmentName; (MP5)
+Example 2:
+SELECT DepartmentName, Count(Subject.SubjectCode) (MP1)
+AS CountOfSubjectCode (MP2)
+FROM DEPARTMENT (INNER) JOIN SUBJECT
+ON DEPARTMENT.DepartmentID = SUBJECT.DepartmentID (MP3)
+GROUP BY DEPARTMENT.DepartmentName (MP4)
+ORDER BY (DEPARTMENT.DepartmentName) ASC; (MP5)
+Please note that these two lines are equivalent to MP1 and MP2
+SELECT DepartmentName,
+NumberSubjectCodes = Count(SUBJECT.subjectcode)
+MP1: SELECT DepartmentName,and a correct COUNT function
+MP2: CountOfSubject =
+GUIDE Accept == for =
+Accept any correct method of
+joining the tables, but no mix
+and match between methods
+In example 1 the join mark
+needs correct FROM and
+WHERE clauses
+In example 2 the join mark
+needs correct FROM… JOIN
+and ON clauses
+5(a)(i) [2] M11: 1 mark each to max 2
+e.g.
+• Transfer data between peripheral devices
+• Translate data from I/O/peripheral devices
+• Loading and installation of device drivers
+• Hardware abstraction — hiding hardware differences from applications
+• Power management — sleep states, CPU throttling, battery control
+5(a)(ii) [2] M11: 1 mark each to max 2
+e.g.
+• Memory management
+• Process management
+• File management
+• Security management // managing user accounts
+• Provide platform for running applications
+5(b)(i) [1] M11: 1 mark for:
+• Perform housekeeping/maintenance tasks // improving/optimising overall
+performance
+5(b)(ii) [2] M11: 1 mark each to max 2
+e.g.
+• Prepared a disk for future use by // initialising
+• …changing/setting file system // by example // directory structure // allocation tables
+• … naming the disk (volume label)
+• … creating a boot sector
+• …erasing all data
+• …creating partitions
+5(c)(i) [1] M12: 1 mark for:
+• Set of pre-written / pre-compiled / pre-tested routines
+5(c)(ii) [2] M12: 1 mark for benefit 1 for expansion
+e.g.
+• Maintenance not needed to be done by the programmer
+• ... because the DLL is separate from program // maintained by library creator
+• The calling program does not need recompilation by the programmer when a DLL
+file changes
+• ... because the DLL file can be updated independently of the calling program
+• … updates will apply to all programs that use the DLL file
+• (Executable) file is smaller
+• ... because it does not contain (all) the library routines // code only linked at
+execution
+• (Main) memory requirements for program is reduced
+• … because the DLL files are only loaded into memory when required
+• ... one DLL file can be used by several running programs
+6(a) [4] M13: 1 mark for each set of lines from each denary number
+Denary number Equivalent unsigned value
+Hexadecimal:
+121
+BCD: 3120
+00010101100001010001
+Binary:
+289
+110000110000
+Hexadecimal: 22516
+57F4
+Binary:
+15851
+11110111101011
+BCD:
+0011000100100000
+6(b) [2] M13: 1 mark for working
+1 mark for answer.
+1101 0100 1111
+1111 1100 1111
+1 1101 0001 1110
+1111 1 1 111
+GUIDE No marks for answer if no
+evidence of using binary
+addition.
+6(c) [1] M14: 1 mark for correct answer
+1713
+6(d) [1] M14: 1 mark for correct answer
+1000000000000000
+GUIDE Last answer
+7(a) [4] M14: 1 mark for each correct answer
+Mode of Description
+addressing
+Direct The operand is an address where the data is stored.
+Indirect The operand is an address that stores the address where the data
+is stored.
+Indexed The operand is an address. The address where the data is stored
+is calculated by adding the operand to the content of the index
+register.
+Immediate The operand is the data to be used.
+GUIDE No mnemonics / opcodes
+7(b) [3] M15: 1 mark each to max 3
+• Bit manipulation allows a change/evaluation of the state/value of a bit // masking
+Monitoring:
+• When monitoring, bit manipulation can be used to establish the state of a device
+(read inputs)
+• … by testing/observing the state of an individual bit
+Controlling:
+• When controlling bit manipulation can be used to change the state of a device
+(control output)
+• … by setting/clearing/toggling a single bit
+• … or by clearing a byte
+7(c) [2] M15: 1 mark for similarity:
+• Both lose the Least Significant Bit(s) (LSB) // // both lose bit(s) from the right of the
+number
+1 mark for difference:
+• Arithmetic retains sign/MSB while logical does not retain sign/MSB
+• MSBs are filled with 0 for logical and copies of the sign bit for arithmetic.
+GUIDE For difference, must have both
+sides
+8(a) [4] M15: 1 mark for name, 1 mark for a matching description
+• EPROM
+• Erase using UV rays // needs removing to erase // have to erase whole device //
+supports many read/write cycles
+• EEPROM
+• Erase using electric signals // erase in situ // can update parts of memory // uses
+floating gate technology // supports many read/write cycles
+GUIDE No mark for expanding acronym
+for description.
+8(b) [3] M16: 1 mark each.
+• The microphone has a diaphragm / ribbon
+• The incoming sound waves cause vibrations of the diaphragm
+• … causing a coil to move past a magnet // causing a magnet to move past a coil
+(dynamic microphone).
+• // changing the capacitance (condenser microphone) // deforms the crystal (crystal
+microphone)
+• An electrical signal is produced
+GUIDE For MP1 accept diaphragm
+equivalent e.g. cone.
+8(c) [3] M16: 1 mark each
+• Temporary storage of data
+• …until the device is ready to receive it // until a sound player takes the data
+• Data may be sent faster than it can be received // Allows for different speed of
+transmission between devices
+• Allows processor to carry out other tasks

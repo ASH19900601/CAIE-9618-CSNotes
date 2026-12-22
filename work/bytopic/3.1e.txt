@@ -1,0 +1,40 @@
+355 s21-11 5(c) [2] 解释 冰箱自动启停制冷以维持 4–6°C，解释该系统为何属于控制而非监测
+1 mark per bullet point • The system uses feedback • The system causes the temperature to change // produces an action Answer
+356 w22-13 10(a) [3] 解释 解释控制系统中反馈的重要性
+1 mark for each bullet point: • to ensure the system operates with the given criteria • ... by enabling system output to affect subsequent system input • ... thus allowing conditions to be automatically adjusted
+357 w22-13 10(b)(i) [2] 应用 给汽车防盗系统选择一个传感器并说明依据
+1 mark for identification of a suitable sensor 1 mark for corresponding justification Example: • sound sensor • if a sound occurs inside the car the alarm is activated • infra-red sensor • senses the heat of person in the car / infra-red beams are broken • pressure sensor • an intruder sits in the driver’s seat
+358 w23-11 7(b) [2] 应用 3D 打印机内的温度传感器有什么用
+1 mark for each bullet point (max 2) • To prevent overheating // ensure material is hot enough • ...by identifying the temperature of the object (being printed) • ...by identifying the temperature of the material being used
+359 w23-11 9(a) [2] 解释 反馈对控制系统为何重要
+One mark for each bullet point (max 2) • Feedback ensures that a system operates within set criteria / constraints • ...by enabling system output to affect (subsequent) system input • ...thus allowing conditions to be automatically adjusted
+360 w23-12 1(a) [1] 应用 传送带上方用何种传感器统计巧克力条数
+1 mark for: • infra-red / proximity (sensor)
+361 w23-12 1(b) [2] 应用 说明剔除重量不合格巧克力时 actuator 的作用
+1 mark for each bullet point (max 2) • Actuator generates a signal / causes an action / converts electrical energy into a mechanical force • ... to push an arm // to open a trap door // to pick up the chocolate bar with the incorrect weight
+362 s24-11 2(b) [2] 判断 可视门铃触发录像并给手机发消息，判断监测还是控制并论证
+No mark for identification of monitoring or control 1 mark each to max 2 for justification: Monitoring:  The turning on of the digital camera does not affect the input to the sensor/button  The transmission of the data/video does not affect the input to the sensor/button  The ringing of the doorbell does not affect the input to the button Control:  Video doorbell does not only store the values from the motion sensor  The data is processed, generating a signal to start the digital camera recording  Button pressed/motion detected causes a signal to be sent over a network to the smartphone
+363 s24-13 7(a) [2] 应用 为送餐机器人导航选两个传感器并说明用途
+1 mark for sensor and matching purpose to max 2: Sensor Purpose of sensor in navigation system Pressure To detect if a table or other obstacle has been hit // to detect when food is put on/taken off the tray so it can move on Infra-red To detect if there is an obstacle in the way // to indicate that it has reached the desired table Sound To detect if someone is speaking so that it can use AI to decipher the speech and whether the robot is required to stop
+364 s24-13 7(c) [2] 描述 导航控制系统如何使用反馈
+1 mark each to max 2:  Feedback ensures that a system operates within set criteria / constraints  ... by enabling system output to affect subsequent system input  ... thus allowing conditions to be automatically adjusted
+365 w24-11 5(a) [1] 填表 为开门、环境光低和两米内有人分别匹配传感器
+1 mark for all 3 appropriate sensors Scenario Type of sensor A door is open. Pressure sensor // Infra-red The external daylight-level is below a set Light sensor amount. A person is detected within 2 metres. Infra-red
+366 w24-11 5(c) [3] 判断 解释声光报警系统是监测还是控制
+1 mark for each bullet point (max 3) for a correct justification No marks for the identification of the system Monitoring system • There is no use of feedback // The light and the alarm are just warnings • The output of the floodlight or the audio alarm does not affect the input of data from the sensors • The system does not have any actuators
+367 w24-12 9(a) [2] 应用 为限高限重桥梁各选不同传感器并说明用途
+1 mark for sensor and its use in this system • Infra-red sensor • Measure / check the height of the vehicle • Pressure sensor • Measure / check the weight of the vehicle
+368 w24-12 9(b) [2] 判断 桥梁超高或超重只显示警示牌，判断系统并说明
+1 mark for each bullet point (max 2) for a correct justification No marks for the identification of the system Monitoring system • Because there is no use of feedback // the warning sign is only an indicator • ... the output of the turning on of the sign does not affect the input of data from the sensors • The system does not have any actuators
+369 w24-13 3 [3] 应用 为何汽车自动制动属于控制系统
+1 mark for each bullet point (max 3) • The system uses feedback • The system acts independently • Input data causes the car to brake • … braking decreases the/changes the distance to the object • … this new distance is used to determine whether/how hard the car needs to brake Answer
+370 s25-11 4(b) [2] 应用 为无人结账商店选一种传感器，说明怎样检测货架上被取走的商品
+1 mark for sensor, 1 mark for corresponding use e.g. Sensor Use Pressure Detects when the pressure of an item is removed from a shelf / put back on a shelf Infrared Detects when the beam is broken for an item removed / added
+371 w25-11 9 [3] 比较 说明监测系统与控制系统的差异
+1 mark per bullet point, max 3 marks • Monitoring systems do not take any action whereas control systems act autonomously to change the environment if the values are out of a prescribed range • Control systems use actuators monitoring systems do not have any actuators • Control systems make use of feedback monitoring systems do not make use of feedback • The output from a monitoring system does not affect the subsequent input whereas output from a control system affects the next input.
+372 w25-12 11 [3] 判断 有人进入或离开 2 m 范围时自动开关门，判断并论证
+1 mark per bullet point, max 3 marks Identification: Control system (no mark) Justification: • The system uses an actuator to open or close the doors • The output / opening the doors allows people to move, which changes the input to the sensor • The system acts autonomously on the feedback from a sensor
+373 s26-12 6(b) [2] 判断 判断向手机上传健康数据的装置是监测还是控制并论证
+No mark for the choice. 1 mark for each correct point to max 2 Monitoring: • The system only records/transmits the data • It does not make use of feedback // it does not change the environment • The output does not affect the next input • It does not contain an actuator GUIDE Not performing an action is NE for the no actuator mark
++589 s26-13 7(b) [3] 解释 说明位操作怎样监测或控制设备
+1 mark each to max 3 • Bit manipulation allows a change/evaluation of the state/value of a bit // masking Monitoring: • When monitoring, bit manipulation can be used to establish the state of a device (read inputs) • … by testing/observing the state of an individual bit Controlling: • When controlling bit manipulation can be used to change the state of a device (control output) • … by setting/clearing/toggling a single bit • … or by clearing a byte

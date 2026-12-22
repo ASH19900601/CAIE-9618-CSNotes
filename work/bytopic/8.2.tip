@@ -1,0 +1,22 @@
++738 s26-11 4(d)(i) [4] 解释 validation 与 verification 怎样维护数据库数据完整性 | 前者按标准排除不合要求的值，后者核对原始意图、防止录入时意外改动。实例也可计分，最多 4 分。两项不能都只报方法名。
+846 s21-11 7(c) [3] 描述 列出 data dictionary 中存储的三项内容 | 每项 1 分，最多 3 分。Table name、field name、data type、validation 类型、primary key、foreign key 或 relationships。
+847 w21-11 5(b) [3] 应用 Javier 的每位经理负责一家或多家车店，描述如何用 access rights 防止越权访问数据库 | 每点 1 分，最多 3 分。如业主和经理使用不同账号，按人限制可访问的数据及读写权限，分配专用 views 使经理只见所辖店铺数据。
+848 w21-12 6(b) [3] 描述 描述店长使用的 DBMS 中 data dictionary 的用途和内容 | 存储数据库 metadata 1 分，内容示例每项 1 分、最多 2 分。如字段名、表名、校验规则、数据类型、主键或外键、关系。
+849 s22-12 5(e) [6] 填空 从词表选词，补全 DBMS 中数据管理、结构与关系建模、搜索和开发工具的描述 | 每空 1 分。data dictionary、field names 与 primary keys（可互换）、logical schema、query、interface。
+850 w22-12 5(d)(i) [2] 定义 举例描述 data dictionary 的含义 | 说明它存储数据库的 metadata 得 1 分，举例另 1 分，如表名、字段名、验证规则、数据类型、主外键或关系。
+851 w22-12 5(d)(ii) [2] 描述 描述 logical schema 的含义 | 每点 1 分，取两点。概述数据库结构、对实际情景建模、可用 E-R 图表示、独立于具体 DBMS。
+852 w22-13 2(b) [1] 定义 识别描述数据结构及其关系的 DBMS 特性 | Logical schema。
+853 w22-13 2(f) [2] 描述 描述 DBMS 中 query processor 的用途 | 输入标准、搜索符合条件的数据、整理并呈现结果，每点 1 分，最多 2 分。
+854 s23-11 2(a)(i) [2] 定义 定义 data dictionary 并举一个内容实例 | 数据库的元数据 1 分，例如字段名、表名或数据类型 1 分。
+855 s23-11 2(a)(ii) [2] 定义 解释数据库中的 data integrity 并举实施例 | 保证一致性 1 分。参照完整性、级联更新或删除、验证规则等实例 1 分。
+856 s23-12 2(a) [4] 填表 补齐马术学校 DBMS 的工具、特性及说明 | 数据字典存元数据，查询处理器执行查询。后两空 logical schema、developer interface。各 1 分。
+857 w23-12 2(b) [4] 描述 除身份认证外，DBMS 如何保障安全 | 只有名称最多 2 分。展开备份恢复、权限分配、视图、记录锁或表锁、加密如何保护数据，共 4 分。
+858 s24-11 6(b) [4] 描述 描述 data dictionary 与 logical schema | 每项最多 2 分。前者存元数据和字段特性，后者为独立于平台的概念设计，可用 E-R 图说明。
+859 w24-13 4(e) [3] 解释 说明 DBMS 如何支持数据完整性 | 强制参照完整性、变化经级联同步、各外键对应有效主键，各 1 分。
+860 s25-12 5(c)(i) [4] 解释 指出 DBMS 防止未经授权访问游戏 USER 表的两种方法，分别说明如何保护数据 | 每种方法 1 分，配套解释 1 分。如 access rights 限制读写、库或表密码限制访问、加密使无密钥者无法读懂、views 排除 USER 数据。
+861 s25-12 5(c)(ii) [2] 描述 给出 DBMS 维护 data integrity 的两种方式 | 每点 1 分，最多 2 分。如 validation、强制 referential integrity、级联更新或删除、确保数据库规范化。
+862 s25-13 6(d)(i) [3] 描述 除属性名、表名、外键和主键外，给数据字典中的三项内容 | 关系、视图、数据类型、验证规则。任选三项各 1 分。
+863 s25-13 6(d)(ii) [3] 描述 设计者如何使用 DBMS 的 developer interface | 管理数据库对象，创建输入表单和控件、设计报告、添加操作或查询菜单。最多 3 分。
+864 w25-12 4(d) [2] 描述 说明 developer interface 有什么用 | 维护表、关系、表单及控件、报告、菜单、查看内容与元数据、编写或运行查询。最多 2 分。
+865 w25-13 5(d) [4] 应用 DBMS 如何保护顾客数据，写两种方法 | 每项方法及对应说明各 1 分。可用认证、访问权、定期备份、加密或视图，并结合顾客资料说明保护作用。
+866 s26-12 3(c) [5] 填空 填写数据字典及其中两项内容、模式类型、权限和开发工具 | data dictionary、logical、access rights、developer interface 各 1 分。另举 primary key 和 foreign key 合得 1 分。每空看首答，排除已给表名、字段名和关系，metadata 或 key 不足。

@@ -1,0 +1,380 @@
+QP2
+1 (a) State what is meant by analogue data.
+___ [1]
+(b) Draw one line from each term to its most appropriate description.
+Term Description
+the number of samples taken sampling per second
+taking measurements at regular sampling rate intervals and storing the values
+the number of bits used to store sampling resolution each sample
+[2]
+QP3
+2 (a) Describe the impact of increasing the image resolution on the quality of a bitmap graphic.
+___ [2]
+(b) Calculate the file size of a bitmap image using the following information:
+• image resolution of 2048 pixels wide and 1024 pixels high
+• bit depth of 16 bits.
+Give your answer in kibibytes. Show your working.
+Working ___
+Answer in kibibytes ___
+[2]
+QP4
+3 A company sells online Computer Science courses to students in different countries.
+The courses are stored on a public cloud.
+(a) (i) Explain why the company uses a public cloud to store these courses.
+___ [2]
+(ii) Describe two disadvantages of storing data on a public cloud compared to storing data
+on a server in a Local Area Network (LAN).
+1 ___
+2 ___
+[4]
+(iii) State how the following security measures can be used to protect computer systems.
+Firewall ___
+Encryption ___
+Passwords ___
+[3]
+QP5
+(b) The company uses a database, COURSES, to store data about the courses and their tutors.
+Each course starts at different times of the year and may have a different tutor.
+The database has the following structure:
+COURSE_INFORMATION(CourseID, Description, Cost)
+TUTOR(TutorID, TelephoneNumber, EmailAddress, TutorName)
+COURSE_SCHEDULE(CourseID, DateStarted, TutorID)
+(i) Complete the entity‑relationship (E‑R) diagram for the database COURSES.
+COURSE_SCHEDULE TUTOR
+COURSE_INFORMATION
+[1]
+(ii) Write the Structured Query Language (SQL) script to return the total number of courses
+that have started after 9 September 2023.
+The value returned must have an appropriate field name.
+___ [4]
+QP6
+(c) An example of a tutor ID is NK16C6.
+An administrative officer enters the tutor ID into the TUTOR table.
+Explain how data verification can be used when the tutor ID is entered.
+___ [4]
+QP7
+4 (a) Complete the truth table for the logic expression:
+Y = ((P AND Q) XOR ((NOT Q) OR R)) AND NOT P
+Working space
+P Q R Y
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[2]
+(b) Draw a logic circuit for the logic expression:
+Y = ((P AND Q) XOR ((NOT Q) OR R)) AND NOT P
+P
+Q Y
+R
+[2]
+QP8
+5 A programmer uses an Integrated Development Environment (IDE) to develop a program that
+monitors air quality.
+(a) Describe the following features of a typical IDE.
+Context‑sensitive prompts ___
+Single stepping ___
+[4]
+(b) The program is distributed by downloading the source code and its library files from a web
+server.
+(i) Explain the reasons for compressing the files.
+___ [2]
+(ii) The program files are stored on a new hard disk after they have been downloaded.
+Describe the reasons why a hard disk formatter is needed for the new hard disk.
+___ [3]
+QP9
+6 (a) State two benefits to a programmer of distributing a program using a shareware licence.
+1 ___
+2 ___
+[2]
+(b) Explain why it is important for a programmer to join a professional ethical body.
+___ [4]
+QP10
+7 A laptop computer has Static RAM (SRAM).
+A virtual reality headset and a laser printer are connected to the laptop.
+(a) Explain why Static RAM is used in the laptop instead of Dynamic RAM.
+___ [2]
+(b) Identify two reasons for using Electrically Erasable Programmable ROM (EEPROM) in a
+virtual reality headset.
+1 ___
+2 ___
+[2]
+(c) Describe how the laser printer makes use of a buffer.
+___ [4]
+QP11
+(d) Identify one port that could be used to connect the virtual reality headset to the laptop.
+Justify your choice.
+Port ___
+Justification ___
+[3]
+QP12
+8 (a) Data verification is one method of protecting the integrity of data.
+Describe one other method of protecting the integrity of data.
+___ [2]
+(b) State one difference and one similarity between pharming and phishing.
+Difference ___
+Similarity ___
+[2]
+(c) Explain how the data security risks of malware can be restricted.
+___ [3]
+QP13
+9 A computer system is designed using the basic Von Neumann model.
+Registers and buses are components in the Von Neumann model.
+(a) (i) Identify three other components in the Von Neumann model of a computer system.
+Do not include registers or buses in your answers.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) Identify two differences between special purpose registers and general purpose
+registers.
+1 ___
+2 ___
+[2]
+QP14
+(b) The following incomplete table contains steps of the Fetch‑Execute (F‑E) cycle and their
+descriptions.
+Complete the table by writing the missing steps using register transfer notation and the
+missing descriptions.
+Step Description
+___ The address in PC is incremented.
+MDR [[MAR]] ___
+MAR [PC] ___
+___ The contents of MDR are copied into CIR.
+[4]
+(c) Interrupts can be caused by software programs or hardware devices.
+State one cause of a software interrupt.
+___ [1]
+QP15
+(d) The following statements describe the stages that the CPU performs when an interrupt is
+detected.
+There are three missing statements.
+Write the letter of the missing statements from the table in the correct place to complete the
+description.
+1 At the end of each Fetch‑Execute (F‑E) cycle, the processor checks if an interrupt flag is
+set.
+2 ___
+3 If the interrupt priority is high enough, the processor saves the current contents of the
+registers.
+4 ___
+5 When servicing of the interrupt is complete, the processor restores the registers.
+6 ___
+Letter Stage
+The address of the Interrupt Service (ISR) handling routine is loaded into the A Program Counter (PC).
+B Lower priority interrupts are re‑enabled.
+C The device causing the interrupt transfers data to the CPU.
+The processor identifies the source of the interrupt and checks the priority of D the interrupt.
+E The ISR is incremented.
+[3]
+QP16
+
+
+MS3
+1(a) 1 mark for: 1
+• data values that are continuously changing // variable // any value
+1(b) 1 mark for 1 correct line 2
+2 marks for 3 correct lines
+Term Description
+sampling the number of samples
+taken per second
+taking measurements at
+sampling rate regular intervals and storing
+the values
+the number of bits used to
+sampling resolution
+store each sample
+2(a) 1 mark for each bullet point: 2
+• more pixels can be stored / are available
+• the image is sharper / less pixelated
+2(b) 1 mark for answer. 1 mark for working 2
+Answer: 4096 kibibytes
+Working:
+File size = (2048  1024  16) / (8  1024)
+MS4
+3(a)(i) 1 mark for each bullet point (max 2). 2
+• Courses must be available to anyone who wishes to follow them
+• Courses must be available on the internet
+• Company is willing to share infrastructure with other companies (public)
+• …which is more economic for the company
+3(a)(ii) 1 mark for each bullet point (max 2 for each disadvantage). 4
+• There could be a possible loss of control unlike the LAN
+• …because the data is stored on a remote infrastructure / someone else’s
+infrastructure
+• …reliance on external agency to complete tasks, e.g. backups, security
+• Requires reliable internet connection
+• …to ensure access to the remote data, more likely with LAN
+• Increased recurring costs
+• ...as cloud provider charges must be paid, costs for LAN once only.
+3(a)(iii) 1 mark each for firewall, encryption and passwords. 3
+Firewall:
+• Monitors incoming and outgoing traffic and rejects any traffic that does not
+meet the set rules
+Encryption:
+• Ensures that if data is intercepted / obtained it cannot be understood
+without the decryption key
+Passwords:
+• Ensures only users with the correct password can access the resources //
+prevents unauthorised access
+3(b)(i) 1 mark for both 1:M relationships as follows: 1
+MS5
+3(b)(ii) 1 mark for each bullet point. 4
+• SELECT Count(CourseID)
+• AS NumOfCourses
+• FROM COURSE_SCHEDULE
+• WHERE DateStarted > "09/09/23";
+SELECT Count(CourseID) AS NumOfCourses FROM
+COURSE_SCHEDULE
+WHERE DateStarted > "09/09/23";
+3(c) 1 mark for each bullet point. 4
+• The administrator completes a visual check / checks by eye
+• …that the tutor identifier input matches the tutor identifier on the original
+document
+• Double entry check // the administrator (or a second person) enters the
+number a second time
+• …and the system compares it with the first entry
+4(a) 1 mark for each set of highlighted rows 2
+P Q R Y
+0 0 0 1
+0 0 1 1
+0 1 0 0
+0 1 1 1
+1 0 0 0
+1 0 1 0
+1 1 0 0
+1 1 1 0
+4(b) 1 mark for P AND Q and NOT Q OR R 2
+1 mark for NOT gate and AND gate and XOR gate
+MS6
+5(a) 1 mark for each bullet point (max 2 for each feature). 4
+Context-sensitive prompts:
+• As the code is being written
+• …the options to complete the statement are shown
+Single stepping:
+• allows the programmer to execute the program one line at a time
+• …so that the effects of each statement can be seen
+5(b)(i) 1 mark for each bullet point (max 2). 2
+• To reduce the time it takes to download the program files from the web
+server // to upload them to the server in the first place
+• To reduce the amount of storage space used on the web server // user’s
+device
+5(b)(ii) 1 mark for each bullet point (max 3). 3
+• Disk needs to be prepared for initial use
+• Disk needs to be checked for errors
+• A new file system needs to be generated on the disk
+• The file allocation table needs to be set up
+6(a) 1 mark for each bullet point (max 2). 2
+• Users are able to trial the program and may offer the programmer
+constructive feedback
+• More people might try the program because the trial is free of charge
+• Allows bugs to be found and corrected on a wide range of computer
+system configurations improving the programmer’s original program
+• Users that find the trial useful will buy the program so programmer gets
+income
+• Allows the program to be copyrighted and so protects the programmer’s
+intellectual property rights // no illegal modification allowed
+MS7
+6(b) 1 mark for each bullet point (max 4). 4
+• The programmer has ethical guidelines to follow
+• …so purchasers of programs know the standards being applied
+• …so programmer does not have to decide what is ethical or not
+• Clients know programmer is reputable
+• …recognition of programmer’s skills/knowledge
+• There may be an entry requirement / exam
+• … so clients know that the programmer is competent
+• Professional ethical body provides help and support
+• Such as legal advice // by appropriate example
+• Enables programmer to attend the ethical body’s training courses
+• …to keep skills up to date // to develop skills
+7(a) 1 mark for each bullet point (max 2). 2
+• Static RAM has faster access time
+• …because it does not need to be refreshed
+• …used on the CPU for improvement of CPU cache speed
+• Static RAM has lower
+7(b) 1 mark for each bullet point (max 2) 2
+• EEPROM allows frequent / multiple read / write / erase operations
+• …which means that the contents of the firmware in the headset can be
+changed easily
+• …without fully erasing the contents of the firmware in the headset first
+7(c) 1 mark for each bullet point (max 4) 4
+• The print instructions and data are sent by the laptop to a buffer (at laptop
+speed)
+• The data is transferred from the buffer to the printer (at printer speed)
+• …allowing user to continue using the laptop // and allowing processor to
+continue processing
+• …instead of waiting for relatively slower printer
+• When the buffer is empty an interrupt is sent to the laptop
+• …requesting more data
+MS8
+7(d) 1 mark for naming a correct port 2 marks for matching justification 3
+• USB
+• …has fast data transfer speeds for data (to the headset)
+• …is a universal/popular cable // universal standard
+• HDMI
+• …allows video and audio to be transferred (on the same cable)
+• …convenience of HDMI as no need for two cables
+8(a) 1 mark for each bullet point (max 2) 2
+• Validation // a validation method named or described
+• …protects the data by ensuring that the data is reasonable / sensible and
+within specified bounds
+8(b) 1 mark for difference 2
+1 mark for similarity
+Difference:
+• Pharming is malicious code that redirects to a fake website. Phishing
+uses an email to prompt user action.
+• Pharming is automatic. Phishing requires user action.
+Similarity:
+• Both try to obtain financial or personal information
+• Both are a false representation of an official organisation, e.g. a bank
+• Both make use of fake websites
+MS9
+8(c) 1 mark for each bullet point (max 3). 3
+• Download programs from reputable websites / sources
+• …as these are less likely to contain malware
+• Backup / archive computer systems
+• …so they can be restored in case of data loss from malware program
+installation
+• Install and run anti-malware program
+• …so that regular scans can be made for known malware
+• …and if malware is found it can be quarantined / removed
+• …and computer’s anti-malware definitions are regularly updated
+• Using a firewall to block unused ports
+• …so that malware cannot enter the computer system
+• Deny administrator privileges to everyday users
+• …so that malware cannot be downloaded by everyday users
+• Avoid the use of / access to removable devices
+• …so that malware cannot be installed from these devices
+9(a)(i) 1 mark for each bullet point (max 3). 3
+• Control unit (CU)
+• Arithmetic and Logic Unit (ALU)
+• Immediate Access Store (IAS)
+• (System clock)
+9(a)(ii) 1 mark for each bullet point (max 2). 2
+• Special purpose registers hold the status of a program whereas general
+purpose registers hold the temporary data while performing operations.
+• Special purpose registers are specialised for a specific use, whereas
+general purpose registers are used for any purpose.
+• General purpose registers can be used by most instructions, whereas
+special purpose can only be used by certain instruction
+MS10
+9(b) 1 mark for each correct answer (shaded cells) 4
+Step Description
+PC  [PC] + 1 The address in PC is incremented.
+The data in the location pointed to by the MAR MDR  [[MAR]]
+is copied to the MDR.
+MAR  [PC] The contents of PC are copied to the MAR.
+CIR  [MDR] The contents of MDR are copied into CIR.
+9(c) 1 mark for an appropriate example. 1
+Examples:
+• Division by zero
+• Runtime error
+• Out of memory bounds
+• Program requesting an external device / input
+• Buffer overflow
+9(d) 1 mark for each letter in the correct position (2, 4 and 6) 3
+D
+A
+B

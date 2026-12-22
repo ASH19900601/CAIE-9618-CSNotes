@@ -1,0 +1,400 @@
+Q2
+1 A computer has Random Access Memory (RAM) and Read Only Memory (ROM).
+Tick (✓) one or more boxes in each row to identify whether each statement refers to RAM, ROM
+or both.
+Statement RAM ROM
+Stores data permanently
+It is volatile
+Stores the start-up instructions for the computer
+Directly accessed by the CPU
+Type of main memory
+Stores currently running applications
+Can be static or dynamic
+[3]
+2 A travel company is designing a website.
+(a) The bitmap logo for the travel company is shown.
+Each colour is represented by a letter, for example, R = red, B = black, W = white.
+Bitmap Logo
+R R R R R R R R
+R B B B B B W R
+R B W W W B W R
+R B W W W W W R
+R B W W B B W R
+R B W W W B W R
+R B B B B B W R
+R R R R R R R R
+(i) State the minimum number of bits needed to represent each pixel in the bitmap logo.
+___ [1]
+Q3
+(ii) Calculate the minimum file size, in bytes, of the bitmap logo. Show your working.
+Working ___
+File size ___
+[3]
+(b) The travel company uploads a video to its website. The video is stored as an MP4 file. MP4 is
+an example of a multimedia container format.
+Describe what is meant by a multimedia container format.
+___ [2]
+(c) Complete the following sentences that describe two terms related to videos.
+___ is when a sequence of consecutive pixels
+in the same frame have the same value.
+___ is when a pixel in the same location in two
+consecutive frames has the same value.
+[2]
+Q4
+3 Upali travels for his work and uses his mobile phone to access the World Wide Web (WWW) and
+to communicate with his office by email. His office has a fixed connection to the Internet.
+(a) Identify two types of communication systems that support the transmission of his data.
+1 ___
+2 ___
+[2]
+(b) Upali connects his computer to the Local Area Network (LAN) when he is in the office.
+The network uses both copper cables and fibre optic cables.
+Identify two other examples of network hardware that can be used in a LAN.
+1 ___
+2 ___
+[2]
+(c) Checksum is one method used for verification of transmitted data within a network.
+Name and describe one other method of verifying transmitted data.
+Method ___
+Description ___
+[3]
+Q5
+(d) Upali works for a company that stores data on a web server.
+Describe two security measures that can be used to protect a web server from unauthorised
+access.
+1 ___
+2 ___
+[4]
+Q6
+4 The following table shows part of the instruction set for a processor. The processor has one
+general purpose register, the Accumulator (ACC), and an Index Register (IX).
+Instruction
+Explanation Op Operand Code
+Direct addressing. Load the contents of the location at the given
+LDD <address> address to ACC
+CMP <address> Compare the contents of ACC with the contents of <address>
+SUB <address> Subtract the contents of the given address from the ACC
+INC <register> Add 1 to the contents of the register (ACC or IX)
+DEC <register> Subtract 1 from the contents of the register (ACC or IX)
+STO <address> Store contents of ACC at the given address
+END Return control to the operating system
+(a) The instructions in the processor’s instruction set can be grouped according to their function.
+(i) Identify three different instruction groups from the instructions given in the table.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) Identify one instruction group not given in the table.
+___ [1]
+Q7
+(b) The following are four special purpose registers used in the processor:
+• Program Counter (PC)
+• Memory Data Register (MDR)
+• Memory Address Register (MAR)
+• Current Instruction Register (CIR)
+Describe the purpose of any three registers from the four given.
+Register 1 ___
+Description ___
+Register 2 ___
+Description ___
+Register 3 ___
+Description ___
+[6]
+Q8
+5 Jackie is writing a program in a high-level language (HLL). The program makes use of Dynamic
+Link Library (DLL) files.
+(a) Complete the following sentences about DLL files by writing the missing words from the list
+given below.
+closed corrupted directory edited
+errors executable opened recompile
+running tested validated verified
+The ___ file does not contain the library routines.
+A DLL file can be ___ without having to ___ the
+calling program.
+One drawback of a DLL file is that the main program could stop working if the DLL file is
+___ .
+[4]
+(b) Jackie will use language translation software to run her HLL program.
+Identify and describe one type of language translator.
+Translator ___
+Description ___
+[4]
+(c) Explain the reasons why Jackie should copyright her program.
+___ [2]
+Q9
+6 A computer has file compression and defragmenter software.
+Describe these utility programs.
+File compression ___
+Defragmenter ___
+[4]
+7 Complete the truth table for the logic expression:
+X = NOT(A AND B) OR NOT((C OR A) AND (B OR C))
+Working space
+A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q10
+8 An employment agency keeps records of its contracts with employers and workers in a relational
+database.
+These are some of the tables in the database:
+EMPLOYER(EmpId, EmpName, EmpAddress, EmpPhoneNumber)
+WORKER(WkId, WkFirstName, WkLastName, WkAddress, WkPhoneNumber)
+CONTRACT_TYPE(ConTypeId, ConName)
+CONTRACT(ConId, ConTypeId, EmpId, WkId, RefConNumber)
+(a) Complete the entity-relationship (E-R) diagram for this part of the database.
+EMPLOYER WORKER
+CONTRACT_TYPE CONTRACT
+[3]
+(b) Write a Data Definition Language (DDL) statement to change the CONTRACT table to remove
+the attribute RefConNumber.
+___ [2]
+Q11
+(c) The following table has examples of DDL and Data Manipulation Language (DML) statements.
+Tick (✓) one box in each row to identify whether each statement is an example of DML or
+DDL.
+Statement DML DDL
+ADD PRIMARY KEY
+ALTER TABLE
+SELECT FROM
+INNER JOIN
+CREATE DATABASE
+[2]
+(d) The field WkPhoneNumber cannot be empty and must have a maximum of 14 characters.
+Describe two ways the field WkPhoneNumber can be validated.
+1 ___
+2 ___
+[4]
+(e) State what is meant by a candidate key.
+___ [1]
+(f) Describe what is meant by a secondary key.
+___ [2]
+Q12
+(g) The database is stored on a magnetic hard disk.
+Describe the basic internal layout and operation of a magnetic hard disk drive.
+___ [5]
+9 The sequence of operations shows, in register transfer notation, the fetch stage of the
+fetch-execute cycle.
+1 MAR ← [PC]
+2 PC ← [PC] + 1
+3 MDR ← [[MAR]]
+4 CIR ← [MDR]
+Write a description of each of the three register transfer notations given in the following table.
+Register transfer notation Description
+MAR ← [PC]
+PC ← [PC] + 1
+MDR ← [[MAR]]
+[3]
+Q13
+10 An 8-bit binary number can be interpreted in many ways.
+(a) State the number of different values that an 8-bit unsigned binary integer can represent.
+___ [1]
+(b) Give the smallest and largest denary values that an 8-bit two’s complement integer can
+represent.
+Smallest ___
+Largest ___
+[2]
+M3
+1 1 mark for each shaded set of rows 3
+Statement RAM ROM
+Stores data permanently 
+It is volatile 
+Stores the start-up instructions for the
+
+computer
+Directly accessed by the CPU  
+Type of main memory  
+Stores currently running applications 
+Can be static or dynamic 
+2(a)(i) 2 bits 1
+2(a)(ii) 2 marks for correct working, 1 mark for correct answer 3
+Working:
+• Pixels is 8 * 8
+• Bytes = (2 * 8 * 8) / 8 // (2 * 64) / 8
+Answer: 16 (bytes)
+2(b) 1 mark per bullet point to max 2 2
+• A metafile / wrapper
+• …that contains audio and video // …that contains various different types
+of data
+• Describes how the (encoded) data is stored
+• Is not confined to any one codec / compression method
+• Synchronises the different types of data (on playback)
+2(c) 1 mark for each correct term 2
+• Spatial redundancy is when a sequence of consecutive pixels in the
+same frame have the same value.
+• Temporal redundancy is when a pixel in the same location in two
+consecutive frames has the same value.
+M4
+3(a) 1 mark per bullet point to max 2 2
+• Cell phone network
+• Satellite system
+• Public Switched Telephone Network
+3(b) 1 mark per bullet point to max 2 2
+Many correct answers, for example:
+• Server
+• Router
+• Gateway
+• Radio transmitter/receiver //WAP
+• Hub
+• Switch
+• Repeater
+3(c) 1 mark for name and max 2 marks for matching description 3
+Parity check
+• Counts if the number of 1s or 0s in each byte is odd or even
+• Adds a bit to make the number odd or even
+• Parity is re-calculated at receiving end and a change in parity indicates
+corruption
+Echo check
+• Receiver sends data back to sender
+• Sender compares data received with original
+• Sender either confirms or resends data
+Automatic repeat request (ARQ)
+• Uses error detection method to detect errors in individual packets
+• Sends a negative acknowledgement if an error
+• Uses timeouts to detect missing packets
+• Automatically asks for a repeat of the data from the sender
+M5
+3(d) 1 mark per bullet point to max 2 per security measure, max 4 in total 4
+e.g.
+• Firewall
+• …denies access to data that does not conform to set rules
+• ... maintains a blacklist/whitelist of IP addresses
+• Proxy
+• …denies access to data that does not conform to set rules
+• … prevents some requests ever reaching the server
+• Authentication
+• ... makes use of usernames and strong passwords...
+• ... without a correct unique combination of characters data on the server
+cannot be accessed
+• ... makes use of biometrics ...
+• ... unique features of individuals that cannot be guessed
+• ... makes use of two step verification ...
+• ... a verification code is sent to a mobile phone or other device
+4(a)(i) 1 mark per bullet point to max 2 3
+• Compare instructions
+• Arithmetic operations
+• Data movement
+4(a)(ii) 1 mark only from 1
+• Unconditional and conditional jump instructions
+• Input and output of data
+4(b) 1 mark per bullet point to max 2 per register, max 6 in total 6
+Program Counter
+• Points to the address ...
+• ... of the next instruction to be fetched
+• So the address can be transferred to/from the MAR
+Memory Address Register
+• Points to the address where data to be fetched/stored is located
+• So data can be transferred to/from the MDR
+Memory Data Register
+• Holds the data received from/ transmitted to memory
+• So data can be received from/transmitted to the CIR
+Current Instruction Register
+• Holds the data received from the MDR
+• CIR stores the current instruction being processed
+M6
+5(a) 1 mark per correct word 4
+The executable file does not contain the library routines.
+A DLL file can be edited without having to recompile the calling program.
+One drawback of a DLL file is that the main program could stop working if the
+DLL file is corrupted.
+5(b) 1 mark for name, 1 mark per bullet point to max 3 for description 4
+Interpreter
+• Converts high level language code into low level code
+• Translates and runs one line at a time
+• Stops when an error occurs
+• Allows errors to be corrected in real time // errors can be corrected and
+translation continued from that point
+Compiler
+• Converts high level language code into low level code
+• Translates the whole program before attempting to run it
+• Creates an executable file/object code...
+• ... if there are no errors
+• Generates a report of all the errors
+5(c) 1 mark per bullet point to max 2 2
+• Formal / legal recognition of ownership // To protect her intellectual
+property rights
+• Formal / legal restrictions on the use of the program
+6 1 mark per bullet point to max 2 per utility program, max 4 in total 4
+File compression
+• Reduces the file size
+• ... by using algorithms to change the data
+• ... which can be either lossy or lossless
+Defragmenter
+• Finds files that are split across the disk
+• …and moves the blocks that make up each file to be contiguous
+• Collates free space
+M7
+7 1 mark per pair of rows (shaded and unshaded) 4
+A B C Working space X
+0 0 0 1
+0 0 1 1
+0 1 0 1
+0 1 1 1
+1 0 0 1
+1 0 1 1
+1 1 0 0
+1 1 1 0
+8(a) 1 mark per correct relationship 3
+8(b) 1 mark per bullet point 2
+• ALTER TABLE and correct table name (CONTRACT)
+• DROP and the correct attribute name (RefConNumber)
+ALTER TABLE CONTRACT
+DROP RefConNumber;
+M8
+8(c) 1 mark for the shaded rows and 1 mark for the unshaded rows 2
+Statement DML DDL
+ADD PRIMARY KEY 
+ALTER TABLE 
+SELECT FROM 
+INNER JOIN 
+CREATE DATABASE 
+8(d) 1 mark per bullet point to max 2 per validation method, max 4 in total 4
+• Presence check
+• …to make sure the phone number is entered // to make sure the field is
+not left empty
+• Length check
+• …to make sure there are a maximum of 14 characters
+8(e) 1 mark for a correct answer 1
+An attribute (or set of attributes) that could be a primary key
+8(f) 1 mark per bullet point to max 2 2
+• An attribute that can be indexed...
+• …for faster searching
+• An attribute that is a candidate key...
+• …but is not the primary key
+M9
+8(g) 1 mark per bullet point to max 5 5
+• The disk has one or more platters …
+• … made of aluminium/glass
+• The platters are coated with ferrous oxide which is capable of being
+magnetised
+• The platters/disks are mounted on a central spindle.
+• The disks are rotated at high-speed
+• Each surface of the disk has a read-write head mounted on an arm
+positioned just above the surface
+• Electronic circuits control the movement of the arm and hence the heads
+• The surface of the platter/disk is divided into concentric tracks and
+sectors
+• The data is encoded as a magnetic pattern for each block
+• When writing to disk, a variation in the current in the head produces a
+variation in magnetic field on the disk
+• When reading from disk, a variation in magnetic field produces a variation
+in current through the head
+9 1 mark per correct description 3
+Register transfer notation Description
+MAR ←[PC] The data stored in the Program Counter is
+passed to the Memory Address Register
+PC ←[PC] + 1 The Program Counter is incremented
+MDR ←[[MAR]] The data in the address pointed to by the
+Memory Address Register is passed to the
+Memory Data Register
+10(a) 1 mark for the correct answer 1
+256
+10(b) 1 mark for each correct answer 2
+Smallest: −128
+Largest: +127

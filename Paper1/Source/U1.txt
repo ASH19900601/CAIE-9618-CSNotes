@@ -1,0 +1,266 @@
+# 1.1n|Binary and decimal prefixes|单位换算|理解
+> 看单位里的 i，再看末尾的 b 或 B。跨级先化成 bytes，比大小时保持同一单位。
+## Prefixes · 同级对照
+- **Binary** prefixes use powers of 2, whereas **decimal** prefixes use powers of 10.|86 52 34 43 55
+@ Level 级别§Binary 二进制§Decimal 十进制
+: kilo / kibi 千§1 **KiB** = 1 024 B = 2¹⁰ B§1 **kB** = 1 000 B = 10³ B|34 6 86
+: mega / mebi 兆§1 MiB = 1 024 KiB = 2²⁰ B§1 MB = 1 000 kB = 10⁶ B|6 43 52
+: giga / gibi 吉§1 GiB = 1 024 MiB = 2³⁰ B§1 GB = 1 000 MB = 10⁹ B|6 55
+: tera / tebi 太§1 TiB = 1 024 GiB = 2⁴⁰ B§1 TB = 1 000 GB = 10¹² B|16 52 55
+= 8 bits = 1 byte，8 000 bits = 1 kB，8 192 bits = 1 KiB。|6
+= 3 KiB = **3 072** B，2 TB = **2 000** GB。|52
+? 49|统一换成 bytes
+= 3 300 KiB 最大。它有 3 379 200 B，超过 3 300 kB 的 3 300 000 B 和 3 MiB 的 3 145 728 B。|49
+! 两项区别写幂的底数，再给同一级的成对实例。只谈 0、1 或用 MiB 对 kB 不能代替第二点。|86
+~ MS 的一个备选式把 1 048 576 后的单位印成 kibibytes。|55
+& 订正为 1 TiB = 1 048 576 MiB。作答直接写 2⁴⁰ bytes 最清楚。
+# 1.1n|One bit pattern, different values|先辨编码再换算|理解
+> 同一串位，读法由题目指定。无符号看位权，补码先看符号，hex 与 BCD 都分四位但读法不同。
+## One register · 同一寄存器 1100 1101
+@ Interpretation 读法§Working 做法§Result 结果
+: Unsigned 无符号§128 + 64 + 8 + 4 + 1§205|10
+: Two’s complement 补码§−128 + 64 + 8 + 4 + 1§−51|11
+: Hexadecimal 十六进制§1100 → C，1101 → D§CD|12
+: BCD 十进制编码§12 和 13 都超过 9§Invalid BCD|13
+## Base conversion · 三种过程分
+= 从二进制转 hex，右侧起每四位一组。1011 0011 1010 → B3A。|71
+= 从十进制转 hex，251 = 15 × 16 + 11，所以写 FB。也可先写 1111 1011。|18
+= 从 hex 转十进制，A04 = 10 × 16² + 0 × 16 + 4 = 2 564。|41
+= 双向核算，558 = 0010 0010 1110₂ = 22E₁₆。|65
+## Where hex is used · 不用背代码值
+= 网页颜色 #FC238A 中，红色是 FC，换算得 252。|1
+= Unicode 字符 ⅀ 的码位 2140₁₆ 转成十进制是 8 512。|64
+= 机器指令 16 4D 的首字节按本题表查操作码，后一个字节是 77，本题写 LDR #77。|o33
+! 配对题可能一个数要连两条线。3120 同时对应 1100 0011 0000₂ 和 BCD 0011 0001 0010，整组全对算 1 分。|88
+# 1.1n|Binary Coded Decimal|BCD 的用法与理由|主记
+> BCD 保留十进制数码的边界。先把整个数写成十进制，再给每个数码分配四位。
+= 1001 0101₂ 先转成 149，再逐位写 0001 0100 1001。两个中间结果各 1 分。|29
+= 同样的 0010 0111，按普通无符号数是 39，按 BCD 是 27。|23 24
+- A group of four bits with a value above 9 cannot represent a single decimal digit.|13
+## Applications · 一种情景配一个理由
+- **Electronic displays** on calculators and digital clocks show one digit at a time in each position.|47 68 33
++ … Each decimal digit can be converted separately and sent to its display position.|47 68 33
+- **Financial calculations** require exact monetary amounts.|47 68 33
++ … Decimal digits can be stored exactly, avoiding the build-up of binary rounding errors.|47 68
+- **The BIOS can store the date and time in BCD.**|47 68
++ … Conversion between BCD and denary is straightforward.|47 68 33
+- **Barcode systems** can encode each decimal digit accurately.|68
+~ Simpler conversion also makes encoding and decoding easier for programmers.|33
+! 问两项好处可直接写转换简单、便于逐位显示、金额能精确表示。问一种应用时要把理由接回该应用。|33 47 68
+^ 33|3 个独立好处，余 1 点
+^ 47|显示、财务、BIOS 三组选一，应用与理由各 1 分
+^ 68|4 组选 1，写完整一对
+# 1.1n|Signed integers|反码、补码与可表示范围|理解
+> 先把正数补足题定位数。负数的反码只翻转，补码翻转后加 1。补码读回十进制时，最高位的位权为负。
+## Range · 个数与极值
+@ Format 表示§Minimum 最小值§Maximum 最大值
+: Unsigned 8 位§0000 0000 = 0§1111 1111 = 255|22 42
+: Two’s complement 8 位§1000 0000 = −128§0111 1111 = 127|37 42 67
+: Two’s complement 12 位§1000 0000 0000 = −2 048§0111 1111 1111 = 2 047|588
+& 推广到 n 位，补码为 −2ⁿ⁻¹ 到 2ⁿ⁻¹ − 1。无符号数为 0 到 2ⁿ − 1。上表 12 位上界由位权推得。
+= 16 位有 65 536 种位型。16 位补码的最小值写成 1000 0000 0000 0000。|39 91
+## Sign and width · 确认题目要哪一种
+= One’s complement，+120 = 0111 1000，−120 则为 1000 0111。|40
+= Two’s complement，−100 从 0110 0100 翻转为 1001 1011，加 1 得 1001 1100。|17
+? 62|写出方法两步和最终值
+= 把最高位当作 −128，再加其余的正位权。1001 1111₂ 得 −128 + 16 + 8 + 4 + 2 + 1 = −97。|62
+= 另一种做法是翻转后加 1 求绝对值。12 位 1111 1011 1100 → 0000 0100 0011 → 0000 0100 0100，结果为 −68。|73 62
+! 题目要 binary 时，−128 或 −2 048 只供验算。位数不足也会改变符号。|37 67 588
+# 1.1n|Binary arithmetic and overflow|进位、借位与溢出|理解
+- An **overflow error** occurs when the result falls outside the range representable with the available bits.|8 54 60 75|w25·11 Q1(b)(ii) 算 2 分
+> 无符号加法检查最高位以外的进位。有符号补码加法检查两个同号数相加后，结果的符号是否反转。先判题目用哪种表示。
+## Adding · 竖式一定要留下进位
+? 48|进位、低八位结果、指出溢出各 1 分
+= 1001 1110 + 0110 0001 = 1111 1111。再加 0001 1001 得 **(1) 0001 1000**。标出左侧的 **overflow**。|48
+! 题面要求保留溢出位就把它单独写出来。12 位加法题若没有二进制运算过程，连结果分也拿不到。|69 89
+## Subtracting · 直接借位或加负数
+? 85|只认可二进制方法
+= 先把 30 写成 0001 1110，逐位翻转得 1110 0001，加 1 得 1110 0010。|85
+= 0110 1011 + 1110 0010 = (1) 0100 1101。八位结果为 **0100 1101**。|85
+! 直接减法标清借位。用补码则展示转负及相加的过程。先转十进制算完再转回，本题不给分。|85
+= 另一类题先给两数的十进制值。12 − 127 要先写两个正数的位串，再写 −127 = 1000 0001，最终 1000 1101。|21
+& 上一题减法的额外进位可舍去。判定补码运算溢出时看结果能否表示，不能只看有没有进位。
+# 1.1c|Character sets|字符集与编码|主记
+## How a word is stored · 存储单词
+- A **character set** contains all the characters a computer can represent.|95 100
+- Each character has a unique binary code within the set.|93 95 97 99 105
+- Replace each character with its code and store the codes in the original order.|93 99 105
+## Compare · 比较时先定清标准版还是扩展版
+@ Feature 特征§ASCII§Unicode
+: Size 位数§Standard ASCII uses **7 bits**. Extended ASCII uses **8 bits**.§Unicode encodings can use more bits. The comparison questions accept 16 or 32 bits.|96 97 98 100 102 104 106 107
+: Range 范围§ASCII has 128 codes. Extended ASCII has 256.§A much wider range of characters can be represented.|92 96 97 100 101 102 106 107
+: Scripts 文字§ASCII covers basic Latin letters, digits and symbols.§Unicode includes many writing systems and symbols such as emoji.|97 100 101 102 106 107
+- ASCII is a subset of Unicode. Both assign unique codes to characters.|97
+- The standard ASCII code space is fixed.|107
+! 三格都对才有 1 分，依次填 **7、8、16**。同异题可写共同的唯一编码，再对比位数与字符范围。|98 97
+~ 该卷另列 64 bits。另有试卷接受 8 bits 作相似点，或按 8、16 位分别举 256、65 536 种编码组合。|104 97 100 102
+& Unicode 定义码位，实际字节数取决于编码。不要把任一固定长度写成所有 Unicode 文本的通则。
+^ 101|范围更大、支持更多语言、可用 emoji，3 点选 2
+## Using a supplied code · 不背码表
+= 字符 ‘1’ 的码为 49，‘5’ 比它大 4，得 53。先辨别字符本身和该字符的编码。|94 5
+= 对照题给表，! = 33 = 21₁₆，L = 76 = 4C₁₆，ü = 252 = FC₁₆。|103
+# 1.2g|Bitmap images|位图与文件头|主记
+## Encoding · 像素怎样存进文件
+- A **pixel** is the smallest addressable part of a bitmap image.|108 112 119 136 146
+- A bitmap consists of a sequence of pixels.|127 143 150
+- Each pixel has one colour.|108 119 127 143 146 150
+- Each colour has a unique binary code.|127 143 150
+- The colour codes are stored in pixel order.|127 143 150
+! 同样的过程，s24·12 把构成与单色合为 1 分。s26 两题分开列，但全题都只取 3 分。|127 143 150
+## File header · 定义、内容和估算偏差
+- The **file header** stores metadata about the image.|108 112 118 131 140
+- It adds data to the file beyond the estimated pixel data.|140
+- Examples include file type, file size, compression type and the byte offset to the first pixel data.|112 120 148
+- Other fields include the image dimensions, colour depth and number of colours.|108 112 120 148
+! 排除题目已给的 resolution、colour depth。举例首选 file type 或 compression type。s26·12 只判第一项，不能用 metadata 代替实例。|120 148
+## Image vs screen · 两个分辨率
+@ Feature 特征§Image resolution§Screen resolution
+: Dimensions 宽高§Width × height in pixels making up the image.§Width × height in pixels the screen can display.|112 147
+: Limit 上限§The stored image resolution can be changed.§The display has a physical limit.|147
+- A lower screen resolution can reduce the visible detail of a higher-resolution image.|147
+! 第一行两格合得 1 分，只写 number of pixels 不足。另一题把显示时的 dpi 对应到 **screen resolution**，按该题词表作答。|147 136
+& 技术上 dpi 描述点的密度，和按横纵像素表示的分辨率有区别。
+# 1.2g|Vector graphics|绘图清单、对象与属性|主记
+> 一张图的 drawing list 里有多个 drawing objects。选中一个对象后能单独修改的特征就是它的 properties。
+- A **drawing object** is one element defined mathematically, such as a line or a rectangle.|122 144 145
+- A **property** defines one characteristic of a drawing object.|110 122 128 133 144
+- A **drawing list** records all the objects and the commands needed to draw them.|110 119 122 128 133 144
+- The list includes properties such as fill colour, line width and line colour.|110 128 144
+? 110|两个定义各配一个图中实例
+= The triangle, rectangle and letter R are entries in the drawing list. The triangle’s black fill is a property.|110
+## Bitmap vs vector · 一行构成一组区别
+@ Feature 特征§Bitmap image§Vector graphic
+: Encoding 编码§Store a colour for every pixel.§Store instructions for each shape.|111
+: Enlargement 放大§Pixels become visible as blocks.§Recalculate and redraw shapes without pixelation.|111 117 145
+: Size 大小§Many stored pixels can require more space.§A few drawing commands often need less storage.|111 117 145
+: Compression 压缩§File size can often be reduced considerably.§Less redundant data can limit compression.|111
+- Individual objects in a vector graphic can be edited separately.|117
+^ 117|缩放、单独编辑、大小，3 点选 2
+? 145|选择本身无分，只用同一侧论证
+- **Vector** suits a logo made of simple mathematical shapes.|145
++ … It stays sharp on different documents. A small file also saves space when the logo is reused.|145
+- **Bitmap** suits a logo containing a detailed photograph.|145
++ … Fine detail can make the document attractive. Individual pixels can be edited precisely for future revisions.|145
+! 一道题要求写两组差别时，两侧分别写清，每组最多 2 分。另一道题只选一种，不能拼接两侧理由。|111 145
+# 1.2g|Pixels, colour and size|参数变化与估算|理解
+- **Colour depth** is the number of bits used to encode the colour of each pixel.|112 118 119 123 131
+> 先数每幅图有多少个像素，再看每个像素占多少位。可用颜色数是 2 的位深次方，求最少位数时向上取整。
+= 3 色要 2 位，256 色要 8 位。反过来，8 位最多表示 256 色。|149 113 134 136 80
+@ Change 改动§Quality 质量§File size 文件大小
+: Higher bit depth 提高色深§More shades are available, so colours can match the original more closely.§More bits per pixel increase the file size.|115 123 135 138
+: Higher resolution 提高图像分辨率§More pixels record finer detail, making the image sharper.§More pixel values must be stored, increasing file size.|125 132
+= 24 位改为 16 位会减小文件。只换低分辨率屏幕或将黑矩形改成红色，存储大小不变。|116 130
+! 降低色深的 4 分题要写两条因果。颜色层次更少导致失真，每像素位数更少导致文件减小。|138
+## Size calculation · 一行列式保留单位
+> 未压缩像素数据的 bytes = 宽 × 高 × 每像素 bits ÷ 8。已给 bytes 时直接相乘。视频再乘帧率与秒数，题目给了声音数据才另算声音。
+= 1 024 × 512 × 8 ÷ 8 = 524 288 bytes，再除 1 024²，得 **0.50 MiB**。|109
+= 2 048 × 1 024 × 10 ÷ 8 ÷ 1 024² = **2.5 MiB**。10 位不必先凑成 16 位。|124
+= 1 500 × 3 000 × 8 bytes ÷ 1 000² = **36 MB**。|121
+= 4 000 × 3 000 × 16 ÷ 8 × 30 ÷ 1 000³ = **0.72 GB**。|142
+= 2 048 × 1 536 × 2 bytes × 8 ÷ 1 024² = **48 MiB**。末尾乘 8 代表八帧。|151
+^ 135|只需文件增大，固定 1 点
+# 1.2s|Sampling and sound|采样与声音|主记
+## Encoding · 测量、编码、顺序存储
+- **Analogue** data can take any value in a continuous range.|163 167
+- **Sampling** measures the amplitude of a sound wave at regular intervals.|160 164 166 167
+- Assign each measured amplitude a binary value.|160 166
+- Store the values in the order sampled.|160 166
+@ Feature 特征§Sampling rate 采样率§Sampling resolution 采样位深
+: Definition 定义§Number of **samples per second**. [[154 164 167 169]]§Number of **bits per sample**. [[164 167 170 171]]
+: Example 例子§44.1 kHz means 44 100 samples each second. [[169]]§2 bytes means 16 bits per sample, giving 65 536 levels. [[171]]
+: Increase 提高§Samples are closer together in time. [[152 156 161]]§More amplitude levels can be represented. [[155 161 162 170]]
+: Accuracy 精度§More detail is captured, so the waveform is closer to the original. [[152 156 161]]§Each recorded level can be closer to the measured amplitude, reducing quantisation error. [[155 161 162 170]]
+: Size 大小§More samples per second require more storage. [[153 168]]§More bits for each sample increase file size. [[155 157 162 168 170]]
+! 采样率与位深各最多 2 分。比较 2 bytes 和 8 bits 时先说明 2 bytes 等于 16 bits，写明自己比较的是哪一边。|161 170
+~ Some schemes also accept smaller quantisation errors for a higher sampling rate.|152 156 161
+& 稳妥写法把时间间隔归给 rate，把振幅级别和量化误差归给 resolution。
+## Duration · 多录一会儿会怎样
+= 延长录音增大文件，精度不变。提高采样率会提高记录精度，把 24 位降到 16 位则降低精度并减小文件。|158 168
+# 1.2s|Audio size and performance|声音大小与设备影响|理解
+> 先算样本总数，再乘每个样本的位数。每声道分别采样，题干明确左右两声道就乘 2。
+? 159|过程与结果各 1 分
+= 50 kHz = 50 000 samples per second，20 min = 1 200 s。|159
+= 50 000 × 1 200 × 16 ÷ 8 = 120 000 000 bytes = **120 MB**。|159
+? o116|左右声道各存一份采样数据
+= 44 100 × 16 × 2 ÷ 8 = **176 400 bytes**。|o116
+? 165|把变化写到门铃与手机
+- The higher sampling rate produces more data.|165
++ … Transmitting the recording to the smartphone takes longer.|165
+- The doorbell’s secondary storage fills up sooner.|165
++ … It can retain fewer videos before older recordings are overwritten.|165
+> 同一时长、位深与声道数下，44.1 kHz 变成 88.2 kHz，只有声音的未压缩数据量翻倍。整段视频还包括画面。
+# 1.3|Why compress files?|压缩能解决什么问题|主记
+> 先看受益者是谁。教师收附件、用户下载照片、网站存文件、参加者开会，影响写到对应的人或设备。
+## Benefits · 文件与传输
+- A smaller file takes less storage space on the server or the recipient’s device.|173 182 184 186 188 190
++ … The recipient can keep more photos or assignments.|182 190
+- Less time is needed to upload or download the file.|173 182 184 186 188 190
+- Sending less data reduces bandwidth use.|182 184 188 190 195 196
+- The transfer uses less of the recipient’s data allowance.|188 190
+- Compression can bring an attachment within the email size limit.|173 184
+~ More space is left for other files.|182
+~ The teacher waits less, and other transfers are affected less.|190
+^ 182|用时、带宽、空间、能存更多照片，4 点选 3
+^ 188|在前四类好处中明确与无损比较，4 点选 3
+^ 190|空间、能存更多份、时间、带宽、配额，5 点选 3
+## Real-time traffic · 视频会议
+- Video contains a large amount of data, so the amount sent must be reduced.|195|2 分
+- Using less bandwidth reduces pauses for buffering.|185 195 196
++ … People can keep up with the conversation.|195
++ … Participants with slower connections can still take part.|195
+? 187|解释头显为何可以不压缩，任选两项
+- A dedicated link does not share bandwidth with other users.|187
+- The connection may already be fast enough for uninterrupted transfer.|187
+- The video may already be small enough.|187
+- The headset need not store the video after displaying it.|187
+# 1.3|Lossless compression and RLE|无损压缩与游程编码|主记
+- **Lossless** compression allows the exact original to be recovered.|178 181 179 191
+- Missing text can corrupt a file or change its meaning.|178 181
+## Run-length encoding · 先找连续，再存组合
+- **Run-length encoding (RLE)** finds consecutive identical values.|172 176 177 179 189 191 192 197 199 200
+- For a bitmap, store the pixel colour once with the number of consecutive pixels of that colour.|172 176 189 197 199 200
+- For text, store one copy of the character and a count of its consecutive occurrences.|177 179 191|w24·11 Q4(b)(ii) 算 2 分
+? 199|方法、操作和原图实例各 1 分
+= 第一行 RRWWWW 存作 **R2W4**。另一题第一行十个连续蓝色像素可写 B10。|199 176
+! 按题目说 pixels，换成 bits 或 characters 不收。没有结合图的有效实例就缺 1 分。|199
+? 180|先按题给样例确定计数的位置
+= 2AB 2FF 11D 167 → AB AB FF FF 1D 67。反向 32 32 80 81 81 → **232 180 281**。|180
+## When RLE grows · 长度为 1 仍有计数开销
+- A photograph may contain very few runs of identical colours.|183
+- A count of 1 must then be stored alongside each separate value, adding data.|183 o117
+= Red, green, blue → R1 G1 B1。举例单独有 1 分。普通文本连续重复少时也有相同问题。|183 o117
+# 1.3|Choosing a compression method|按数据类型选择|应用
+## Lossy · 写操作和损失什么
+- **Reduce image resolution.**|175 130
++ … Fewer pixel values need to be stored.|175 132
+- **Reduce colour depth** or restrict the colour palette.|175 130
++ … Fewer bits are needed for each pixel.|175 138
+- **Reduce sampling rate.**|194 198
++ … Fewer samples remain each second, so the exact original cannot be restored.|194 198
+- **Reduce sampling resolution.**|194
++ … Fewer bits are kept for each sample.|194
+- **Remove sounds outside the audible range.**|194
++ … Less sound information needs to be encoded.|194
+## Lossless sound · 仍须精确重建
+- Store changes between successive amplitudes.|174 200
++ … A small difference can be encoded with fewer bits than a full amplitude.|200
+- Encode only the range of amplitudes actually used.|174 200
++ … Fewer bits may suffice without discarding any recorded value.|174 200
+- For repeated identical samples, record one sample value and its run length.|174 200
+! 图像、声音各最多 2 分。图像已用 RLE 时，声音可选相邻振幅差。不能两边都答 RLE。|200
+& 矢量图压缩列在考纲 1.3。本批未找到直接要求写这种算法的小问。可把 drawing list 当成一串指令，用无损字典编码替换反复出现的指令，解码时还原原列表。
+# 1.3|Live video and photographs|情景题怎样展开|应用
+? 196|选择无分。视频会议首选 lossy，理由最多 3 分
+- Lossy compression can reduce video size more than lossless compression.|196 193
++ … It needs less bandwidth and reduces buffering further.|196|2 分
+- Detail that viewers will not notice can be discarded.|196 193
++ … Lowering video resolution or audio sampling rate may preserve the viewing experience.|196
+? 185|直播音乐会两种选择都有对应理由
+@ Feature 角度§Lossy 有损§Lossless 无损
+: Quality 质量§Small losses may go unnoticed on viewers’ devices.§Viewers may require the original quality.|185
+: Connection 连接§Less bandwidth is required for live playback.§Viewers may already have high-bandwidth connections.|185
+: File size 大小§Smaller files reduce pauses for buffering.§The original may be low-resolution, so modest compression may suffice.|185
+? 193|位图为何常用 lossy
+- Small changes in shade or fine detail may be invisible to the viewer.|193
+- The file can be reduced much more than with lossless compression.|193
+> 要求比较时把 than lossless 写出来。保护原始数据优先看能不能损失，直播流畅度优先看传输需求。

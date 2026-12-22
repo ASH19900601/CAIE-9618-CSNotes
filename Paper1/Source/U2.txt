@@ -1,0 +1,472 @@
+# 2.1a|LAN and WAN|联网目的与覆盖范围|主记
+## Networking · 联网的好处
+- Users can share files and communicate with other devices.|206
+- Devices can share resources such as printers and software.|206
+- Backups and security can be managed centrally.|206
+^ 206|通信与文件共享同算一类，3 类选 2
+## Differences · 一行写两侧
+@ Feature 特征§Local area network§Wide area network
+: Area 范围§Covers a small geographical area, such as one building. [[203 207 210 222 225]]§Connects sites across a large geographical area. [[210 221 222]]
+: Ownership 所有权§Usually uses privately owned infrastructure. [[203 207 210 222 225]]§May rely on public infrastructure or external transmission media. [[210 221 222]]
+: Hardware 设备§The organisation normally has dedicated equipment. [[222 225]]§The provider may share equipment among customers. [[221 222]]
+: Links 连接§Devices can use wired or wireless links. [[225]]§Connections between sites may be virtual. [[210]]
+: Speed 速率§The local links may support higher data rates.§Wide area links may offer lower rates.|210
+: Protection 保护§It can be easier to protect a local network.§A wider network may be harder to secure.|210
+? 203|判断给 1 分，另外写两个理由
+= Choose **LAN**. The network covers one school building. Internal traffic does not need leased external links.|203
+> 速度和安全性取决于具体部署。跨题最稳的是地理范围和基础设施归属。
+# 2.1a|Client–server|谁请求、谁处理|主记
+## Roles · 四步说明一次请求
+- In a **client-server** network, a **server** holds shared data and provides services.|o14 o97 217 224
+- The other computers are **clients**. A client sends a request to the **server**.|o14 o97 217 224
+- The server processes it and returns the result.|217 224
+- The client presents the response to the user.|217 213
+? 217|两端身份与各自作用，四项各 1 分
+= The banking app on the customer’s phone is the client. It requests account information and displays the reply.|217|2 分
+= The bank’s computer is the server. It receives and processes the request.|217|2 分
+? 224|网页游戏要说清玩家数据怎样变化
+= A player’s browser sends a game action over the Internet. The web server holds player data, performs the action, updates the shared state and returns the result.|224|最多 4 分
+## Thin vs thick · 看计算发生在哪里
+@ Feature 特征§Thin client 瘦客户端§Thick client 胖客户端
+: Processing 运算§The server performs most of the processing. [[213 219 228]]§The server does little of the client’s processing. [[209]]
+: Client role 终端§Sends requests and displays results. [[213 219]]§Does most work locally and can operate independently. [[209]]
+: Resources 资源§Needs little local memory, storage or processing power. [[219 228]]§Most resources are installed locally. [[209]]
+? 219|特征要接到阅卷软件，每组 2 分
+- **Data stays on the server.** The examiner’s device keeps no permanent copy of the scripts.|219 228|s24·12 算 2 分
+- **Server access is essential.** Examiners cannot mark during a server outage.|219 228|s24·12 算 2 分
+- **A network connection is required.** The marking software cannot operate offline.|219 228|s24·12 算 2 分
+- **Little local processing is needed.** Even a low-specification device can run the marking interface.|219 228|s24·12 算 2 分
+= 也可用请求与显示这一行，具体写终端发送阅卷请求，服务器把所需结果返回给阅卷人。|219
+# 2.1a|Peer-to-peer and central services|对等网络与集中管理|主记
+## Peer-to-peer · 基本特征
+- All computers have equal status.|201
+- Data and resources are distributed among the computers.|201
+- Peers can communicate and share resources directly.|201
+- Each peer manages its own security.|201
+? 202|写两个缺点，每个缺点最多 2 分
+- **There is no central backup.**|202
++ … If a peer loses an unbacked-up file, everybody loses access to it.|202
+- **A shared file depends on its host being switched on.**|202
++ … Other users cannot always retrieve the file when needed.|202
+- **Security is managed independently.**|202
++ … One poorly protected computer can put the whole network at risk.|202
+~ A virus on one peer may affect other computers.|202
+~ Without central file and software management, different versions can become inconsistent.|202
+~ A peer may respond slowly while other users access it.|202
+^ 202|完整因果 3 组选 2，余 1 组
+## Client–server · 集中管理的好处
+- Files and resources are stored centrally.|o15
+- Access can be controlled centrally with usernames and passwords.|o15
+- Backups can be managed in one place.|o15
+~ The organisation can provide an intranet and monitor Internet use.|o15
+~ Server resources can reduce the workload and cost of client computers.|o15
+^ o15|集中资源、安全与备份，3 点选 2
+& 现行考纲还要求比较两种模式的利弊。可据场景分析小型对等网省去专用服务器，集中服务中断会影响依赖它的客户端。两句为比较思路。
+# 2.1a|Network topologies|识图、画图与传包|理解
+> 先找中心设备、共享主线或多条路径。画图时核对每台设备的数量、标签、连接对象和是否多画了线。
+% topology
+## Bus · 总线
+- The nodes share a single backbone cable.|218 229
+- Each transmission is broadcast along the cable.|229
+- Only the intended recipient accepts the addressed data.|229
+! 5 分的有线总线题还要写 Ethernet 帧、MAC 地址或 CSMA/CD。只说 Ethernet 封顶 4 分。|229
+## Star · 星形
+- The sender transmits the packet directly to the central device.|216 220 227
+- The central device checks the destination address.|216 220 227
+- It forwards the packet only to the intended recipient.|216 220 227
+= 题目给的是路由器时，按题写目的地址和 routing table。家庭设备独立连同一路由器，即使无线也可形成星形。|216 204
+## Mesh · 网状
+- Each node connects to at least one other node.|211
+- Multiple routes can reach the same destination.|211 218
+- Intermediate computers can relay packets towards the destination.|211
+! 打勾题依次为 Star、Bus、Mesh、Star 与 Mesh、Bus。第四行须同时勾两格。|218
+& Hybrid 结合多种拓扑。图中可把两组星形网接到一条主干上，分段说明主机之间的路径。这个考纲项目没有独立的主卷小问。
+# 2.1a|Drawing and choosing a topology|星形画法与拓扑选择|应用
+## Check the centre · 先按题目找中心
+- Connect every computer directly to the switch, with no extra links between computers.|205 226 223
+- Connect the server directly to the switch when both are shown.|226 223
+= 只有服务器和四台电脑时，按该题以服务器为中心并标全设备。只有路由器、服务器和两台笔记本时，以路由器为中心。|208 215
+? 223|总部网络按四组给分
+= 服务器直连、四台标名电脑都直连、两台打印机接入、联网设备接入各 1 分。最简画法是八台外围设备分别连中央交换机。|223
+~ 本题打印机还可连服务器或电脑。路由器或调制解调器也可接服务器。|223
+## Mesh over bus · 网状的好处
+- Alternative routes keep the network working if one link fails.|212
+- Separate links reduce collisions.|212
+- Nodes can be added without disrupting the others.|212
+~ A dedicated connection avoids exposing data on one shared cable.|212
+## Star over bus · 理由要落到教室
+- **A cable fault is localised.** A broken workstation link causes less disruption to lessons.|214|2 分
+- **Performance improves.** Separate connections to the switch reduce collisions.|214|2 分
+~ A new computer needs only a direct connection to the switch. Faults are easier to locate.|214
+## Bus drawbacks · 只看每格第一答
+- Only one node can transmit at once, so many senders spend time waiting.|230
+- A break in the main cable can disable all or part of the network.|230
+- Broadcast traffic can expose confidential data to other nodes.|230
+~ A bus is difficult to expand and becomes inefficient with many nodes.|230
+^ 212|3 个不同好处选 2
+^ 214|任选 1 组并展开，另有 1 组
+^ 230|3 个角度选 2，每格只写首选理由
+# 2.1b|Public and private clouds|云服务与部署方式|主记
+- **Cloud computing** provides access to software, files or services on a remote server.|233
+@ Feature 特征§Public cloud 公有云§Private cloud 私有云
+: Access 准入§Anyone can sign up to use the remote service. [[234 245]]§Only the organisation’s authorised users can use it. [[234 240]]
+: Provision 提供方式§A third party offers the service over the public Internet. [[234]]§The organisation has a dedicated service, reached over the Internet or an internal network. [[234 240]]
+! 只写 commercial sites 不够。公有云允许申请服务，不等于任何人都能看用户的文件。|245
+= 从联网图识别 A 是 **router**，X 是 **public cloud**，B 可填 email、graphics、word processor、spreadsheet、game 或 database。|236
+? 238|向不同国家的学生售课
+- Anyone wishing to enrol should be able to reach the course online.|238|2 分
+- Sharing infrastructure with other companies reduces cost.|238|2 分
+? 241|相对公有云，私有云对公司的好处
+- The company can avoid dependence on an outside provider.|241
++ … It has greater control over security and privacy.|241
++ … It can control its backup arrangements.|241
+- Storage can be tailored to the company’s requirements.|241
+^ 241|4 点选 3，余 1 点
+? 239|公有云相对 LAN，两组各最多 2 分
+- **Control may be lost.** The course files are on someone else’s infrastructure, so backups depend on the provider.|239|每组最多 2 分
+- **Internet access must be reliable.** The courses are remote and may be unreachable when the link fails.|239|2 分
+- **Recurring fees can increase costs.** The provider keeps charging after initial setup.|239|2 分
+^ 239|3 组选 2，需要两组完整的理由
+# 2.1b|Cloud storage|云存储优缺点与余量|主记
+## Benefits · 先记三项，再把对象换成题目中的人
+- Access the files anywhere with an Internet connection.|231 235 242 244 246
+- Grant selected people access so they can share the data or collaborate online.|231 235 242 244 246
+- Reduce the need for high-capacity local storage.|231 235 242 244 246
+## Drawbacks · 不能只说失去控制
+- Files may be inaccessible without a reliable Internet connection.|232 235 237 239 243 244
+- The user depends on the provider for backups.|232 235 237 239 243
+- The user cannot control how the provider secures the data.|232 235 237 239 243 244
+- Free storage is limited. Extra capacity can increase long-term costs.|232 237 239 243
+? 244|健康监测，合问 4 分，单边最多 3 分
+= 在手机上异地访问、授权医生查看、节省手机容量。缺点选安全措施由服务商控制，再补下面这条独立风险。|244
+- The provider could sell or misuse the user’s health records.|244
+! 有网可用和没网不可用是同一点。不能靠正反复述拿两分。费用要交代收费条件，失去控制要说明是哪一项。只写 easier for hackers 不足。|244
+^ 231|联网访问、少用本地存储、共享，3 选 2
+^ 232|网络、备份、安全、额外收费，4 选 2
+^ 235|好处 3 选 2，缺点选备份或安全，去反面后仍有余量
+^ 237|网络、付费扩容、第三方控制，3 选 2。备份和安全合算一项
+^ 242|3 项核心好处选 2
+^ 243|4 项缺点选 2
+^ 244|3 个好处和 2 个独立风险，共 5 点选 4
+^ 246|3 项核心好处选 2
+## Other accepted ideas · 选背时不要正反重复
+~ A small allowance may be free, and storage capacity can be increased easily.|231 242 246
+~ The provider can handle backup, disaster recovery or security.|231 235 242 246
+~ No specialist software or equipment may be needed. Several people can edit a document at once.|235
+~ Mobile devices can upload on the move. Existing files remain accessible when a device is replaced.|244 246
+~ Transfers can be slow. Moving files may raise compatibility problems. Service outages can prevent access.|232 235 243
+# 2.1c|Fibre-optic and copper cables|光纤与铜缆|主记
+@ Feature 特征§Fibre-optic cable§Copper cable
+: Signal 信号§Pulses of light travel along glass or plastic fibres. [[248 251 o46 o91]]§Electrical signals travel along metal wires. Examples include twisted pair and coaxial cable. [[248 o46 o91]]
+: Bandwidth 带宽§Higher bandwidth permits faster transmission.§Lower bandwidth limits the data rate.|248 o13 o59 o73 o90
+: Interference 干扰§Immune to electromagnetic interference.§More susceptible to electrical noise.|248 o13 o59 o73
+: Distance 距离§Lower attenuation allows longer runs between repeaters.§More frequent boosting may be needed.|248 o13 o59 o73
+: Security 安全§More difficult to tap.§Easier to intercept by tapping the cable.|248 o13 o59 o73
+: Damage 损坏§Excessive bending can break a fibre.§More flexible during installation.|248 o13 o60 o74
+: Installation 安装§Initial installation needs specialist skills and can cost more.§Installation is cheaper and terminations are easier to make.|o13 o60 o74 o90
+: Power 供电§The fibre itself cannot deliver electrical power to a device. [[o74]]§可在适当的铜缆系统上同时传送电力。
+∆ 铜缆供电这一侧由光纤的限制推得。旧卷原意为光纤只能传数据，不能以光纤本身给终端供电。|o74
+~ Fibre is lighter and can use less power. A stable optical link can give more consistent service.|o13 o90
+~ More technicians are familiar with installing copper cables.|o13
+~ Some optical links need complex electronics at both ends. Failure of a shared link can affect many services.|o60 o74
+~ 旧卷还列单向传输，取决于收发配置，不能套到所有光纤链路。|o60 o74
+^ 248|信号、带宽、干扰、距离、安全、易损性，6 组写 3
+^ o13|光纤 4 项常用，铜缆 3 项。按题各写 2
+^ o59|4 项光纤优势写 3
+^ o60|费用、专业人员、弯折易损，3 选 2
+^ o73|4 点选 2
+^ o74|费用、技能、弯折及供电，4 选 2
+^ o90|好处主记速度，稳定性在灰栏。缺点 2 选 1
+# 2.1c|Wired and wireless access|有线与无线|应用
+## Wireless benefits · 适合移动和扩展
+- Users can move around within range of the access point.|247 250 252 o109
+- No cable run is needed for each device, making installation easier.|247 252 o109
+- More devices can join without laying extra cable.|247 252 o109
+- Different types of personal devices can connect to the network.|250 252
++ … Less cabling and installation work can reduce initial cost.|247 o109
+## Wireless drawbacks · 写缺点，再说明影响
+- **Other signals and obstacles can interfere.**|247 250 253 o110
++ … The connection may be disrupted or data corrupted.|o110
+- **Transmissions can be less secure.**|247 250 253 o110
++ … A nearby unauthorised user could intercept the radio signal.|o110
+- **Bandwidth is shared among active devices.**|253 o110
++ … Available bandwidth per user can fall, slowing access.|o110
+~ Weak signals may need repeaters. A mobile user may move out of range.|253 o110
+~ Higher latency can delay transmission.|o110
+? 247|只选有线或无线没有分，理由要一致
+= **Wired** offers higher bandwidth for streaming large films and lower latency for games. Walls interfere less with the link, so it is more stable.|247|本题最多 3 分
+= **Wireless** lets the user keep playing in different rooms and lets friends join easily without extra cables.|247|本题最多 3 分
+? 250|大学同时提供两种方式，说明学生能得到什么
+- Students with only one type of connection can still use the network.|250
+- Wired access can retrieve university database records faster.|250
+- A cable reduces interference and helps protect confidential work, such as a final dissertation.|250
+- Wireless access supports movement between sites and the use of several personal devices.|250
+^ 252|4 点写 3，避免把移动与无须插线写成两次移动
+^ 253|干扰、速度、安全，3 点选 1
+^ 250|兼容、性能、干扰、保密、移动、多设备，6 项写 4
+^ o109|移动范围、安装成本、加设备，3 组选 1
+^ o110|3 组各有原因与影响，写 2 组
+# 2.1c|Radio, microwave and satellite|无线传输介质|主记
+## The signal · 先写信号，再说怎么中继
+- Radio waves carry data wirelessly as **electromagnetic waves**. Wi-Fi is an example.|251 o91 o46
+- Microwaves carry data using electromagnetic waves at different frequencies.|251
+- A satellite receives and retransmits data from orbit.|o91 o106
+= 在介质配对题中，radio waves 和 satellite 都连接 wireless transmission 与 large range of wavelengths。|o46
+? 251|排除铜缆。名称和描述必须匹配
+= **Fibre-optic cable** transmits light pulses. **Radio waves** transmit data at different electromagnetic frequencies.|251|4 分
+? 249|与铜缆相比，一优两缺
+- Satellite connections can reach remote or rural areas.|249
+- A user need not be tied to a fixed wired location.|249
+- Long transmission paths can cause high latency.|249
+- Special equipment increases cost.|249
+- Bad weather can disrupt the signal.|249
+~ Fixed-line broadband may offer a higher transmission rate.|249
+~ The antenna may need a clear line of sight to the satellite.|249
+^ 249|好处 2 选 1，缺点 3 选 2。时延和传输速率分开
+# 2.1d|Switches, bridges and access points|局域网设备|主记
+## Switch · 接入、查表、转发
+- A **switch** provides a central connection point for network devices.|270 265
+- It stores the MAC addresses of connected devices.|270
+- It receives a frame from the sending device.|270 265 227 220
+- It examines the destination address.|220 227
+- It forwards the frame directly to the intended device.|270 265 227 220
+- This enables the connected devices to communicate.|265 270
+## Device roles · 每个名词都要能配作用
+- A **wireless access point** links wireless devices to a wired LAN.|265
++ … It exchanges radio signals with the wireless nodes on behalf of the network.|258 265
+- A **bridge** links LAN segments using the same protocol and passes data between them.|265
+- A **repeater** regenerates a digital signal so that it can travel further.|258
+- A **server** manages access to a shared resource, such as files, email, printing or web pages.|o4 o47 o69 o108
+= 其他服务器名称还包括 proxy server、application server。物理接入设备可写 switch、router，这道旧版 9618 也接受 hub。|o69 255
+? 261|接哪台设备和原因配对
+= Connect to the **switch** to give all the connected computers access to the router.|261|2 分
+= Connect to the **server** if it acts as a proxy or authorises traffic through its firewall.|261|2 分
+! 两份 MS 都可能出现 same protocol。s22·12 的描述指定 **router**，w23·11 的题目给定 **bridge**，按具体题干写。|258 265
+# 2.1d|NIC and WNIC|有线与无线网卡|主记
+## Interface · 接入
+- A **network interface card (NIC)** allows a computer or server to connect to a network.|o89 255
+- A **wireless network interface card (WNIC)** connects the device to a wireless network.|256 258
+- It provides a MAC address for identification on that network.|258
+- Its antenna sends and receives radio signals.|256
+## Receiving · 接收
+- The WNIC receives analogue radio waves.|256
++ … It converts the signal into digital binary data.|256
+- It checks the destination MAC address.|256
++ … It ignores transmissions addressed to other devices.|256
+- It decodes the received data and can decrypt protected traffic.|256
+## Sending · 发送
+- The card encodes the data and can encrypt it.|256
+- It converts the binary input into a radio signal.|256
++ … It transmits the radio waves through the antenna.|256
+! w21·11 的问法是学校笔记本中的无线网卡，最多 4 分。s22·12 只要一句接入功能。|256 258
+& 有线铜缆 NIC 通过接口转换并收发电信号。不要把天线和无线电波搬到有线 NIC。此句为技术补充。
+# 2.1d|Router and gateway|路由器与网关|主记
+## Routing · 核心过程
+- A router receives packets from local devices or the Internet.|254 257 262 264 267 o68 o85
+- It examines each packet’s destination IP address.|257 262 264 267 o68
+- It uses its routing table to forward the packet towards its destination.|257 262 264 267 216|w23·11、s24·12 分两点
+- It maintains and updates the routing table.|257 262 264 267
+- It chooses the most efficient available route.|257 262 264 267
+## Other functions · 家用设备可能同时提供的服务
+~ Allocate private IP addresses to devices on the LAN.|257 262 264 o68
+~ Maintain a table of local IP and MAC addresses.|254 257 262
+~ Provide the LAN with a public IP address and act as its gateway.|262
+~ Network Address Translation lets several local devices share one public IP address.|264
+~ Apply firewall rules to traffic entering or leaving the network.|262 264
+~ Adapt the packet format for the next network or convert protocols where the device also acts as a gateway.|262 264
+~ Divide a larger network into segments.|o68
+## Identify the device · 识别问题里的功能
+- Routers and gateways connect networks. Both receive and forward packets.|o68 o85
+- In these questions, a router links networks using the same protocol. A **gateway** can translate between different protocols.|258 o3 o68 o85 o108
+! Gateway 未在现行 LAN 硬件清单中单列。旧卷比较共同点时相同作用只计一次。网页域名解析交给 DNS，路由器不会把每个包发给所有设备。|o68 254
+= s21·11 的四行分别为是、否、否、是。成对给分，最后一行的地址表在本题算路由器任务。|254
+# 2.1d|Ethernet and CSMA/CD|载波监听与碰撞处理|主记
+## Ethernet · 协议、帧和地址
+- Ethernet is a set of protocols for data transmission over standard wired connections.|263|2 分
+- Data travels in frames carrying source and destination MAC addresses.|263 229|s23·12 分两点
+- Error-checking information helps detect damaged frames.|263
+- On a shared bus, Ethernet uses **Carrier Sense Multiple Access with Collision Detection**.|229 259 260 263 266 271
+## Before transmission · 发送前
+- A station listens to the shared channel before transmitting.|229 259 260 266 271
+- If it is busy, the station waits. It sends only when the channel is idle.|229 259 260 266 271
+- Several stations share the medium, so two may start transmitting together and collide.|259 260|两卷各 2 分
+## After a collision · 题目已说碰撞时从这里开始
+- The transmitting devices stop transmitting data.|259 260 266 268 271
+- They send a jamming signal.|259 260 266 268 271
+- Each calculates a random back-off time.|259 260 266 268 271 229
+- Each tries again after waiting.|259 260 266 268 271 229
+- Repeated collisions increase the possible waiting time.|266 268 271
+! 部分题把停止和发干扰信号列为同一分。写满时加随机等待和重传。s26·11 要交代共用总线、广播和目标节点接收。|259 260 266 229
+## Drawbacks · 缺点
+- Repeated collisions can cause long waits.|269
+- Particular nodes cannot be given priority.|269
+- The network is limited in distance.|269
+~ Frequent jamming can prevent useful transmission. More nodes can increase waiting time sharply. The scheme also lists high power consumption.|269
+^ 269|等待、优先级、距离，3 项选 2
+& 这里的 CSMA/CD 针对共享、半双工以太网。现代全双工交换链路不靠碰撞检测工作。
+# 2.1e|Real-time and on-demand streaming|直播与点播|主记
+- **Bit streaming** is a continuous flow of bits sent in order over a communication link.|272 o7
+> 直播源持续产生数据，点播源已存好。答题时先写两边都能用的过程，再写题中那一侧独有的步骤。标“通用”的行只有一边的 MS 明列。
+## From source to playback · 从采集到播放
+@ Stage 阶段§Real-time 实时§On-demand 点播
+: Source 各自独有§A camera captures a live event on a connected computer. [[273 o10 o22 o98]]§The material was recorded earlier. [[273 o10 o22 o81]]
+: Encoding 两边都有§The live signal is encoded for streaming. [[o10]]§Existing media are encoded for streaming. [[o10 o22]]
+: Upload 两边都有§Upload the feed to a media server over a fast link. [[274 275 o10]]§Upload the encoded file to a media server. [[o10 o80]]
+: Request 各自独有§The server supplies the live feed to viewers as it happens. [[o10 o98]]§The user follows a link to request the stored video when wanted. [[o10 o81]]
+: Transfer 两边都有§Send sound and video continuously as bits. [[274 275]]§The server streams the requested file in sections. [[273 o80]]
+: Buffer 两边都有§Send data to a client buffer until the receiver can process it. [[274 275]]§Playback software reads the stream from a buffer that is continually refilled. [[o25 o80]]
+: Control 各自独有§In the exam model, the live stream plays continuously and cannot be replayed. [[273 o10 o22]]§The user can pause, rewind or fast-forward stored content. [[273 o10 o22]]
+- Compress the media before transmission.|274 o80
+- The receiver reads the stream from its buffer.|274 275 o80
+- The buffer accommodates different transmission and processing speeds.|275
+! w19·12 的 QP 和分值栏写 4，MS 正文却写 max 3。保留正文五项，复习时不把它当成三点稳拿 4 分。|o80
+= 直播会议要点为连续比特、上传服务器、用户下载到缓冲区、等设备就绪再读。s25·11 还把连续传输和以比特序列传输分列。|274 275
+# 2.1e|Bit rate and buffering|网速、码率与卡顿|理解
+> 播放器消耗数据的速率是码率。若实际接收速率长期低于码率，缓冲区会耗尽。把 8 Mbit/s 和 1 MB/s 比较前先统一单位。
+## On-demand playback · 怎样保证连续播放
+- A fast broadband connection supplies enough data for playback.|o7 o25
+- Data builds up in the buffer before playback starts.|o25
+- The player reads data while more arrives, keeping playback continuous.|o25 o80
+- The picture is therefore slightly behind the arrival of the data.|o25
+? o99|同一场直播，另一位观众没有卡顿
+- The local connection may have insufficient bandwidth.|o99 o9
+- Other users of the home network can cause congestion.|o99
+- A higher-resolution stream may require more data per second than the connection can carry.|o99
+- Inadequate buffering can interrupt playback.|o99 o9
+- Other running applications can slow the receiving computer.|o99
+- Heavy demand can overload the supplier’s service.|o99
+## Watching a film · 平板看电影
+- Playback can start before the whole file arrives.|o8
+- There is no need to keep a large permanent copy on the tablet.|o8
+- The viewer can choose when to start a stored film.|o8
+- A lost Internet connection prevents continued access once buffered data runs out.|o9
+~ A browser may handle playback unaided, while some file formats require additional software. An untrusted site may also expose the device to malware.|o8 o9
+^ o8|无需等完整下载、少占空间、可点播，3 项选 2
+^ o9|带宽低、缓冲不足、断网，3 项选 2
+& 如果接收速率为 5 Mbit/s，播放消耗 8 Mbit/s，缓冲区原有 30 Mbit，按恒定速率可维持 30 ÷ (8 − 5) = 10 s。此为自拟推理题。
+# 2.1f|Internet and the Web|互联网与万维网|主记
+@ Feature 特征§Internet§World Wide Web
+: Definition 定义§A global system of interconnected networks.§A collection of linked web pages and multimedia resources.|276 o2 o21 o48
+: Protocol 协议§TCP/IP carries data between networks.§HTTP transfers web resources.|o2 o21 o48
+: Role 作用§Provides the infrastructure used to transmit data.§The pages are stored on web servers and accessed over the Internet.|276 o2 o48
+- Web pages can be written in HTML, located by a URL and viewed in a browser.|o2 o48
+? 276|选对两者得 1 分，分别论证各 1 分
+- **Both** are used when sending mail through a webmail site.|276
+- The data travels over the Internet infrastructure.|276
+- The user visits a website that forms part of the Web.|276
+? o48|判断和论证分开给分
+= 选 False 后可从网络基础设施、网页内容、Web 依靠 Internet、HTTP 传网页这四层论证。|o48
+~ 早期 MS 给过 Interconnected Networks 的展开。用全球互联网络的定义更直接。|o2
+# 2.1f|Internet infrastructure|电话网、专线与蜂窝网络|主记
+## PSTN · Public Switched Telephone Network
+- The PSTN uses different types of communication lines.|277 o66
+- Data passes through switching centres and service providers.|277 o66
+- Full duplex allows simultaneous transmission in both directions.|277 o66
+- A signal may need to be converted to match the line.|277
+- A **modem** converts digital data to analogue signals for a telephone line and reverses the conversion on receipt.|278 o89
+= 旧题把传统电话的整段通话视为占用专用电路。网络电话按需传输编码、压缩后的声音。|o1
+~ 传统有线电话在本地停电时仍可工作，前提是由交换局供电。|o1
+## Dedicated line · 作用与利弊
+- A **dedicated line** gives an organisation a private, direct connection for faster transmission.|278 o106
+- A leased link can provide more consistent throughput.|o67
+- It is expensive to install and maintain.|o67
+- Failure can leave the sites disconnected if there is no alternative link.|o67
+~ A dedicated link may offer greater security.|o67
+^ o67|速度、稳定性选 1，费用、中断选 1
+## Cell phone network · 司机如何连接 WAN
+- The service area is divided into cells designed for good line of sight.|279
+- Each cell has a tower with an antenna to receive and transmit data.|279
+- The phone exchanges data with the tower.|279 o106
+- The wireless link uses low-power radio signals.|279
+- Several devices can communicate with one tower simultaneously.|279
+! 题目问除 PSTN 外的两种系统时，名称和说明成对。可选专线、移动电话网络或卫星。|o106
+# 2.1g|IP addresses|IPv4、IPv6 与合法性|理解
+- An IP address identifies a device within a network so data can reach it.|o58 o104|两题各 2 分
+- IPv6 provides more addresses than the limited IPv4 address space.|o65
+@ Feature 特征§IPv4§IPv6
+: Length 总长度§32 bits = 4 bytes§**128** bits = 16 bytes|80 286 290 294
+: Groups 完整组数§**4** groups of **8** bits§**8** groups of **16** bits|283 290 294
+: Digits 表示§Usually denary, 0 to 255§**Hexadecimal**, 0 to FFFF|290 294
+: Separator 分隔§**Full stops**§Colons|283 286 294
+- A single **double colon** can replace consecutive groups of **zeros** in IPv6.|283 294 o63 o55
+! s24·11 题目已给分隔符。改用总位数、组数、进制或每组取值来比较。|290
+## Address checks · 给出具体错误
+? 296|Invalid 本身无分，要排除两种格式
+= IPv4 excludes 256 because each group must be at most 255. The given address uses dots and lacks the full IPv6 groups required here.|296|2 分
+= 192.168.3.2 是四组点分的 32 位地址。完整 IPv6 需八组并用冒号分开。|286
+= 15EF:5L63::2014:BB::60AA 的 L 不是十六进制数字，且出现了两处双冒号。|o63
+= 旧卷给出的十六进制四段地址中，6AA 超过 FF，J8 含非法数码。要根据题给列的进制判断。|o18
+~ ::255.255.255.255 在这道旧题里算合法的混合写法。不能据此把普通四段点分地址认成完整 IPv6。|o55
+# 2.1g|Public vs private addresses|谁能直接访问|主记
+@ Feature 特征§Public IP address§Private IP address
+: Visibility 可达性§Allows **direct access on the Internet**. [[288 289 292 295 280 o113]]§Used for internal communication, directly reachable only within the LAN in this model. [[288 291 292 294 297 280 o113]]
+: Assignment 分配§Typically allocated by an ISP.§Typically assigned by the local router.|o19 o56 o113 294
+: Uniqueness 唯一性§Must be unique across the Internet.§Must be unique within the LAN but can recur in another LAN.|o19 o56 o113
+: Function 用途§Makes the router visible to external devices.§Identifies the router to computers on its LAN.|292 o100
+## Home and school networks · 路由器有两个地址
+- The router routes data between its public and private interfaces.|o100 292
+- The laptop needs only a private address because its external traffic goes through the router.|o92 o100 o105
+- The router can identify the intended laptop and deliver incoming data to it.|o100 o104
+- The laptop is less exposed because it is not directly visible on the Internet.|o19 o92 o100 o105
+- Giving only the router a public address also saves public addresses.|o92
+- **NAT** allows several private IPv4 hosts to share a public address.|264 o19 o56
+~ 旧题还提到 InterNIC 和私网地址范围，列举 10、172.16 至 172.31、192.168 开头的私网段。现行考纲没有单列背诵这些边界。|o19
+& 识别用的完整地址块为 10.0.0.0/8、172.16.0.0/12、192.168.0.0/16。地址是私有的，并不代替访问控制。
+# 2.1g|Static vs dynamic addresses|重新接入后会不会变|主记
+@ Feature 特征§Static§Dynamic
+: Reconnection 重连§A **static** IP address stays fixed when the device rejoins the network. [[280 288 295]]§A **dynamic** IP address may change when a **device rejoins** a network. [[280 288 294]]
+? 297|两个条件合计 1 分，缺一不可
+- A **static private** IP address stays the same and is accessible only within the LAN.|291 297
+! s24·13 Q5(d) 也是同一个组合定义。不能只写 fixed。s25·12 填空的末两项为 **dynamic** 和 **private**。|291 297 294
+? o102|静态地址为什么适合 Web 服务器
+- The server keeps the same address while a dynamic address could change.|o102
++ … The DNS record need not be updated after reconnection.|o102
++ … This avoids failed lookups or connections during an update delay.|o102
+- The cached IP address can still be used to reach the server directly.|o102
+> 是否固定和是否对外可见是两件事。先读题目要比较哪一个维度，遇到复合词再把两个判断连成一句。
+# 2.1g|Subnetting|网络号、主机号与子网好处|理解
+- Subnetting divides a larger network into smaller, manageable networks.|293 298
+- An address consists of a **network ID** and a **host ID**.|285
+- Each subnet has a different network ID shared by its devices.|285
+- Each device within that subnet has a unique host ID.|285
+? 282|按题中整字节掩码取对应部分
+= 10.10.12.1 配 255.0.0.0，网络号填 **10**。192.168.12.4 配 255.255.255.0，主机号填 **4**。|282
+> 掩码位为 1 时取网络部分，为 0 时取主机部分。255 是八个 1，因此这两题能直接按段读。问 ID 的一部分时沿用题目格式。
+## Benefits · 每个用途接一个具体展开
+- **Improve performance by reducing congestion.**|281 284 287 293 298
++ … Traffic between devices on one subnet stays there, so other devices are not flooded.|284 287 293
+- **Improve security.**|281 284 287 298
++ … Access between segments can be restricted, limiting the impact of a compromised device.|284 287
+- **Simplify management and maintenance.**|281 284 287 293 298
++ … Faults can be isolated. One subnet can be changed while the rest remains available.|284 287 298
+- **Make expansion easier.**|281 287 298
++ … Address space can be organised for additional devices and segments.|287
+~ Segmentation can hide the network’s complexity, reduce unintended traffic and reduce collisions on shared segments.|293 287 298
+! s26·11 的 faster 单独写不足。w23·12 已在题面提供逻辑分段，需要给两个用途和两个匹配解释。|298 287
+^ 281|拥塞、安全、管理、扩展，4 点选 2
+^ 284|性能、安全、维护，3 组选 2
+^ 287|4 组选 2，每个用途与展开各 1 分
+^ 298|管理、拥塞、安全、故障隔离、扩展，5 点选 3
+# 2.1h|URL and DNS|从网址找到网页|主记
+## Resource and address · 确认对象
+- A **Uniform Resource Locator** identifies the location of a resource and includes the protocol and domain name.|o11 o17 o23
+- A domain name is memorable and can stay the same when the server’s IP changes.|o111
+- **DNS** maps the domain name to the corresponding IP address.|299 o17 o23 o30 o64 o101 o111 o114
+= http 是协议，cie.org.uk 是域名，computerscience.html 是资源文件。%20 表示空格，问号引入查询参数。|o11 o12
+## Browser to server · 顺着一次请求写
+- The user enters the URL in the **browser**. The browser checks its cache.|299 o114
+- The browser **parses** the URL to obtain the domain name.|299 o30 o64 o101
+- If the address is not cached, it queries the nearest DNS server.|299 o23 o30 o64 o101
+- The **name resolver** searches a **table** of domain names and IP addresses.|o17 o23 o30 o64 o101 o114
+- If necessary, the query is passed to **another DNS server** higher in the hierarchy.|o17 o23 o30 o64 o101 o114
+- If the name cannot be resolved, an error is returned.|o17 o64 o101
+- The original DNS server caches a successful result.|o17 o23 o30
+- It returns the matching IP address to the **browser**.|299 o17 o23 o30 o64 o101 o114
+- The browser caches the IP address for future use.|299
+- The browser connects to the web server at that IP address.|299
+- It requests the resource from that server.|299 o16 o30 o34
+- The server retrieves and sends the page.|o16 o30 o34
+- The browser renders and displays it.|299 o16 o30 o34
+! w25·11 问浏览器访问网页，写到连接、请求和显示。只问 DNS 时写到返回地址或错误即可。域名与 IP 的比较题，判断本身没有另列分数。|299 o64 o111
+~ 早期题把查询对象简称 URL。另有题允许直接输入已知 IP。题给客户端脚本时，浏览器还要在显示前解释脚本。|o17 o23 o54 o16 o30
+& 实际名称解析使用 URL 中的主机名。IP 是网络层的逻辑地址，不应称为网卡的物理地址。

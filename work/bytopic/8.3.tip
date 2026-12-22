@@ -1,0 +1,54 @@
+867 s21-11 7(b)(iii) [1] SQL 写一条 DDL 语句创建名为 SHOPORDERS 的数据库 | CREATE DATABASE SHOPORDERS; 得 1 分。
+868 s21-12 1(c)(i) [4] SQL 根据出租记录样例补全创建 RENTAL 表的 DDL，包括 HouseID、MonthlyCost 类型和主键 | 按正确补完的行给分。TABLE RENTAL、VARCHAR(5)、REAL 或 CURRENCY、PRIMARY KEY (RentalID) 各 1 分。
+869 s21-12 1(c)(ii) [4] SQL 写 DML 查询所有尚未付押金的租户的 FirstName 和 LastName | 选出两项姓名、使用 CUSTOMER 与 RENTAL、筛选未缴押金（本卷 MS 用 DepositPaid = No）、按 CustomerID 以 AND 或 INNER JOIN 连接，各 1 分。
+870 w21-11 5(c)(i) [3] SQL 补全 DML 查询，统计 CARS 库每家店的在售车辆数 | 三处各 1 分。SELECT COUNT(RegistrationNumber) FROM CAR GROUP BY ShopID，填 RegistrationNumber、CAR、GROUP BY。
+871 w21-11 5(c)(ii) [2] SQL 按给定数据补全 DML，把车牌 123AA 的 Tiger Lioness 加入 CAR 表 | INSERT INTO CAR 中的 INSERT INTO 合计 1 分，给定数据括号前的 VALUES 1 分。
+872 w21-12 6(c)(i) [4] SQL 补全 DML，求 PLANTSALES 中订单 3011A 所购商品总件数 | SELECT SUM(Quantity) FROM PURCHASE_ITEM WHERE PurchaseID = "3011A"。四个空各 1 分，订单号需引号。
+873 w21-12 6(c)(ii) [3] SQL 写 DDL 在 PURCHASE 表中增加存储下单日期的字段 | ALTER TABLE PURCHASE、ADD OrderDate、合适的数据类型如 DATE 各 1 分。
+874 s22-11 4(c)(i) [5] SQL 依据样例数据和 MARKS 结构编写 SQL 创建 STUDENT_TEST 成绩表 | 每项 1 分。CREATE TABLE 表名及括号，StudentID 和 Mark 均为 INTEGER，TestID 为 VARCHAR，两 ID 联合主键，分别引用两表的外键。
+875 s22-11 4(c)(ii) [3] SQL 编写 SQL 查询 A7 测试中学生的平均分 | AVG(Mark)、SELECT 与 FROM STUDENT_TEST、WHERE TestID = 'A7' 各 1 分。
+876 s22-12 5(c) [4] SQL 补全 INNER JOIN 查询，返回电影 Cinderella 中所有演员的 ID | 每空 1 分。依次为 FILM_ACTOR.ActorID 或 ActorID、FILM_FACT、FILM_ACTOR.FilmID、'Cinderella'。
+877 s22-12 5(d) [3] SQL 写 SQL 统计 2022 年 1 月上映的电影数量 | COUNT 配正确字段如 FilmID、SELECT 与 FROM FILM_FACT、WHERE 限定 ReleaseDate 在 1 月 1 日至 31 日含首尾，各 1 分。
+878 s22-13 6(b)(i) [4] SQL 补全连接 STAFF 与 DEVICE 的 SQL，统计员工 Ali Khan 的设备数量 | 四空依次为 COUNT、STAFF、ON、AND，各 1 分。按 StaffID 连接，名和姓需同时匹配。
+879 s22-13 6(b)(ii) [2] SQL 写 SQL 为 DEVICE 表新增属性，记录员工是否已归还设备 | ALTER TABLE DEVICE 得 1 分，ADD 后跟合适字段名和类型得 1 分，如 ADD Returned BOOLEAN。
+880 w22-11 4(c)(ii) [4] SQL 补全 SQL，统计 CameraID 以 CAN 开头的相机拍摄的照片总数 | 四空各 1 分。依次为 COUNT、PhotoID、PHOTO_DATA、'CAN%' 或 'CAN*'。
+881 w22-11 4(d) [3] SQL 写 SQL 为 CAMERA_DATA 添加当前机内照片数及最近使用日期两个字段 | 三部分各 1 分。ALTER TABLE CAMERA_DATA、ADD NumberStored INTEGER、逗号后接 LastUsed DATE。
+882 w22-12 5(b) [3] SQL 写 SQL 向 TREE 插入 LOW_1276 这条树木记录，给定学名、最大高度和生长速度标志 | INSERT INTO TREE、VALUES('LOW_1276', 'Salix_Alba', 30.00, TRUE) 的形式及值、值的顺序各 1 分，可省列名。
+883 w22-13 2(c) [4] SQL 统计 CompanyID 以 HW 开头的公司共拥有多少台望远镜 | 四空各 1 分。COUNT、TelescopeID、CompanyID、'HW%'，通配符放在前缀后。
+884 w22-13 2(d) [2] SQL 给 PHOTOGRAPH 加一列存储如 1920 × 1068 的分辨率 | ALTER TABLE PHOTOGRAPH 与 ADD Resolution VARCHAR(11) 各 1 分。也收 TEXT。
+885 s23-11 2(b)(iii) [4] SQL 按带前导零的 BirdID 等样本建 BIRD_TYPE 表 | 建表及括号、BirdID 用字符型、Name 和 Size 用字符型、BirdID 设主键，各 1 分。
+886 s23-11 2(b)(iv) [5] SQL 按体型汇总 J_123 所见鸟数 | 每空 1 分。COUNT、BIRD_SEEN、BIRD_SEEN.PersonID、BIRD_SEEN.BirdID、GROUP BY。
+887 s23-12 2(c)(ii) [4] SQL 列出适合初级或中级的马名 | SELECT Name、FROM HORSE、WHERE HorseLevel = 'Intermediate'、OR HorseLevel = 'Beginner' 各 1 分。
+888 s23-12 2(c)(iii) [4] 改错 修改统计 09/09/2023 预约初级学员人数的 SQL 中四个错误 | 改用 COUNT，按 STUDENT.StudentID = LESSON.StudentID 联结，OR 改 AND，'Beginner' 加引号。每处 1 分。
+889 w23-11 3(c)(i) [1] SQL 建立名为 SHOP 的数据库 | CREATE DATABASE SHOP。
+890 w23-11 3(c)(ii) [4] SQL 求 HJ231 顾客订购商品的总件数 | SUM(Quantity)、选 ORDER_ITEM 与 SHOP_ORDER、用 OrderNo 连接、筛 CustomerID = 'HJ231'，各 1 分。
+891 w23-13 3(b)(ii) [4] SQL 统计 2023 年 9 月 9 日之后开课的总数，结果列需命名 | SELECT COUNT(CourseID)、AS NumOfCourses、FROM COURSE_SCHEDULE、WHERE DateStarted > '09/09/23'，各 1 分。
+892 s24-11 6(c)(i) [2] SQL 把 EVENT 表的 PlayerID 设为指向 PLAYER 的外键 | ALTER TABLE EVENT 与 ADD FOREIGN KEY (PlayerID) REFERENCES PLAYER(PlayerID) 各 1 分。
+893 s24-11 6(c)(ii) [3] SQL 统计每名玩家完成的事件数 | 从 EVENT 选 PlayerID、COUNT(EventID)、GROUP BY PlayerID 各 1 分。
+894 s24-12 4(b) [3] SQL 按带前导零的考试编号和其他样本建立 EXAM 表 | 表名和括号、全部字段的类型和分隔逗号、ExamID 主键，各 1 分。编号保留前导零。
+895 s24-12 4(c) [2] SQL 给 EXAM_QUESTION 新增外键关联 EXAM | ALTER TABLE EXAM_QUESTION 和 ADD FOREIGN KEY (ExamID) REFERENCES EXAM(ExamID) 各 1 分。
+896 s24-13 4(b) [4] SQL 根据样本建 PERFORMANCE 表 | 建表及括号、四字段类型、PerformanceID 主键、ShowID 外键引用 SHOW，各 1 分。
+897 s24-13 4(c) [4] SQL 统计每个剧目的排演次数，返回剧名和有合适别名的计数列 | COUNT 与别名、FROM、按 ShowID 联结、选择 Title 并按 Title 分组，各 1 分。
+898 w24-11 2(b)(ii) [5] SQL 按样本和约束建立 REPAIR_PART 表 | 建表和括号、两个编号用字符型、Quantity 为整数、至少一个合理约束、两个编号组成主键。各 1 分。
+899 w24-11 2(b)(iii) [3] SQL 求欠供应商 JK675 的未付发票金额总和 | SUM(AmountDue) 1 分。FROM INVOICE 和一项正确条件共 1 分，另一条件 1 分。SupplierID = 'JK675' AND Paid = FALSE。
+900 w24-12 6(b)(ii) [3] SQL 统计 2023 年开具且已支付的发票总额 | SUM(Amount) 1 分，FROM INVOICE 和一条件共 1 分，另一条件 1 分。须 Paid = 'Y' 且 DateSent 覆盖全年。
+901 w24-13 4(b) [3] SQL 求 2023 年卖给客户 0034E 的冰淇淋总数量 | SELECT SUM(Quantity)、FROM SALE WHERE 加一个条件、AND 补完整其余条件，各 1 分。客户号保留前导零，日期含年初年末。
+902 w24-13 4(c)(i) [5] SQL 按样本定义 BATCH 表并写适当约束 | 建表括号、批次和种类口味的字符类型、约束、容量售价日期对应类型、BatchID 主键，各 1 分。
+903 s25-11 5(e) [4] SQL 输出顾客 ID、姓名及该顾客未付款订单金额之和，给合计列加恰当标题 | 四项各 1 分。SELECT 含 ID、姓名和有别名的 SUM(TotalCost)，FROM 用 ON 或 WHERE 按 CustomerID 连两表，ORDER.Paid = FALSE，按顾客 GROUP BY。
+904 s25-12 5(d)(i) [3] SQL 统计用户名为 KAT123 的玩家为各角色购买的物品总数 | 各 1 分。SELECT COUNT(ItemName)，FROM 中按 CharacterID 连接 CHARACTER_ITEM 与 CHARACTER，使用 WHERE 或 AND 限定 Username = "KAT123"。
+905 s25-12 5(d)(ii) [3] SQL 把角色 ID 为 0002 的等级改为 3、金钱改为 10000.00 | 各 1 分。UPDATE CHARACTER，SET Level = 3, Money = 10000.00，WHERE CharacterID = "0002"。
+906 s25-13 6(b) [4] SQL 插入编号 002323 的蓝色圆珠笔产品 | INSERT INTO PRODUCT、VALUES 括号、三项字符串含引号且位置正确、数量 50 与价格 5.00 放对字段，各 1 分。
+907 s25-13 6(c) [4] SQL 给未取货的顾客返回姓名与未取订单数，计数列需命名 | 姓名与带别名的 COUNT、按 CustomerID 联结、Collected = FALSE、按顾客分组，各 1 分。
+908 w25-11 2(c)(i) [2] SQL 写 SQL 删除所有已完成的实习记录 | DELETE FROM PLACEMENT、WHERE Complete = TRUE 各 1 分。
+909 w25-11 2(c)(ii) [4] SQL 给 LDEA01 在 NEAM 完成实习的次数取合适别名并返回 | COUNT、AS 别名、FROM PLACEMENT 配 WHERE 一项条件、两个 AND 补其他条件，各 1 分。须包含 Complete = TRUE。
+910 w25-12 4(b) [2] SQL 新加字段记录集装箱上次检查日期 | ALTER TABLE CONTAINER 与 ADD InspectionDate DATE 各 1 分。
+911 w25-12 4(c) [4] SQL 查询名为 Caledonia 的船上的集装箱数 | COUNT、使用 CONTAINER 与 SHIP、按 ShipID 联结、用船名筛选，各 1 分。
+912 w25-13 5(b) [4] SQL 按样例建立含 RemoteWorker 的 STAFF 表 | 括号及逗号、名字姓氏与部门的类型、StaffID 整数与 RemoteWorker 布尔、StaffID 主键，各 1 分。
+913 w25-13 5(c) [5] SQL 只返回评分 ≤ 5 的商品编号、名称、投诉详情，按评分降序 | 选指定三列、使用 PRODUCT 与 COMPLAINT、按 ProductID 联结、Rating <= 5、ORDER BY Rating DESC，各 1 分。
+914 s26-11 4(b) [4] SQL 按顾客返回姓名、编号和带别名的总借用天数 | 三个选择项含 SUM(NumberDays) 共 1 分，别名、联结、分组各 1 分。CustomerID 要带表名。不要混用两种 JOIN 写法。
+915 s26-11 4(c)(i) [2] SQL 给 BORROW 加一列表示是否归还 | ALTER TABLE BORROW 和 ADD Returned CHAR(3) 各 1 分。也收 BOOLEAN。顺序错或多语句最多 1 分。
+916 s26-11 4(c)(ii) [3] SQL 将 A2226 这条玩具借用记录改为已归还 | UPDATE BORROW、SET Returned = 'Yes'、WHERE BorrowID = 'A2226' 各 1 分。值要和上一问类型相符，顺序错或多语句最多 2 分。
+917 s26-12 3(b)(i) [4] 改错 从样本数据和表结构找出建表脚本的四处错误 | 行号与改正配对。02 CharacterID VARCHAR(5)，05 Level INT，08 PRIMARY KEY(CharacterID)，09 FOREIGN KEY(PlayerID) REFERENCES PLAYER(PlayerID)。多加 NOT NULL 仅 02 行可忽略。
+918 s26-12 3(b)(ii) [5] SQL 返回玩家名和角色数，给统计列命名，按玩家 ID 降序 | 姓名与 COUNT、别名、联表、分组、ORDER BY PLAYER.PlayerID DESC 各 1 分。重名字段需表名前缀，不能混用两种连接写法。
+919 s26-13 4(c)(i) [4] 改错 找出创建 SCHOOLDATA 和 SUBJECT 的四处 SQL 错误并逐行更正 | 01 CREATE DATABASE SCHOOLDATA，03 SubjectCode VARCHAR NOT NULL，04 SubjectName VARCHAR 后补逗号，07 补 REFERENCES DEPARTMENT(DepartmentID)。04 多添 NOT NULL 不给分。
+920 s26-13 4(c)(ii) [5] SQL 按系名升序列出各系名称和课程代码数，给统计列命名 | 名称与 COUNT、别名、正确联表、按系名或系 ID 分组、系名升序各 1 分。JOIN 要配 ON，逗号列两表要配 WHERE。

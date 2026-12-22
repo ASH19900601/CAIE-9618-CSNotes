@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+/tmp/
+/work/*.log
+/work/helpers.js
+/work/plan.md
+/work/visual/*.png
+!/work/visual/9618-*.png
+!/work/visual/9608-*.png

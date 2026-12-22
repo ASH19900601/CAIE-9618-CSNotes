@@ -1,0 +1,353 @@
+# 4.1a|Von Neumann architecture|存储程序与 CPU 部件|主记
+- The **stored program concept** means that instructions and data share the same main memory.|438
+## Components · 部件名称和功能要配对
+- The **Control Unit (CU)** coordinates the actions of the processor’s components.|434 441 451 461 470
+- It manages the sequence in which instructions are executed.|441 461
+- It directs the fetch of the instruction at the address held in PC.|461
+- It controls communication between components by sending and receiving control signals.|441 451 461 469
+- It initiates a data transfer by signalling the relevant components on the **control bus**.|451 469|s23·13 分两点
+- The **system clock** produces regular timing pulses.|434 445 451 461 470
++ … These travel on the control bus and synchronise component operations.|440 445 451 461 470|s23·13 分两点
++ … Timing keeps operations in the correct sequence.|445
+- The **Arithmetic and Logic Unit (ALU)** carries out calculations and logical comparisons.|434 459
+- The **Immediate Access Store (IAS)** holds data and instructions currently in use.|453 459
+- It is volatile and provides fast access.|453|两项可选
+= 题面要求排除寄存器和总线时，写 CU、ALU、IAS。也可用 system clock。|459
+= s21·12 依次填 **Control Unit → system clock → data bus → address bus → ALU**。第一空也收 control bus。|434
+? 470|问配合时两个部件要联系起来
+= The CU synchronises processor operations by issuing control signals on the control bus in response to clock pulses.|470|2 分
+~ One MS also mentions keeping the date and time and adding timestamps to files.|445
+& 本节的 system clock 重点是同步 CPU 操作。日历时间由实时时钟等机制维护，优先写 timing signals 和 synchronise。
+# 4.1a|Registers|按存放的内容区分|主记
+- A register is a small, fast storage location inside the processor for data about to be processed or just produced.|o50|最多 2 分
+## Purpose · 写清地址、内容和时间
+- **Program Counter (PC)** stores the address of the next instruction to be fetched.|439 452 466 469 477 480 481 497
+- **Memory Address Register (MAR)** holds the address of the memory location being read or written. An I/O address is also accepted in w23·11.|444 452 466 480 481 497
+- **Memory Data Register (MDR)** holds the instruction or data read from, or about to be written to, the address in MAR.|444 466 469 477 480 481 497
+- **Current Instruction Register (CIR)** holds the instruction being decoded and executed.|452 473 477 481 494 497
+- **Index Register (IX)** holds a value added to the operand to form the effective address.|439 466 535
+- **Accumulator (ACC)** holds intermediate results of arithmetic and logical operations.|473
+- The **Status Register (SR)** holds flags that can be examined individually.|439 452 464 494
++ … Arithmetic and logical operations set or clear flags, for example after overflow or underflow.|439 452 464
++ … An interrupt can also set a flag.|439
++ … Testing a flag can change the sequence of instructions.|464
+- The **interrupt register** records interrupt requests.|436 489 494
+## General vs special · 两组对照
+@ Feature 特征§General purpose 通用§Special purpose 专用
+: Role 作用§The programmer can use the register for different tasks.§The register has a specific role in the processor.|460 465
+: Contents 内容§Holds temporary data during operations.§Holds information about the state of execution.|460 465
+: Instructions 指令§Many instructions can use it.§Only particular instructions use it.|460
+! 题目若排除 ACC、IX，可以选 PC 和 CIR。若排除 PC、MAR、MDR、ACC，可答 CIR 加作用。只要名称时不需展开。|475 494 452 436
+& 以题给指令集为准。现行考纲的示例把 ACC 当作唯一通用寄存器，CPU 功能题则会按部件名称问其固定作用。
+# 4.1a|Buses and data transfers|总线与数据传送|主记
+> 写地址时想 MAR，写内容时想 MDR，写何时读写时想控制信号。地址总线位宽和数据总线位宽影响不同。
+@ Bus 总线§Carries 传什么§Effect or example 作用或例子
+: **Address bus** 地址§The address of the location to read or write. [[434 440 457]]§A wider bus lets the CPU address more memory locations directly. [[437 468 o72]]
+: **Data bus** 数据§Data or instructions moving between components. [[434 457]]§A wider bus moves more bits per transfer and reduces delays. [[437 462 468]]
+: **Control bus** 控制§Timing and control signals. [[440 441 451 461 469 470]]§Read, write, interrupt and timing signals are examples. [[447]]
+= 系统时钟对应 control bus，MAR 对应 address bus。两行一起判 1 分。|440
+= 在题给模型中，地址线从 16 位变 32 位，可直接寻址的位置由 2¹⁶ 增至 2³²。|o72
++ … A larger address range can allow more memory to be used before capacity becomes a constraint.|468
+? 457|光盘写入过程，三项各 1 分
+- The **address bus** carries the RAM address of the data to be written.|457
+- The **data bus** carries the actual data to the buffer or drive.|457
+- The **buffer** temporarily holds the data until the drive is ready.|457
+? 469|改错要同时写陈述编号与完整订正
+= 第 1 条把 PC 改为存下一条指令的地址。第 3 条改为 CU 通过控制总线发信号。第 4 条改为 MDR 存 MAR 所指位置的读写数据。|469|3 分
+& 基本模型中地址总线从 CPU 指向存储器或外设。数据总线双向，控制总线上的不同信号可能朝相反方向。
+# 4.1a|What improves performance?|性能因素与因果关系|主记
+## Clock speed · 时钟频率
+- **Increase the clock speed.** More clock cycles are available per second.|435 437 446 448 454 462 476
++ … More fetch-execute cycles can be completed and more instructions processed in the same time.|435 437 446 448 454 462 476
+= 同种单核从 2.1 GHz 到 4 GHz，按题中简化模型答每秒可执行的 F-E cycles 近乎翻倍。|454
+~ Some schemes use one instruction or one F-E cycle per clock pulse in a simplified comparison.|435 454
+& 实际每条指令占用几个时钟周期取决于架构与指令。不要把时钟频率直接等同实际指令吞吐量。
+## Cache · 处理器等得更少
+- **Cache is fast-access memory close to the CPU.**|442 471
+- It keeps frequently used instructions and data ready for quick access.|437 442 471 476
+- A larger cache holds more of these frequently used items.|437 442 446 448 476
++ … The CPU can access them faster than it could in RAM, improving performance.|442 471|s25·13 可分写
++ … This reduces transfers to and from slower RAM.|442 448 471 476
++ … The processor spends less time idle while waiting for data.|442 446 471
+## RAM · 少访问慢速辅存
+- **Increase RAM capacity.** More running programs and their data can stay in main memory.|348 446 448
++ … Virtual memory is needed less often.|348
++ … Fewer accesses to slower secondary storage reduce waiting time.|348 446 448
+? 476|每个因素最多 2 分
+= 1.8 → 2.3 GHz 要交代每秒更多 F-E cycles、更多指令。16 → 32 MB cache 要写装下更多常用指令、减少访问较慢的 RAM。|476|两组各 2 分
+! 硬件升级题按措施和对应解释给分。排除 SSD 时可选增加 RAM，排除核心数时可选时钟频率或总线宽度。|437 446 448 462
+^ 471|高速近 CPU、保留常用数据、比 RAM 取数快、改善性能。按一个好处展开
+# 4.1a|Processor cores|多核为什么未必成倍提速|应用
+## Parallel work · 增加核心的前提
+- Multiple cores allow independent instruction sequences to be split between them.|435
+- Different cores can execute instructions in parallel.|435 437 446 448
++ … A task that can be divided may finish sooner.|435
+! 核心数与时钟频率合问，单项最多 3 分，合计 4 分。不能只讲并行。|435
+? 455|同频双核与单核，原因和结果都能得分
+- **Communication adds overhead.**|455 474
++ … The cores exchange information, which can increase latency.|455 474
+- **The software may lack parallel tasks.**|455 474
++ … An additional core may remain idle.|455 474
+- **Memory access may be too slow for the cores.**|455
++ … Processing is delayed while they wait for data.|455
+- Other hardware can differ between the computers.|455
++ … Extra RAM may improve multitasking. A GPU can also affect the comparison.|455
+## Other drawbacks · 单问缺点
+- Additional cores can generate more heat.|474
++ … Excess heat may damage other components.|474
+~ Deadlock can occur if each core waits for information that the other cannot supply until it receives a response.|474
+^ 474|通信、闲置、产热，3 类选 2。也可写成一条原因和后果
+# 4.1a|USB, HDMI and VGA|接口、识别及选择理由|主记
+## USB · 接口及自动识别
+- USB transfers data serially, one bit at a time on a serial lane.|449
+- Transfers may be synchronous or asynchronous.|449
+- USB 3 supports full-duplex communication. Earlier USB versions use half duplex.|449
+? 463|接口 1 分，自动识别过程最多 2 分
+- Connecting a drive to a **USB** port causes a voltage change.|463
+- The computer detects the change and obtains the device identifier.|463|两个过程点
+- The OS looks up the identifier and loads the appropriate driver.|463|两个过程点
+## HDMI · 一根线解决两种信号
+- A single high-bandwidth **HDMI** cable carries digital audio and video.|458 467 472|s25·13 带宽与同线传输各 1 分
+- Data is transmitted as a stream of uncompressed digital signals.|472|2 分
+- HDMI can use **Transition-Minimized Differential Signalling (TMDS)**.|472
+? 467|高分辨率带扬声器的显示器，理由贴设备
+- **Higher transfer rates** support the large pixel count of the 2560 × 1600 display.|467|2 分
+- **The same cable carries sound** to the monitor speakers, avoiding the extra audio lead needed with VGA.|467|2 分
+- A digital link avoids losses from conversion to analogue and back.|467
+~ The scheme also credits reduced crosstalk and external interference.|467
+^ 467|速率与分辨率 2 点，音视频与省线 2 点，数字传输 1 点，合计 5 选 4
+## Matching · 按实际接口选择
+= 3D 打印机可选 USB。显示器可选 HDMI，题目允许时也可选 VGA、DisplayPort 或 USB。|443 450
+= VR 头显可用 HDMI 同传音视频，省第二根线。也可选 USB，传输快且标准通用。|458|名称 1 分＋同一接口两项理由
+= 光盘读写器选择 USB。|456
+~ 光盘题的原 MS 还列 HDMI，3D 打印机题另列 COM port。|456 443
+& HDMI 主要传音视频。连接外置光驱应优先答 USB。
+# 4.1a|USB in context|连接外设的展开题|应用
+? o88|每组为一个好处和一个具体展开
+- **Plug and play detects devices automatically.**|o88 463
++ … The user usually need not install a separate driver manually.|o88
+- **USB can power or charge peripherals.**|o88
++ … A portable device can charge while the computer is in use.|o88
+- **A high transfer rate is available.**|o88 458
++ … This helps transfer large files such as videos.|o88
+~ Many manufacturers use the same standard, so compatible ports are widely available.|o88 458
+^ o88|3 组完整理由写 2，余 1 组
+> 如果题目问自动识别是怎样发生的，应写电压变化、识别码和驱动。若问给用户带来什么好处，再写省去手动配置。
+# 4.1b|Fetch–execute cycle|把动作写成寄存器传送记法|理解
+> 单层方括号读寄存器内容。双层方括号先取地址，再读该地址中的值。箭头左边是接收者。
+## Fetch · 用这四行建立顺序
+@ Action 动作§Register transfer§Meaning 含义
+: 取地址§⟨MAR ← [PC]⟩§Copy the address of the next instruction from PC to MAR.|477 481 483 487 491 496
+: 指向下一条§⟨PC ← [PC] + 1⟩§Increment the address held in PC.|477 478 481 483 487 490 491 496
+: 读存储器§⟨MDR ← [[MAR]]⟩§Copy the contents of the location addressed by MAR to MDR.|478 480 481 483 490 491 496 497
+: 送去译码§⟨CIR ← [MDR]⟩§Copy the fetched instruction from MDR into CIR.|477 480 481 487 491 496 497
+- The CU decodes the opcode of the instruction held in CIR.|477 481
+- The processor executes the decoded instruction.|481 497
+! s25·13 的首两行合得 1 分，第三、四行各 1 分，顺序另 1 分。s21·11 填的是寄存器名，按原段落依次填 PC、MAR、MDR、CIR、PC。|496 477
+? 478|每个错误的行号与说明合 1 分，改正另 1 分
+= 第 2 行应递增 PC。第 3 行若只写 [MAR]，取到的是地址，应改用 [[MAR]] 读该地址的内容。|478
+## Why the questions differ · 问 MAR 和 MDR 怎样参与取指
+- **MAR** holds the next fetch address, received from PC.|480 497|两卷均可拆 2 分
+- **MDR** holds the instruction read from that address and passes it to CIR for decoding.|480 497|两卷均可拆 2 分
+> 自测设 PC = 50，地址 50 中放指令 LDD 80。取指结束时 PC 是 51，MAR 是 50，MDR 和 CIR 中是指令 LDD 80。读地址 80 的数据发生在执行该指令时。
+# 4.1b|Interrupts and the ISR|中断的来源、优先级与返回|主记
+- An **interrupt** is a signal from a device or process requesting the processor’s attention.|485|2 分
+## Handling · 沿周期边界写
+- An interrupt request sets a flag in the interrupt register.|489 493
+- At the end of the current fetch-execute cycle, the processor checks the interrupt register.|482 484 488 489 493 495
+- Identify the source or type of interrupt.|482 484 493
+- Check its priority against that of the current process.|482 484 489 493 495
+- If the priority is lower, continue the interrupted program’s normal cycle.|482 484
+- If it is high enough, save the current register contents on the stack.|482 484 489 493 495
+- Load the address of the appropriate **Interrupt Service Routine (ISR)** into PC.|493 489 495
+- Run the ISR to service the request.|482 484 489 495
+- On completion, check for other higher-priority requests.|482 484 495
+- If there are none, restore the saved registers from the stack.|482 484 489 493 495
+- Re-enable lower-priority interrupts and return control to the original process.|493 489 495
+! 排序题第 2、4、6 空为 D、A、B。查来源和优先级，把 ISR 地址装入 PC，恢复寄存器后重新允许低优先级中断。|493
+! s22·11 检测时机 1 分，处理过程最多 4 分。上一周期结束和下一周期开始指同一边界。|482 484 488 489 495
+? 489|键盘按键，最多 5 分
+= The key press raises a flag. After the priority check and saving registers, the keyboard ISR processes the input. Restore the registers and resume the interrupted process.|489
+## Causes · 认题目所指的事件
+@ Hardware 硬件§Software 软件
+: The printer runs out of paper. A key is pressed. [[479]]§Division by zero, an invalid memory access, an array index outside its bounds or stack overflow. [[479 486 492]]
+: A power failure is a hardware event. [[479]]§A run-time error, a request for external input or a buffer overflow. [[486 492]]
+! w21·12 将 buffer full 归为 software。按题目顺序填 Software、Hardware、Hardware、Software、Hardware、Software。相邻两行全对得 1 分。|479
+# 4.2|Instruction groups|指令组与读表|理解
+> 先区分题目要的是组名、寻址方式，还是一条完整指令。题给指令表优先，特别留意指令是否允许立即数。
+@ Group 指令组§Function 用途§Examples 例子
+: **Data movement** 数据传送§Transfer a value between memory and registers or between registers.§⟨LDR #50⟩、⟨STO 201⟩、⟨LDM #2⟩|500 514 532
+: **Input and output** 输入输出§Read a character or output the character represented by ACC.§⟨IN⟩、⟨OUT⟩|500 503 510 517
+: **Arithmetic operations** 算术§Add, subtract, increment or decrement a value.§⟨ADD 100⟩、⟨INC IX⟩|500 503 510 514 517 532
+: **Compare instructions** 比较§Compare ACC with a specified value or the contents of a location.§⟨CMP 100⟩、⟨CMI 102⟩|500 503 510 517 507
+: **Conditional and unconditional instructions** 跳转§Change which instruction executes next, with or without a condition.§⟨JPE 96⟩、⟨JPN 100⟩、⟨JMP 100⟩|500 503 510 514 517 532
+! 描述两类指令时要各写名称和功能。要求条件跳转示例就写 JPE 或 JPN 配目标地址，不能只给 JMP。|503 514
+## Reading a program · 符号和状态
+> 按考纲第 21 页，# 表示十进制立即数，B 表示二进制数，& 表示十六进制数。没有前缀的数字在 ADD、LDD 等指令里作地址。把 M[a] 读成地址 a 存的值。
+= ⟨ADD 200⟩ 取 M[200]，它在题中等于 101。因此 ⟨LDM #200⟩ 再 ⟨ADD 200⟩ 的结果是 **#301**。|533
+= 即使参与比较，⟨CMP 101⟩ 也不会改写 ACC。给定 0001 0001，比较后仍是 0001 0001。|585
+& ⟨IN⟩ 存入输入字符的 ASCII 值。⟨OUT⟩ 查表输出对应字符。⟨MOV IX⟩ 从 ACC 复制到 IX，⟨STO a⟩ 把 ACC 写到 M[a]。
+# 4.2|Addressing modes|五种寻址|主记
+> 表中 a 表示题给地址，n 表示数据或偏移。M[M[a]] 需要查两次表。先看助记符，再决定要查几次。
+@ Mode 名称§What the operand means 操作数含义§How to read 读法
+: **Direct** 直接§The operand is the address holding the data.§LDD a → M[a]|512 515 529 535
+: **Indirect** 间接§The given address holds a second address where the data is stored.§LDI a → M[M[a]]|501 512 516 527 529 534 535
+: **Indexed** 变址§Add the contents of IX to the operand to obtain the data address.§LDX a → M[a + IX]|501 515 527 529 534 535
+: **Immediate** 立即§The operand is the actual value to use.§LDM #n → n|502 512 526 531 535
+: **Relative** 相对§Add the offset in the operand to a base such as the current instruction address.§读 M[base + offset]|501 509 516 527 530
+- Relative addressing allows code to be relocated because targets are specified by offsets from a base.|509|2 分
+- Direct and indexed loads both copy the contents of a memory location into ACC.|515
++ … A direct load uses the operand as the address. An indexed load adds IX first.|515
+? 534|名称、说明、符合该方式的例子各 1 分
+= **Indirect addressing**. The first location holds the data address. ⟨LDI 23⟩ loads the value at the address found in location 23.|534|3 分
+= **Indexed addressing**. Add IX to the operand to find the address. ⟨LDX 20⟩ loads the value at 20 + IX.|534|3 分
+! s26·11 明确不收 immediate、relative、direct、absolute、symbolic。s26·13 填表必须给方式名称，助记符本身不给分。|534 535
+~ s25·13 的 MS 列了 direct，但题内 CMP 51 已经按地址取数。此题选 indirect 和 indexed 更稳。|529
+# 4.2|Two-pass assembler|符号表和目标代码|主记
+- An assembler translates assembly language into machine code.|641 659 o37 o38
+- An absolute address is a number. A symbolic address is a name representing a location.|o61|2 分
+= ⟨ADD 230⟩ 与 ⟨ADD num1⟩，分别用数值和符号标明地址。|o62
+## First pass · 建表
+- The first pass builds a **symbol table**.|513 511 o36
+- Read the source program one line at a time. This happens on **both passes**.|506 511
+- Remove comments and unnecessary white space.|506 511
+- Check that the opcode belongs to the instruction set.|506
+- Look up each symbolic address and add it if it is missing.|511 o36
+- Record the absolute address if known. Mark a forward reference **UNKNOWN** until its definition is found.|o36 o44
+## Second pass · 翻译
+- Look up the binary opcode in the **op code table**.|o37 o38
+- Use the completed symbol table to obtain numeric addresses and generate **object code**.|506 511 o38
+? o36|跟着指令地址读符号表
+= ORG 指定首地址 100。CarryOn 首次用作跳转目标时还没有地址，先记 UNKNOWN，扫描到定义再填 **104**。|o36
+= 该题的 JNE 编码为 1110 0110，104 为 0110 1000，两个字节合起来是 **E6 68**。|o38
+! 生成目标码只连第二遍，逐行读取要连两遍。s23·12 的删空白和标签入表两项合计 1 分。w22·11 则每相邻两行合计 1 分。|506 511
+& 旧卷 JNE 只按该题指令表理解。现行考纲的示例中，比较为假时跳转用 JPN。
+# 4.2|From a label to an address|符号表回填与指令编码|理解
+? o44|条目 4 分，写入次序 2 分
+> 把第一条指令当相对地址 0，按程序行计数。第一次遇到符号先写名字，再写当时能确定的地址。定义到来时补原来那一格。
+@ Symbol 符号§First entry 首次写入§Final address 定义后
+: StartProg§名字 ①，地址 ②§0，题中已给|o44
+: Offset§名字 ③，UNKNOWN ④§9，回填次序 ⑩|o44
+: Value§名字 ⑤，UNKNOWN ⑥§14，回填次序 ⑪|o44
+: EndProg§名字 ⑦，UNKNOWN ⑧§8，回填次序 ⑨|o44
+! 圆圈表示写入顺序。MS 图内后两个两位数显示不完整。先遇到 EndProg 的定义，再依次遇到 Offset、Value。|o44
+& ⑩、⑪ 根据 QP 的定义顺序推得。只补地址会漏掉编号分。
+? o33|机器码与汇编之间怎样转换
+= 机器码 16 4D 的两个字节分开读。16 查本题 opcode 表得到 LDR，4D 换成十进制数 77，故写 **LDR #77**。|o33|2 分
+> 机器码和助记符的映射由处理器指令集指定。不要记住旧卷的数值就带到另一张卷。
+# 4.2|Short traces|短程序如何读内存|理解
+? 531|每条独立执行，各 1 分
+@ Instruction 指令§Read 读取过程§ACC
+: LDM #98§操作数就是 98，不查表§98|531
+: LDI 101§M[101] = 98，再读 M[98] = 8§8|531
+: LDX 100§IX = 2，故读 M[102] = 32§32|531
+? 522|四格 ACC 各 1 分，IX 整列 1 分
+@ Instructions 指令组§Working 过程§ACC§IX
+: LDM #19 ↵ DEC ACC§立即数 19 减 1§18§20|522
+: LDD 23 ↵ ADD 19§M[23] + M[19] = 15 + 25§40§20|522
+: LDI 25 ↵ INC ACC§M[25] = 22，再取 M[22] = 4，加 1§5§20|522
+: LDR #21 ↵ LDX 2§先改 IX，再读取 M[2 + 21]§15§21|522
+## Checkpoints · 只列容易混淆的转折
+= 连续载入会覆盖原值，末尾的 LDM #25 使结果变 25。|519
+= 在相应题表中 LDI 15 经 16 查到 12，IX 为 2 时 LDX 14 也读 M[16]。|520
+= LDI 51 经地址 50 取值。另一题 LDI 53 经地址 52 读到 50，ADD 56 要加 M[56]。|521 523
+= 比较立即、直接、间接寻址的三行答案依次是 103、104、101。最后一行 M[103] = 100，M[100] = 101。|502
+# 4.2|Trace a loop|循环、跳转与字符输出|理解
+> 表格每行对应实际执行的一条指令。下表把相邻指令合起来讲，做原题时按给定栏目逐行填。比较只更新条件，不会改写 ACC。
+? 498|第一轮拆三组，第二轮两组，最后检查一组
+@ Address 地址§What changes 本段发生的变化§Output 输出
+: 200–202§M[365] 是 1，与 M[366] 的 3 不等，继续。§—|498
+: 203–205§ACC 加到 2，写回 365，再复制到 IX。§—|498
+: 206–208§M[365+2] = 65，输出后回到 200。§A|498
+: 200–205§2 与 3 不等，重复处理。M[365] 与 IX 变为 3。§—|498
+: 206–208§M[365+3] = 66，输出后回到 200。§B|498
+: 200–202，209§3 与 3 相等，JPE 跳到 END。§—|498
+? 518|字符 ‘1’ 的 ASCII 码是 49
+= 10–12 令 IX 为 0，读入 49 并写入 M[101]。13–16 首次取 51，与 M[100] 的 0 不同，再载入 49。|518
+= 17–20 加 16 得 65，IX 变 1，写 M[100]。回到 13 取 M[111] 的 65，比较相等，跳 21 输出 **A**。|518
+! 输出列写字符。两题结尾把计数值转为字符，分别输出 ‘2’ 和 ‘1’。|504 508
+# 4.2|Branches and stopping conditions|跳转和停止条件|理解
+? 507|第 90 行第二次执行就停，5 个给分组
+> CMI 102 比较的是 M[M[102]]。这里 M[102] = 112，所以比较对象为 M[112] 的 0。CMP 103 则直接比较 4。
+@ Range 指令段§Decision 判断与写回
+: 75–80§IX = 0。LDX 110 读到 1，两个比较都不相等，JPN 跳 84。|507
+: 84–90§加 1 后 M[101] = 2。M[100] 和 IX 都变为 1。|507
+: 76–80§读到 4，第二个比较相等，这次不跳 84。|507
+: 81–83§将 4 与 M[101] 的 2 相加，写回 6，跳到 86。|507
+: 86–90§M[100] 和 IX 都变成 2。第二次执行 90 到此停笔。|507
+? 526|同一个数字，换寻址方式会怎样
+= 原程序 ⟨LDD 10⟩ 读到 12，加 M[12] 后为 22，比较相等，跳到 107 将 22 存回 M[10]。|525
+= 换为 ⟨LDM #10⟩ 后 ACC 先得到 10，第一次相加得 20。按 MS 的演算，之后依次比较 31、42 等，无法等于 22，进入无限循环。|526
+## Empty cells · 不跳转时也要判断条件
+= 另两套卷的目标值分别为 M[81] = 19，以及 M[50] = 48、M[51] = 38。|524 528
+! MS 表中未单列地址 205 的 JPE 和首轮地址 503 的 JPE。这两个位置都要判断，条件不成立就走下一行。|524 528
+= 输入 A、D 的题只追踪到程序再次请求输入为止。地址 102 先变 101，再回到 100。|499
+? 505|只问六条指令的整体作用
+= Swap the contents of memory locations 100 and 101.|505
+> 先把 M[100] 暂存到 M[165]，再把 M[101] 写进 M[100]，最后从 M[165] 取回原值放进 M[101]。临时位置用来防止覆盖原值。
+# 4.3|Bit masks|先定目的，再定掩码|理解
+> 把八位按列看。每一列只考虑原来的一位和掩码的一位，不向隔壁进位。最低位编号 0，位 k 的权值是 2ᵏ。
+@ Operation 操作§Mask bit = 0§Mask bit = 1
+: AND 按位与§清零§保留原位|539 542 548 550 554 557 562 569 570 586
+: OR 按位或§保留原位§置 1|543 545 548 551 556 558 572 575
+: XOR 按位异或§保留原位§翻转原位|546 548 549 553 564 573 576
+## One starting value · 每行恢复原来的 1110 0011
+@ Instruction 指令§Operand 实际参与运算的值§Result 结果
+: ⟨XOR &12⟩§十六进制 12 → 0001 0010§1111 0001|581
+: ⟨AND #63⟩§十进制 63 → 0011 1111§0010 0011|582
+: ⟨OR 100⟩§取 M[100] 里的 0011 0011§1111 0011|583
+? 566|初值固定为 0100 0110
+= XOR 29 使用内存中的值，得 0100 1001。AND #29 使用 0001 1101，得 0000 0100。OR B11111111 直接得全 1。|566
+! 表内每行有初值时各自重载，同一格的多条指令则接着算。CMP 只比较，不能把比较结果填入 ACC。|540 541 565 566 567 568 585
+# 4.3|Writing mask instructions|置位、清零和翻转|理解
+## From any initial value · 任意初值
+@ Aim 目标§Instruction 指令§Reason 为什么
+: 最低位置 1§⟨OR #1⟩§掩码仅最低位为 1，其他位不变。|572
+: 清高四位§⟨AND #15⟩§保留低四位，掩码为 0000 1111。|539
+: 清空八位§⟨AND #0⟩§每位与 0 运算，结果全为 0。|570 586
+: 只留最高位为 1§⟨AND #0⟩ ↵ ⟨OR #128⟩§先全部清零，再把最高位置 1。|577
+! 要求 bit manipulation 的题不能写 LDM #0。s26·11 也允许合适的移位。指令和操作数各有 1 分。|586
+## From a given value · 题目指定初值
+= 0110 0101 → 1111 1111，可用 **OR #255**。只把原来为 0 的位改为 1 时，也可用 OR #154 或 XOR #154。|545
+= 0110 0101 → 1001 1010，每一位都改变，故写 **XOR #255**。|546
+> 逆推一个能用的 XOR 掩码时，把起点与终点按位异或。两边不同处写 1，相同处写 0。若题目说任意初值，就不能假定某一位原先是 0。
+? 568|同一格的指令依次做
+= 初值 1001 1010 加 5 得 1001 1111，与 0001 1110 做 AND 后得 **0001 1110**。另起一组先 OR B11110010 得 1111 1010，再自增为 **1111 1011**。|568
+# 4.3|Testing and controlling a bit|监测、测试与控制|理解
+- A mask can test or change selected bits in a byte.|589
+- **Monitoring** reads an input to establish the state of a device.|589
++ … Test the individual bit that represents that input.|589
+- **Control** changes the state of a device through its output.|589
++ … Set, clear or toggle the relevant bit.|589
++ … A mask can also clear the entire byte.|589
+## Test one bit · 掩码后再比较
+? 569|解释最多 2 分，正确指令另 1 分
+- An odd number has a 1 in the **least significant bit (LSB)**.|569
+- Use **AND #1** to mask out every other bit.|569
+- Compare the result with 1. Equality means the original number was odd.|569
+= 把目标改为 bit 2 时，测试掩码为 0000 0100，所以在 #4 前填 **AND**。|538
+> 测试第 2 位得到的是 0 或 4。只有测试第 0 位时才直接得到 0 或 1。要保留整个原值，做题时先把它记在旁边。
+? 570|清空寄存器后怎样确认
+- Set all bits to zero with **AND B00000000**.|570
+- Compare the result with 0.|570
++ … A true comparison confirms that the register is clear.|570
+& 实际应用中，若 bit 3 控制一个指示灯，OR #8 可开灯，AND #247 可关灯，XOR #8 可切换。三种操作都保留其他位。这是自拟例子。
+# 4.3|Logical, arithmetic and cyclic shifts|移位的三种边界|理解
+> 画出固定宽度的格子，先移，再决定空位填什么。逻辑移位补 0，算术右移复制原符号位，循环移位把移出的一端接回另一端。
+## Compare right shifts · 一同一异
+- Both right shifts discard the least significant bits that move out of the register.|590
+- A logical right shift fills the high positions with zeros, whereas an arithmetic right shift copies the original sign bit.|571 590|w24·13 两侧各 1 分
+! s26·13 是相同点 1 分、不同点 1 分。不同点必须写两边。|590
+## Work the boundary · 先看两端的位
+- **LSL**. Discard bits at the left and fill the vacated positions on the right with zeros.|536 544 547 555 561 578 580
+- **LSR**. Discard bits at the right and fill the vacated positions on the left with zeros.|537 552 559 560 563 574 587
+@ Type 类型§Input 初值与操作§Output 结果
+: Logical left§0011 0101 左移 2，丢最左两位§1101 0100|536
+: Logical right§0011 0101 右移 3，左侧补 000§0000 0110|537 587
+: Arithmetic right§1001 1110 右移 3，左侧补 111§1111 0011|579
+: Arithmetic right§1001 0011 右移 3，仍复制原最高位§1111 0010|584
+: Cyclic left§1001 0101 循环左移 4，前四位移到右侧§0101 1001|588
+= 逆推 0001 1110 → 0111 1000，只需写 **LSL #2**。|580
+= 无符号数逻辑右移三位等于除以 8 取整数部分。0110 0010 右移两位得到 0001 1000，题目要十进制时填 **24**。|537 588
+& 固定位宽补码的算术左移，低位补 0 并检查有符号溢出。循环右移则把移出的低位放到左端。给定指令表 LSL、LSR 是逻辑移位。
+% bitlab

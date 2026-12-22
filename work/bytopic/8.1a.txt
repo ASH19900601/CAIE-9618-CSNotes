@@ -1,0 +1,96 @@
+786 s21-11 7(a) [3] 解释 Bobby 认为文件式存储通常优于关系数据库，解释其错误
+1 mark per bullet point to max 3 • Flat-file has more data redundancy • … because the same data is stored many times // data is stored in different tables which are linked • There is program-data dependence with flat-files • ... because any changes to the structure of the data means the programs that access that data have to be re-written • Flat-file has more data inconsistency // worse data integrity • ... because duplicated data might be stored differently //…because when data is updated in one place, it is not updated everywhere • It is not easy to perform complex searches /queries • … because a new program has to be written each time • Flat files could have a lack of privacy • … as user views cannot easily be implemented
+787 s21-11 7(b)(i) [3] 应用 商店更新顾客付款和登录资料时不留历史，分别举出一对一、一对多、多对多的实体关系
+1 mark for each correct example one-to-one • e.g. customer to payment details // customer to login details one-to-many • e.g. customer to order many-to-many • e.g. order to product // customer to product
+788 s21-11 7(b)(ii) [1] 判断 从三种实体关系中选出规范化关系数据库无法直接实现的关系
+1 mark Relationship Tick () one-to-one one-to-many many-to-many 
+789 s21-12 1(a) [6] 定义 结合 Raj 的 HOUSE_RENTALS 租房数据库，分别定义 field、entity、foreign key 并各举一例
+1 mark for definition, 1 mark for appropriate example in each Term Definition and example A column/attribute in a table Field e.g. CustomerID in the table CUSTOMER Anything that data can be stored about Entity e.g. A customer or a house Foreign A field in one table that is linked to a Primary Key in another Key table e.g. CustomerID / HouseID in table RENTAL
+790 w21-11 5(a) [2] 判断 CARS 库中判断 MANAGER 与 SHOP 的 ManagerID、CAR 的 RegistrationNumber 与 ShopID 是主键还是外键
+1 mark for 2 or 3 correct ticks, 2 marks for 4 correct ticks Primary Foreign Table Field name Key (PK) Key (FK) MANAGER ManagerID  SHOP ManagerID  CAR RegistrationNumber  CAR ShopID 
+791 w21-12 6(a)(ii) [3] 画图 根据植物销售库 PLANTSALES 的四张表及下划线主键补画 E-R 图
+1 mark for each correct relationship PLANT CUSTOMER PURCHASE_ITEM PURCHASE
+792 s22-11 4(a) [4] 优缺点 教师用 MARKS 存学生与测试成绩，描述关系数据库相比文件存储的优势
+1 mark per bullet point to max 4 e.g.  Reduced data redundancy // less repeated data  …because each item of data is only stored once  Maintains data consistency // improves data integrity  …changes in one table will automatically update in another  ... linked data cannot be entered differently in two tables  Program-data independence  …changes to the data do not require programs to be re-written  Complex queries are easier to run  Can provide different views  ….so users can only see specific aspects of the database
+793 s22-12 5(a) [2] 画图 根据 FILMS 数据库的演员、电影及出演关联表，补全实体关系图
+1 mark for each correct relationship ACTOR FILM_FACT FILM_ACTOR
+794 s22-12 5(b) [2] 解释 解释 FILM_ACTOR 表为何用 ActorID 与 FilmID 组成复合主键
+1 mark per point  Neither key uniquely identifies each tuple by itself  One actor cannot appear in the same film twice so together they are unique
+795 s22-13 6(a) [4] 描述 结合主键和外键描述 TECHNOLOGY 数据库中 STAFF 与 DEVICE 的关系
+1 mark per point  Primary key StaffID in STAFF…  …links to foreign key StaffID in DEVICE  One staff member can have many devices  Each device can only be with one member of staff
+796 w22-11 4(a) [3] 画图 根据生日派对摄影业务的客户、派对、照片、相机四张表补全 PHOTOGRAPHS 的 E-R 图
+1 mark for each correct relationship: • 1:M between CUSTOMER and PARTY • 1:M between PARTY and PHOTO_DATA • 1:M between CAMERA_DATA and PHOTO_DATA PARTY CUSTOMER PHOTO_DATA CAMERA_DATA
+797 w22-11 4(c)(i) [2] 定义 说明 tuple 的含义并从 PHOTO_DATA 样本中举一例
+1 mark for the definition, 1 mark for the example: • definition: a single row in a table • example: from the PHOTO_DATA table
+798 w22-12 5(c) [1] 定义 说明关系数据库中 candidate key 的含义
+1 mark for: An attribute / field (or set of attributes / fields) that could be a primary key
+799 w22-13 2(a) [3] 填表 从天文观测库找公司主键、望远镜候选键及望远镜与照片的关系
+1 mark for each correct answer. Item Answer a suitable field for the primary key in COMPANY CompanyID SerialNumber // a candidate key in TELESCOPE TelescopeID the degree of relationship between TELESCOPE 1:M / 1 to many and PHOTOGRAPH
+800 s23-11 2(b)(i) [2] 填表 给观鸟库中两个外键及其所在表
+1 mark for each field name and table Foreign key Database table BirdID BIRD_SEEN PersonID BIRD_SEEN
+801 s23-12 2(b) [3] 解释 为什么要维持 referential integrity
+1 mark each to max 3  Referential Integrity makes sure data is consistent  Referential Integrity makes sure all data is up-to-date  Referential integrity ensures that every foreign key has a corresponding primary key  Referential Integrity prevents records from being added / deleted / modified incorrectly  Referential Integrity makes sure that if data is changed in one place the change is reflected in all related records  Referential Integrity makes sure any queries return accurate and complete results
+802 s23-13 4(a) [4] 比较 租车关系库怎样解决文件系统的两个局限
+1 mark for each bullet point. Mark in pairs. Max 2 for each description.  Reduces data redundancy  ... because linked tables mean that each data item is stored only once  Reduces program-data dependency  ... because the data is separate from the software so changes to the data do not require programs to be re-written  Reduces data inconsistency // improves data integrity  ... because by only storing data once it only needs to be updated once // changes in one table will automatically update in another // linked data cannot be entered differently in two tables  Complex queries are easier to run  Can provide different views  ….so users can only see specific aspects of the database
+803 s23-13 4(b) [4] 填表 补出实体、元组、辅助键、外键的名称或含义
+1 mark each Term Description Entity An object that data is stored about. Tuple A row of data in a table about one instance of an object. Secondary key An additional/alternative key used as well as the primary key to locate specific data // a candidate key that has not been chosen as a primary key. Foreign key A field in one table that is linked to a primary key in another table.
+804 w23-11 3(a) [3] 画图 补顾客、订单、供应商、商品和订单明细的 E-R 图
+1 mark for each correct relationship or relationships • 1:M between CUSTOMER and SHOP_ORDER • 1:M between SUPPLIER and ITEM • 1:M between SHOP_ORDER and ORDER_ITEM and M:1 between ORDER_ITEM and ITEM SHOP_ORDER CUSTOMER ORDER_ITEM SUPPLIER ITEM
+805 w23-11 3(b) [3] 优缺点 列三点关系数据库相对文件存储的优势
+1 mark for each bullet point (max 3) • Reduced data redundancy • Improved data integrity / consistency / referential integrity • Allows for views / improved privacy • Allows for program-data independence • Complex queries can be executed
+806 w23-12 2(a) [3] 定义 说明 entity、primary key 和 referential integrity
+1 mark for each term (max 3) Entity: • An object about which data can be stored Primary key: • The unique attribute / combination of attributes used to identify the record / tuple Referential integrity: • Makes sure that if data is changed in one place the change is reflected in all related records - cascading update/delete • Makes sure that data that does not exist cannot be referenced • Ensures that every foreign key has a corresponding primary key // A logical dependency of a foreign key on a primary key • Ensures that the data in the database is consistent / up to date • Prevents records from being added/deleted/modified incorrectly • Makes sure any queries return accurate and complete results
+807 w23-13 3(b)(i) [1] 画图 补全课程、教师、开课安排三表的 E-R 图
+1 mark for both 1:M relationships as follows:
+808 s24-12 4(a) [1] 判断 判断 EXAM 与 EXAM_QUESTION 关系
+1 mark for: 1-to-many
+809 s24-13 4(a) [1] 判断 按 PERFORMANCE 到 SHOW 的顺序确定关系
+1 mark for: many to 1 // there are many performances of each show
+810 w24-11 2(a) [3] 解释 维修店文件式存储有什么局限，关系数据库如何解决
+1 mark for limitation and 2 marks for corresponding explanation e.g. Data redundancy // data duplication • Separate linked tables are used • Data items are stored once so reduces data duplication / data redundancy Data inconsistency / Poor data integrity • Data changed once in one place will automatically update elsewhere • Linked data cannot be entered differently in two tables • Referential integrity can be enforced The data structure used depends on the application • Changes to the data structure are managed by the DBMS • … and queries are not dependent on the structure of the data • … and changes to the data do not require programs to be re-written
+811 w24-11 2(b)(i) [3] 画图 补全 FIXIT 的维修、零件、顾客和关联表的 E-R 图
+1 mark for each correct relation
+812 w24-11 2(c) [3] 定义 定义 referential integrity、candidate key 与 tuple
+1 mark for each correct definition Database Term Definition All duplicate entries of data between tables are Referential Integrity consistent // all foreign keys are matched to an appropriate primary key A field that could be a primary key but is not // an Candidate Key attribute or smallest set of attributes in a table where no tuple has the same value A row / record in a table // one instance of an entity in Tuple a table Answer
+813 w24-12 6(a) [3] 优缺点 与文件存储相比，关系库有哪些好处
+1 mark each to max 3 e.g. • There is reduced data redundancy // less repeated data • … because each item of data is only stored once • Data consistency is maintained // Data integrity is improved • … changes in one table will automatically update in another • ... linked data cannot be entered differently in two tables • Program-data independence is ensured • … changes to the data do not require programs to be re-written // queries are not dependent on the structure of the data • Complex queries are easier to run • Different views can be provided • …. so users can only see specific aspects of the database • Multiple concurrent access is possible • ... through record locking
+814 w24-12 6(b)(i) [6] 设计 说明维修库五表的关系以及主外键如何实现
+1 mark each to max 6 • CUSTOMER to JOB is 1 to many • … implemented by Primary Key in CUSTOMER is Foreign Key in JOB • EMPLOYEE to LOGIN_DATA is 1 to 1 • … implemented by Primary Key in EMPLOYEE is Foreign Key in LOGIN_DATA • JOB to JOB_EMPLOYEE is 1 to many • … implemented by Primary Key in JOB is Foreign Key in JOB_EMPLOYEE • EMPLOYEE to JOB_EMPLOYEE is 1 to many • … implemented by Primary Key in EMPLOYEE is Foreign Key in JOB_EMPLOYEE
+815 w24-13 4(a) [2] 填表 找 SALE 的两个外键与各自引用表
+1 mark each: • Foreign key: BatchID, table BATCH • Foreign key: CustomerID, table CUSTOMER
+816 w24-13 4(d) [2] 定义 定义 entity 和 attribute
+1 mark for each definition Entity: • A real-life object that is represented as a table Attribute: • An item of data about an entity
+817 s25-11 5(a) [3] 画图 根据 FURNITURE 的顾客、支付卡、订单、订单项四张表补全 E-R 图
+1 mark for each relationship. Max 2 if any extra
+818 s25-11 5(b) [1] 应用 找出 CUSTOMER_CARD_DATA 表中一个可作 candidate key 的属性
+1 mark for: CardNumber
+819 s25-11 5(c) [2] 填表 在家具数据库中找两张含外键的表，各列一个外键
+1 mark per row to max 2 Table Foreign key ORDER_ITEM OrderID ORDER CustomerID CUSTOMER_CARD_DATA CustomerID
+820 s25-12 5(a) [2] 解释 网游中每名玩家可建多个角色并为其购买多件物品，解释 CHARACTER_ITEM 表的用途
+1 mark each to max 2 • To remove the many-to-many relationship • between CHARACTER and ITEM tables • To allow each character to have many items // to allow each item to be purchased for many characters • by creating a linking table • between the characters and the items purchased for each one
+821 s25-12 5(b) [2] 应用 划出 USER、CHARACTER、ITEM、CHARACTER_ITEM 四表的主键属性
+1 mark for the three single Primary Keys 1 mark for the composite key USER(Username, Password, DateOfBirth) CHARACTER(CharacterName, CharacterID, Username, Level, Money) ITEM(ItemName, MinimumLevel, Cost) CHARACTER_ITEM(CharacterID, ItemName)
+822 s25-13 6(a) [4] 画图 给销售笔的店铺补五表 E-R 图
+1 mark for each correct relationship ORDER CUSTOMER ORDER_PRODUCT SUPPLIER PRODUCT
+823 w25-11 2(a) [2] 画图 完成学生、实习安排、公司三表 E-R 图
+1 mark for each correct relationship, max 2 marks
+824 w25-11 2(d) [3] 应用 定义参照完整性并用实习库举例
+1 mark per bullet point, max 3 marks Generic mark points (max 2) • Referential integrity ensures that related data is consistent • Referential integrity ensures that every foreign key has a corresponding primary key • Referential integrity provides for cascading update / delete • Referential integrity ensures that if a primary key is deleted or modified all linked records in foreign table will be deleted or modified // Referential integrity stops "orphaned records"—records in a table that point to an entry in another table that no longer exists Specific mark points (max 2) for good examples e.g. • CompanyID is a foreign key in PLACEMENT table and is dependent on the primary key CompanyID in COMPANY table • If a record is deleted from the STUDENT table, then all records with the same StudentID will be deleted from the PLACEMENT table • If a CompanyID is modified in the company table, all records with that CompanyID in the placement table will also be modified
+825 w25-12 4(a) [2] 描述 结合主外键说明船只与集装箱的关系
+1 mark per bullet point, max 2 marks • The relationship between SHIP and CONTAINER is one-to-many (1:M) • The primary key ShipID in the SHIP table is linked to the foreign key ShipID in the CONTAINER table
+826 w25-13 5(a) [3] 画图 补全客户、产品、投诉和职员的 E-R 图
+1 mark for each correct relationship, max 3 marks
+827 s26-11 4(a) [4] 描述 结合键说明顾客与借用，以及玩具实例与玩具类型的关系
+1 mark for each correct point • CUSTOMER BORROW is a one-to-many relationship // 1:M • TOY_INSTANCE to TOY is a many-to-one relationship // M:1 • Identifying the correct Primary Key and matching Foreign Key in both relationships • Stating how the keys form the relationship
+828 s26-12 3(a) [2] 描述 说明游戏中玩家、角色和群组的实体关系
+1 mark for each correct relationship • The relationship between PLAYER and CHARACTER is one to many /1:M // one player can have many characters, but each character can only be created by one player • The relationship between GROUP and CHARACTER is many to many / M:M // one group can have many characters, and one character can be in many groups GUIDE The second option in each case needs both ‘halves’ Accept a m:m relationship between PLAYER and GROUP Accept user for player Mark the writing first, but accept accurate E-R diagram(s), if needed for clarification
+829 s26-13 4(b) [2] 解释 说明图书馆数据库为何要强制参照完整性
+1 mark each to max 2 • Ensure consistency of data // up-to-date // not redundant data • Ensure relationships between data remain valid and prevent orphaned records • If a change is made in one place it is made everywhere else // cascading updates/deletes • Every foreign key has a corresponding primary key
++840 s24-12 4(d) [5] 设计 在考试库加入学生、报考情况和逐题成绩，解释表之间怎样连接
+1 mark each to max 5:  STUDENT table identified with suitable Primary Key  A linking table between STUDENT and EXAM with suitable Primary Key and appropriate name  … that includes the Primary Key of the STUDENT table as a Foreign Key to join with STUDENT  ... and includes the Primary Key of the EXAM table as a Foreign Key to join with EXAM  A linking table between STUDENT and EXAM_QUESTION with suitable Primary Key and appropriate name  … that includes the Primary Key of Table 2 as a Foreign Key to join with Table 2  … that stores the ExamQuestionID and the mark for that question
++841 s24-13 4(d) [5] 设计 剧院一单可订多座，增设顾客和预订相关表并说明如何关联
+1 mark each to max 5: e.g.  CUSTOMER table identified with suitable Primary Key and appropriate name  … and other suitable fields including name and email  BOOKING TABLE identified with suitable Primary Key and appropriate name  … that stores the Primary Key of the CUSTOMER table as a Foreign Key to join with CUSTOMER table  … and stores the Primary Key of the PERFORMANCE table as a Foreign Key to join with PERFORMANCE table  A linking table between Table 2 and SEAT with suitable Primary Key and appropriate name  … that includes the Primary Key of Table 2 as a Foreign Key to join with Table 2  … that stores the SeatID. Answer
++859 w24-13 4(e) [3] 解释 说明 DBMS 如何支持数据完整性
+1 mark for each bullet point each (max 3) • Referential integrity is enforced • … such as cascade update/delete // if the data is changed in one place it is updated in every other place • ... and ensures each foreign key has a corresponding primary key Answer
++874 s22-11 4(c)(i) [5] SQL 依据样例数据和 MARKS 结构编写 SQL 创建 STUDENT_TEST 成绩表
+1 mark per bullet point  Create table, table name, opening and closing brackets  StudentID and Mark as integer  TestID as Varchar  Primary key correctly set up  Foreign keys correctly set up e.g. CREATE TABLE STUDENT_TEST ( StudentId INTEGER, TestID VARCHAR, Mark INTEGER, PRIMARY KEY(StudentID,TestID), FOREIGN KEY(TestID) REFERENCES TEST(TestID), FOREIGN KEY(StudentID) REFERENCES STUDENT(StudentID) );

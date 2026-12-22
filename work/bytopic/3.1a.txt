@@ -1,0 +1,24 @@
+300 s21-11 5(a) [2] 定义 用洗衣机举例描述 embedded system 的含义
+1 mark per bullet point to max 2 • Definition: Microprocessor/microcontroller within a larger system // microprocessor/microcontroller that performs one specific task • Example: e.g. Embedded system in washing machine only controls the programs for the washing cycle // it is part of the washing machine but does not perform any other function within it
+301 s22-12 2(a) [2] 解释 汽车靠近车道线会自动纠偏，解释其车道检测系统为何属于嵌入式系统
+1 mark per point to max 2  The lane detection system is built into / integrated into the car  The lane detection system only performs one task  The lane detection system is not easily changed/updated by the car owner
+302 s22-12 2(b) [2] 应用 汽车记录点火到熄火的本次里程和出厂以来总里程，分别指出主存、辅存所存的数据
+1 mark for primary  e.g. Miles travelled in the current journey, before the engine is turned off 1 mark for secondary  e.g. Total miles travelled since the car was built // miles for most recent journey after engine switched off
+303 w22-11 9(a) [2] 解释 解释现代电视机为何属于嵌入式系统
+1 mark for each bullet point (max 2): • the embedded system is built into / integrated into the TV • combination of hardware and software designed for a specific function • The system is not easily changed/updated by the TV owner
+304 w22-13 10(b)(ii) [3] 描述 以汽车防盗报警器为背景描述嵌入式系统特征
+1 mark for each bullet point (max 3): • the embedded system is built into / integrated (into the car alarm) • combination of hardware and software designed for a specific function • must have a processor, memory and input / output • The system is not easily changed/updated by the car owner
+305 w23-11 9(b) [3] 应用 自选一个嵌入式系统并结合它解释原因
+One mark for each reason to max 3 to match the example given • Dedicated to one task applied to example • Does not require much processing power applied to example • Built into a larger system applied to example • Contains firmware that cannot be easily updated applied to example • The system does not have its own operating system • An embedded system must contain a processor, memory and an I/O capability // Dedicated hardware
+306 w23-12 1(c)(i) [2] 描述 给出工厂嵌入式系统的两项特点
+1 mark for each feature (max 2) • Dedicated to a single task // limited number of functions • Built into a larger system // integrated into a larger system • An embedded system must contain a processor, memory and an I/O capability // Dedicated hardware
+307 w23-12 1(c)(ii) [1] 优缺点 举出嵌入式系统的一项缺点
+1 mark for each bullet point (max 1) • Difficult to change / update the firmware by the user // Difficult to upgrade devices to take advantage of new technology • Cannot be easily adapted for another task • Troubleshooting faults/upgrading is a specialist task • Devices are often thrown away rather than repaired as difficult to upgrade or repair Answer
+308 s24-11 2(a) [2] 应用 指出可视门铃符合嵌入式系统的两个特点
+1 mark each to max 2:  The doorbell only performs the specific tasks of motion detection/video recording/doorbell ringing  The motion sensor and digital camera are built into the doorbell  The CPU/memory/storage/software are all dedicated to this task only  Only a dedicated microprocessor is required due to the limited processing requirements
+309 w24-12 2(a) [3] 优缺点 描述嵌入式系统的缺点
+1 mark for each bullet point (max 3) e.g. • It is difficult to change / update the firmware by the user • Errors cannot be fixed easily // Troubleshooting / fault-finding / repairing is a specialist task / expensive • Functionality cannot be changed/extended easily // Cannot be easily adapted for another task • Faulty / outdated devices are often thrown away rather than repaired • … leading to e-waste
+310 s26-12 6(a) [3] 解释 解释手臂上的健康监测器为何是嵌入式系统
+1 mark for each correct point to max 3 • It only has one function, to monitor health • All the hardware such as sensors and a microprocessor is dedicated to the task of monitoring health • The firmware cannot be easily amended or updated because its function is preset
++321 s23-11 4(b) [4] 应用 为何用磁性硬盘存监控录像，给两组理由
+1 mark for reason, 1mark for application/justification  The computer will have a large number of read/write operations because it is working all the time  .. magnetic storage has more longevity  Magnetic storage costs less per storage unit  … videos are large files and therefore very large storage capacity is required

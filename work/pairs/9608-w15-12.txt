@@ -1,0 +1,355 @@
+Q2
+1 (a) Examples of primary and secondary storage devices include:
+• hard disk
+• DVD-RW
+• flash memory
+For each device, describe the type of media used.
+Hard disk ___
+DVD-RW ___
+Flash memory ___
+___ [3]
+(b) Describe the internal operation of the following devices:
+DVD-RW ___
+DVD-RAM ___
+___ [4]
+Q3
+2 (a) Describe how a laser mouse operates.
+___ [3]
+(b) The following table shows a list of five statements which describe the stages when a page is
+printed using an inkjet printer.
+Put each statement in the correct sequence by writing the numbers 1 to 5 in the right-hand
+column.
+Sequence
+Statement
+number
+Paper feed stepper motor activated; sheet of paper fed from
+paper tray
+Printer driver translates data into a suitable format for the
+printer
+The print head moves across the page; ink is sprayed each
+time the print head pauses for a fraction of a second
+Paper feed stepper motor advances paper a fraction of a
+cm after each complete head pass
+Printer receives data from the computer and stores the data
+in the printer’s buffer
+[5]
+Q4
+3 A touch screen has three squares where a selection can be made:
+S T U
+(a) The x-coordinate of the centre of the three squares is held in three memory locations:
+Address Memory contents
+S 40 0000 1011 0100
+T 41 0010 0101 0100
+U 42 0100 0110 1100
+(i) Give the hexadecimal value of the memory contents for U.
+___ [1]
+(ii) Convert the denary number 40 into binary.
+___ [1]
+(b) Bitmap graphics are used to represent squares S, T and U.
+These can be saved in a number of different image resolutions.
+(i) Give the number of bits required to store each pixel for a black and white bitmap.
+___ [1]
+(ii) Identify how many bits are required to store each pixel for a 256-colour bitmap.
+Explain your answer.
+___ [2]
+Q5
+4 (a) Sound can be represented digitally in a computer.
+Explain the terms sampling resolution and sampling rate.
+Sampling resolution ___
+Sampling rate ___
+___ [4]
+(b) The following information refers to a music track being recorded on a CD:
+• music is sampled 44 100 times per second
+• each sample is 16 bits
+• each track requires sampling for left and right speakers
+(i) Calculate the number of bytes required to store one second of sampled music.
+Show your working.
+___ [2]
+(ii) A particular track is four minutes long.
+Describe how you would calculate the number of megabytes required to store this track.
+___ [2]
+Q6
+(c) When storing music tracks in a computer, the MP3 format is often used. This reduces file size
+by about 90%.
+Explain how the music quality is apparently retained.
+___ [3]
+5 Bobby is a senior programmer at a software house which produces intruder detection software.
+He also runs his own software company which develops and sells various computer applications.
+The following table shows seven activities which Bobby carries out.
+Put a tick (✓) in the appropriate column to identify if the activity is ethical or unethical.
+Activity Ethical Unethical
+Gives away passwords used in the intruder detection
+software
+Uses source code developed at the software house for
+the software he develops for his own company
+Insists that staff work to deadlines
+Turns down training opportunities offered by his
+employer
+Writes and sells software that reads confidential data
+from client computers
+Fakes test results of safety-critical software
+Has the software applications developed overseas for
+sale in his own country
+[7]
+Q7
+6 (a) Describe the stored program concept for the basic Von Neumann model for a computer
+system.
+___ [3]
+(b) (i) Name the three types of bus used by a processor.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) State the function of the system clock in a processor.
+___ [1]
+Q8
+7 An amusement park has a website. This includes a page where potential visitors can enquire
+about the price for an individual or group visit.
+The user can enter the number of people in their group.
+The admission price will be calculated and displayed.
+1 <html>
+2 <head>
+3 <title>Amusement park visit ticket cost</title>
+4 </head>
+5 <body>
+6 Calculate my ticket price
+7 <Script Language = "JavaScript">
+8 var groupSize = prompt("Enter number of visitors in
+your group)", "");
+9 var groupPrice = groupSize * 20;
+10 if (groupSize > 4)
+11 {
+12 groupPrice = groupPrice * 0.8;
+13 }
+14 alert("Price for the group is " + groupPrice);
+15 alert("Thank you for your enquiry");
+16 </Script>
+17 </body>
+18 </html>
+Q9
+(a) Give the range of line numbers in the web page script that are JavaScript code.
+___ [1]
+(b) (i) Give the identifiers of two variables which have been used by the programmer.
+1 ___
+2 ___
+[2]
+(ii) Give the range of line numbers where selection is performed.
+___ [1]
+(c) Explain the use of the following in JavaScript.
+(i) the prompt function
+___ [2]
+(ii) the var keyword
+___ [2]
+Q10
+8 Verification and validation can be applied during data entry.
+Describe what is meant by these terms. For each method, explain why it is needed.
+Verification ___
+Validation ___
+___ [4]
+Q11
+9 (a) An IP address has the following value:
+11.64.255.90
+(i) Write the above IP address in hexadecimal.
+___ [4]
+(ii) Explain the format of an IP address.
+___ [2]
+(b) Study the following sentence:
+“When a user enters a URL into their web browser, the DNS service locates the required
+resource.”
+Explain how a URL and DNS are used to locate a resource.
+___ [4]
+Q12
+10 Before it is used, a hard disk is formatted using disk formatter software.
+(a) Explain why formatting is needed.
+___ [2]
+(b) Eventually, the performance of the hard disk deteriorates.
+Name three other utility programs that might be required. State why each is needed.
+1 ___
+2 ___
+3 ___
+[6]
+M2
+1 (a) Hard disk – magnetic (storage media)
+DVD-RW – optical (storage media)
+Flash memory – solid state (memory device) [3]
+(b) DVD-RW
+– uses a single spiral track
+– only allows write OR read operation to occur as separate operations
+– requires special packet reading/writing software
+– in order to write new data to the disc the existing data must be completely erased
+– performance degrades/becomes unreliable after 1000 record/erase cycles
+– single sided, 4.7 Gb capacity
+– disc rotates at different speeds/constant linear velocity
+DVD-RAM
+– uses several concentric tracks
+– allows simultaneous read/write operations
+– requires no special read/write software
+– makes use of sectors to store data
+– repeatedly read, write and erase/100 000 record/erase cycles possible
+– single or double sided, 4.7 Gb capacity per side
+– disc rotates at a constant speed/constant angular velocity [4]
+2 (a) – laser/light shines onto a surface
+– through a (polished) ring at the base
+– the light is reflected from the surface through the ring
+– sensor detects reflected light
+– capturing details/photograph of surface (under the ring)
+– at about 1500 times per second
+– as the mouse moves the sensor detects changes in the surface detail/photograph
+– which are translated into movement (change of x and y co-ordinates)
+– the computer/software updates the position of the cursor on the screen [3]
+M3
+(b)
+Statement Sequence
+number
+Paper feed stepper motor activated; sheet of paper fed from
+3
+paper tray
+Printer driver translates data into a suitable format for the printer 1
+The print head moves across page; ink is sprayed each time the
+4
+print head pauses for a fraction of a second
+Paper feed stepper motor advances paper a fraction of a cm after
+5
+each complete head pass
+Printer receives data from the computer and stores the data in
+2
+the printer's buffer
+[5]
+3 (a) (i) 4 6 C [1]
+(ii) 1 0 1 0 0 0 [1]
+(b) (i) 1 bit [1]
+(ii) – 8 bits are needed
+– Each colour is represented by one of 256 values
+– values 0 to 255/0000 0000 to 1111 1111
+– 256 = 28 [2]
+M4
+4 (a) Sampling resolution (two marks)
+– representation used to write samples in digital sound recording
+– resolution is the number of distinct values available to encode/represent each sample
+– specified by the number of bits used to store/record each sample
+– sometimes referred to as bit depth
+– the higher the sampling resolution the smaller the quantization error
+– a higher sampling resolution results in less distortion of the sound
+– usually 8 bit, 16 bit, 24 bit or 32 bit
+Sampling rate (two marks)
+– number of times that the amplitude of (analogue) sound wave is taken/measured
+– per unit time/per second
+– higher sampling rate results in more accurate digital representation [4]
+(b) (i) one mark for correct calculation, one mark for the answer
+44100 × 16 × 2
+(1 mark)
+8
+176 400 bytes (1 mark)
+[2]
+(ii) Allow follow through from part (i) on 176 400
+4 × 60 × 176400
+1024 × 1024 one mark for numerator [2]
+one mark for denominator
+(c) any three from:
+– mp3 is a lossy compressed format
+– uses psycho-acoustic modelling
+– and perceptual music/noise shaping
+– certain parts of the music can be eliminated without significantly degrading the listener’s
+experience
+– removes sound that the human ear can’t hear
+– only keeps sounds human ear can hear better than others
+– discards softer sound if two sounds played together [3]
+M5
+5 One mark for each correctly placed tick.
+Activity Ethical Unethical
+Gives away passwords used in the intruder detection
+software
+Uses source code developed at the software house
+for the software he develops for his own company
+Insists that staff work to deadlines
+Turns down training opportunities offered by his
+employer
+Writes and sells software that reads confidential data
+from client computers
+Fakes test results of safety-critical software
+Has the software applications developed overseas for
+sale in his own country
+[7]
+M6
+6 (a) Any three from:
+– program must be resident in (main) memory to be executed
+– program consists of a sequence of instructions
+– which occupy a (contiguous) block of main memory
+– instructions and data are indistinguishable
+– each instruction is fetched, (decoded) and then executed
+– instruction fetch and data operation cannot occur at the same time [3]
+(b) (i) one mark each:
+– control bus
+– data bus
+– address bus [3]
+(ii) generates the timing signals/generates the signals to synchronise events in the
+processor / fetch–(decode)–execute cycle [1]
+7 (a) lines 8–15 [1]
+(b) (i) one mark each:
+– groupSize
+– groupPrice [2]
+(ii) lines 10–13 [1]
+(c) (i) – outputs a prompt for user input/prompts the user for input
+– returns an input value [2]
+(ii) – declares
+– a (local) variable [2]
+M7
+8 Verification (one mark for description, one mark for explanation of need)
+– needed to ensure that the data entered exactly matches the original source/data is consistent
+– comparison of two versions of the data
+– examples include double entry, visual checking, proof reading etc...
+– does not check data is sensible/acceptable
+Validation (one mark for description, one mark for explanation of need)
+– needed to check that the data entered is sensible/reasonable/acceptable/matches required
+criteria
+– automatic check by computer
+– examples include range, type, length, etc.
+– does not check data is correct [4]
+9 (a) (i) 0B . 4 0 . F F . 5 A
+1 mark per byte, deduct one mark if no dots or if alternative separator used [4]
+(ii) Any two from:
+– composed of four (denary or Hexadecimal) integers
+– each in the range 0–255/00–FF
+– each stored in 1 byte/8 bits/stored in 32 bits
+– (in IPv4) separated into network ID and host ID [2]
+(b) Maximum 3 marks for URL and maximum 3 marks for DNS
+– URL = uniform resource locator
+– reference address to a resource/website on the Internet
+– includes protocol used /includes domain name
+– browser software sends URL to DNS
+– DNS = Domain name system // Domain name service // Domain name server
+– the true domain name (e.g. cie_exams.co.uk) is resolved/turned into an IP address by
+DNS
+– DNS server stores a database/list of URLs with matching IP address
+– a DNS server may need to pass a request onto another DNS server, (if URL not in its
+database)
+– DNS server adds returned IP address and URL to its cache/database
+– DNS server may return an error message if requested domain name is invalid or does
+not exist
+– the DNS service has a hierarchy/or by example
+– DNS server returns IP address to browser [4]
+M8
+10 (a) Any two from:
+– To configure the disc for use / initialise tracks and sectors
+– To initialise a file system (e.g. FAT, NTFS) / create a file directory
+– To install a boot sector (if creating a bootable disk)
+– To check all sectors and mark bad sectors [2]
+(b) One mark each named program + one mark for need
+Defragmenter
+– To rearrange blocks that are used for each file to make blocks contiguous (so that file
+reading is faster)
+– To reduce head movements
+(Disk) contents analysis/(disk) repair software/Disc checker
+– To identify bad sectors so that they can be marked as unusable
+– Verifies file system integrity and fixes logical file system errors
+(Disc) compression/file compression
+– To compress/decompress the contents of the disc, thus increasing capacity
+Backup software
+– To store disk contents (somewhere else) in case of disk failure
+Anti-malware program
+– To scan for/remove/quarantine viruses and/or other malware
+(Disc) cleaner
+– Finds redundant/unnecessary files, gives the user the option of deleting them if disc
+getting full
+Disc space analysis
+– Visually demonstrates the disc usage by showing sizes of files/folders [6]

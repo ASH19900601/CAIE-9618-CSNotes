@@ -1,0 +1,58 @@
+172 s21-11 1(b) [3] 描述 指出一种适合扫描图像的无损压缩方法并说明如何减小文件
+1 mark for naming method, 1 mark per description to max 2 • Run-length encoding • Replace sequences of the same colour pixel • … with colour code and number of identical pixels
+173 w21-11 7(b)(i) [2] 解释 Bobby 要将录音发往学校邮箱，解释先压缩文件的理由
+1 mark per bullet point • Reduces the file size • Faster to transmit/download • Original file is too large for email storage/attachment
+174 w21-11 7(b)(ii) [2] 描述 描述怎样对 Bobby 的录音进行 lossless compression
+1 mark per bullet point to max 2 e.g. • Reduce amplitude to only the range used • … limited amplitudes mean fewer bits per sample • Run-length-encoding • … Where consecutive sounds are the same record the binary value of the sound and number of times it repeats • Record the changes instead of the actual sounds
+175 w21-12 5(b)(ii) [4] 描述 Riya 要电邮位图照片，描述两种 lossy compression 方法
+1 mark for each bullet point to max 2 for each method • Reduce bit depth • ... reduces the number of bits per colour / pixel which means each pixel has fewer bits • Reduce colour palette // reduce number of colours • ... fewer colours mean fewer bits needed to store each colour • Reduce image resolution • ... fewer pixels per unit measurement means less binary to store Answer
+176 s22-12 1(d) [2] 解释 解释如何无损压缩位图中第一行连续 10 个蓝色 B 像素
+1 mark per point  Use run-length encoding // RLE  Record the colour Blue, and the number of times it occurs 10
+177 s22-13 1(a)(iii) [2] 描述 描述如何用无损压缩减小文本文件大小
+1 mark per point to max 2  Can use run-length encoding  Identifies groups of repeated characters ...  ... replaces them with a one copy of the character and the number of times it occurs
+178 s22-13 1(a)(iv) [2] 解释 解释为何文本文件不应使用有损压缩
+1 mark per point to max 2  None of the original data can be lost / deleted  The (text) file would be corrupted // the (text) file cannot be opened
+179 w22-11 7(c) [3] 描述 描述操作系统实用程序适合采用的一种文本文件压缩方法
+1 mark for each bullet point (max 3): • lossless compression • Run Length Encoding • repeated sequences of characters are replaced by • ... a single copy of the character • ... and a counter of the number of characters
+180 w22-12 8(c)(i) [2] 填表 补全 8 位位图十六进制像素的 RLE 表，解码 2AB 2FF 11D 167 并编码 32 32 80 81 81
+1 mark for each correct underlined part: Uncompressed sound RLE compressed sound EA F1 F1 F2 F2 F2 EA 1EA 2F1 3F2 1EA AB AB FF FF 1D 67 2AB 2FF 11D 167 32 32 80 81 81 232 180 281
+181 w22-12 8(c)(ii) [2] 解释 解释文本文件为何更适合无损压缩而非有损压缩
+1 mark for each bullet point: • all the data is required // no data can be lost • ... otherwise text file will be corrupted / not make sense Answer
+182 s23-11 1(c)(i) [3] 优缺点 上传前压缩度假照片，对下载者有何好处
+1 mark each Examples:  The customers will be able to download the photographs in less time  …and they will take less of the customer's bandwidth  The photographs will take up less space on the customer's storage medium  …therefore the customers can store more images  …and will have more space for other files
+183 s23-11 1(c)(ii) [3] 解释 用位图例子说明为何 RLE 未必缩小文件
+1 mark each to max 2 for explanation; 1 mark for an image related example  RLE stores a colour and the number of times it occurs consecutively  An image may not have many sequences of the same colour  It would need to store each colour and then the count/number 1 which adds data Example:  Red-Green-Blue would become Red 1 Green 1 Blue 1
+184 w23-11 1(c) [2] 解释 用邮件发送位图前为何压缩
+1 mark for each bullet point (max 2) • Reduced bandwidth usage when transmitting the message • Reduced transmission time from email client to email server • Reduced storage space on the email • Email accounts often have a maximum size for an attachment
+185 w23-12 6(a) [3] 应用 音乐会实时视频流应选有损还是无损，给出理由
+1 mark for each bullet point (max 3) Lossy compression (ticked) • Loss of quality will not be noticed • Needs to be viewed in real time so less bandwidth needed if file size smaller • Smaller file sizes will reduce buffering so the video will play more smoothly • Viewers may watch on different devices, so may not need high quality resolution Lossless compression (ticked) • Original recording may not have been made in high resolution • Could be streaming to high bandwidth devices • The reduction in the file size is sufficient for the receiving device • Viewers do not want any loss of quality
+186 w23-13 5(b)(i) [2] 解释 通过网站分发程序源码和库文件，为何先压缩
+1 mark for each bullet point (max 2). • To reduce the time it takes to download the program files from the web server // to upload them to the server in the first place • To reduce the amount of storage space used on the web server // user’s device
+187 s24-12 2(d)(iii) [2] 应用 给出传往头显的视频无需压缩的两个理由
+1 mark each to max 2:  Dedicated connection to the headset // not sharing bandwidth  Already fast connection that can transmit the data without slowing  Video may already be a small file size and does not need further reduction  Video is not saved so storage is not an issue in the headset Answer
+188 s24-13 2(b)(i) [3] 优缺点 相对无损压缩，上传照片前用有损压缩的三个好处
+1 mark each to max 3:  The file takes less storage space on the web server than if lossless compression was used  The file is faster to upload/download to/from the server than if lossless compression was used  The file uses less bandwidth to transmit than if lossless compression was used  The file consumes less data allowance than if lossless compression was used
+189 s24-13 2(b)(ii) [2] 解释 用 RLE 压缩这张照片
+1 mark each:  Identifies consecutive repeating pixels of the same colour  Stores the colour /pattern and the number of times it repeats
+190 w24-11 4(b)(i) [3] 优缺点 压缩源码邮件附件对教师有什么好处
+1 mark for each bullet point (max 3) e.g. • Less of the teacher’s storage space is used • ... so more student work can be stored • Transmission time is reduced • … so the teacher does not have to wait as long for it to arrive • Bandwidth usage is reduced • … so other transmissions are not adversely affected • Less data allowance is used on the teacher’s email system
+191 w24-11 4(b)(ii) [3] 描述 描述一种无损压缩文本的方法
+1 mark for each bullet point (max 3) • Run-Length Encoding // RLE • Repeated sequences of the same characters are replaced by • ... a single copy of the character • ... and a count of the number of characters
+192 w24-12 7(a)(iii) [1] 描述 给出一种图像无损压缩法
+1 mark for correct method For example: • Run-Length Encoding
+193 w24-13 6(b)(iii) [2] 解释 为什么位图常适用有损压缩
+1 mark for each bullet point (max 2) e.g. • The change may not be noticeable // Data removed is usually not noticed by the human eye • … for example, changes in shade/detail • It produces a larger decrease in file size compared to lossless // Lossy decreases file size considerably
+194 w24-13 6(c)(ii) [2] 描述 描述一种对声音有损压缩的方法
+1 mark for each correct point and 1 mark for matching expansion e.g. • Decrease sample rate • … fewer samples/readings/measurements stored per second // fewer bits per second stored • Decrease sample resolution • … fewer bits per sample/reading/measurement // each sample has fewer bits • Sound outside of set/human hearing range is removed • … fewer measurements are stored / decreases the number of possible binary values so fewer bits are stored Answer
+195 s25-11 2(b)(i) [4] 解释 说明为什么实时视频会议在传输前要压缩视频
+1 mark each to max 4 e.g. • Video is data-intensive • The file size needs reducing in order to • reduce the amount of bandwidth used • and reduce buffering • This means people are not behind in the conversation • and people with lower bandwidth can still take part
+196 s25-11 2(b)(ii) [3] 应用 在 lossy 与 lossless 中为实时视频会议选择更合适的压缩方法并论证
+No mark for choice but lossy is most appropriate 1 mark each to max 3 e.g. • Reduces file size more than lossless • so significantly less bandwidth / data is needed • so buffering is reduced even more than with lossless • Data can be removed which cannot be seen • reducing quality without impacting experience • for example, because resolution of video can be reduced // sample rate of audio can be reduced
+197 w25-11 7(d)(iii) [2] 描述 怎样用 RLE 压缩位图
+1 mark per bullet point, max 2 marks • Sequences of consecutive identical colours / pixels • ... are stored as the colour value and the number of times it occurs consecutively
+198 w25-12 6(a) [1] 判断 降低采样率压缩声音属于哪类，说明原因
+1 mark for correct answer Type of compression: lossy Justification: There will be fewer samples per second, so data will be permanently lost // There will be fewer samples per second, so the original sound cannot be re- created
+199 s26-12 1(d)(ii) [3] 应用 结合三色像素图说明一种无损压缩法
+1 mark for each correct point to max 2 • Run Length Encoding (RLE) can be used • A series of consecutive pixels of the same colour // a sequence of the same colour pixel is stored as a single copy of the colour and the number of consecutive occurrences 1 mark for a suitable reference to the given image • RLE: e.g. R2 // W4 // 2R4W // R2W4 Answer GUIDE Take care that the answers are compressing pixels not anything else Do not accept bits or characters or elements etc. for pixels If no reference to the diagram included in the answer, please check the diagram for annotations Guidance
+200 s26-13 3(c)(i) [4] 解释 为动画的图像和声音分别说明不同的无损压缩法
+1 mark each max 2 for image and max 2 for sound Image e.g. • Run-length encoding / RLE • Store each colour and the number of times it appears consecutively Sound e.g. • Reduce amplitude values (dynamic range) to only those sounds used in the actual recording … • … reducing sampling resolution without impacting the sound • Record changes in amplitudes instead of each individual amplitude … • …each change requires less bits than a new amplitude GUIDE Accept RLE for sound but do not allow for both parts

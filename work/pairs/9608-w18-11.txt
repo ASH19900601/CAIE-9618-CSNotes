@@ -1,0 +1,460 @@
+Q2
+1 A student is creating a short video and needs to record music to play in the background.
+(a) The student uses a microphone to capture the music.
+Explain how the microphone captures the music.
+___ [3]
+(b) An analogue-to-digital converter uses sampling to encode the sound.
+Explain how different sampling resolutions affect the sound file and the sound it represents.
+___ [3]
+(c) The student needs to edit the sound file.
+Describe two features of sound editing software that can be used to edit the sound file.
+Feature 1 ___
+Feature 2 ___
+[4]
+Q3
+(d) The video is recorded with a frame rate of 60 frames per second (fps) and uses progressive
+encoding.
+(i) Describe what is meant by a frame rate of 60 fps.
+___ [1]
+(ii) Describe what is meant by progressive encoding in video recording.
+___ [2]
+(e) MP4 multimedia container format is used to save the video.
+State what is meant by multimedia container format.
+___ [1]
+Q4
+2 Computer A needs to access a web page.
+(a) State how Computer A could access the web page without using a Domain Name Service
+(DNS).
+___ [1]
+(b) (i) The following table shows four IPv6 addresses.
+State if each address is valid or invalid.
+IP address Valid or invalid
+21E5:69AA:FFFF:1:E100:B691:1285:F56E
+::255.255.255.255
+59FB::1005:CC57:6571
+56FE::2159:5BBC::6594
+[4]
+(ii) The following table shows four statements about either public or private IP addresses.
+Tick (3) one box in each row to indicate whether each statement refers to a public or a
+private IP address.
+Statement Public Private
+192.168.2.1 is an example of this type of address
+Assigned by the Internet Service Provider (ISP)
+IP address cannot be duplicated in different
+networks
+Network Address Translation (NAT) is necessary
+to access the Internet directly
+[4]
+(c) One type of transmission media is copper cable.
+Give two additional types of transmission media.
+1 ___
+2 ___
+[2]
+Q5
+3 Hugo has produced a program (app) for mobile phones. He needs to decide whether to use an
+Open Source licence or to distribute the app as shareware.
+(a) Describe what is meant by Open Source licence and shareware.
+Open Source ___
+Shareware ___
+[4]
+(b) Tick (3) one box to indicate the licence Hugo should use. Justify your choice.
+Open Source
+Shareware
+Justification ___
+___ [2]
+Q6
+4 The table shows assembly language instructions for a processor which has one general purpose
+register, the Accumulator (ACC) and an index register (IX).
+Instruction
+Explanation
+Op code Operand
+Direct addressing. Load the contents of the location at the given LDD <address> address to ACC.
+Indexed addressing. Form the address from <address> + the
+LDX <address> contents of the Index Register. Copy the contents of this calculated
+address to ACC.
+LDR #n Immediate addressing. Load the number n to IX.
+STO <address> Store contents of ACC at the given address.
+ADD <address> Add the contents of the given address to ACC.
+INC <register> Add 1 to the contents of the register (ACC or IX).
+DEC <register> Subtract 1 from the contents of the register (ACC or IX).
+CMP <address> Compare contents of ACC with contents of <address>.
+Following a compare instruction, jump to <address> if the compare JPE <address> was True.
+Following a compare instruction, jump to <address> if the compare JPN <address> was False.
+JMP <address> Jump to the given address.
+OUT Output to the screen the character whose ASCII value is stored in ACC.
+END Return control to the operating system.
+(a) (i) State what is meant by direct addressing and indirect addressing.
+Direct addressing ___
+Indirect addressing ___
+[2]
+(ii) Explain how the instruction ADD 20 can be interpreted as either direct or indirect
+addressing.
+Direct addressing ___
+Indirect addressing ___
+[2]
+Q7
+(b) The assembly language instructions in the following table use either symbolic addressing or
+absolute addressing.
+Tick (3) one box in each row to indicate whether the instruction uses symbolic or absolute
+addressing.
+Instruction Symbolic Absolute
+ADD 90
+CMP found
+STO 20
+[2]
+(c) The current contents of a general purpose register (X) are:
+X 1 0 1 1 1 0 1 0
+(i) The contents of X represent an unsigned binary integer.
+Convert the value in X into denary.
+___ [1]
+(ii) The contents of X represent an unsigned binary integer.
+Convert the value in X into hexadecimal.
+___ [1]
+(iii) The contents of X represent a two’s complement binary integer.
+Convert the value in X into denary.
+___ [1]
+Q8
+(d) The current contents of the main memory, Index Register (IX) and selected values from the
+ASCII character set are provided with a copy of the instruction set.
+Address Instruction ASCII code table (selected codes only)
+70 LDX 200 ASCII code Character
+71 OUT 127 ?
+72 STO 203 128 !
+73 LDD 204 129 “
+74 INC ACC 130 *
+75 STO 204 131 $
+76 INC IX 132 &
+77 LDX 200 133 %
+78 CMP 203 134 /
+79 JPN 81
+Instruction set 80 OUT
+Instruction 81 LDD 204
+Explanation 82 CMP 205 Op Operand code
+83 JPN 74
+Direct addressing. Load the contents of
+84 END LDD <address> the location at the given address to ACC.
+Indexed addressing. Form the address …
+from <address> + the contents of the LDX <address> 200 130 Index Register. Copy the contents of this
+calculated address to ACC. 201 133 Immediate addressing. Load the number LDR #n 202 130 n to IX.
+203 0 Store contents of ACC at the given STO <address> address. 204 0 Add the contents of the given address to ADD <address> 205 2 ACC.
+Add 1 to the contents of the register (ACC INC <register> or IX). IX 0 Subtract 1 from the contents of the DEC <register> register (ACC or IX).
+Compare contents of ACC with contents of CMP <address> <address>.
+Following a compare instruction, jump to JPE <address> <address> if the compare was True.
+Following a compare instruction, jump to JPN <address> <address> if the compare was False.
+JMP <address> Jump to the given address.
+Output to the screen the character whose OUT ASCII value is stored in ACC.
+END Return control to the operating system.
+Q9
+Complete the trace table for the given assembly language program.
+Memory address Instruction ACC IX OUTPUT address 200 201 202 203 204 205
+70 130 130 133 130 0 0 2 0
+[8]
+Q10
+5 For each of the following scenarios, tick (3) one box for each scenario to indicate whether you
+think the person’s behaviour is ethical or unethical. Justify your choice.
+(a) Kevin is a software engineer who has recently started a job with a new company. He is using
+program code from his previous employer in his new employer’s programs.
+Ethical
+Unethical
+Justification ___
+___ [2]
+(b) Nadya is a software developer. She has accepted a new job. She has never worked with
+the programming languages used by this new company. Nadya is planning to increase her
+knowledge of these programming languages before she starts her new job.
+Ethical
+Unethical
+Justification ___
+___ [2]
+(c) Maria finds that one of her team members has produced some inventive code. She presents
+this to her manager, stating that it was produced by the team. She does not mention the
+individual’s name.
+Ethical
+Unethical
+Justification ___
+___ [2]
+Q11
+6 A web page includes the following PHP and HTML code.
+01 <?php
+02 if(isset($_GET['age'])) {
+03 echo "Result: ", allowed($_GET['age']);
+04 } else {
+05 ?>
+06
+07 <form action="#" method="get">
+08 Enter Age: <input type="text" name="age" /><br/>
+09 <input type="submit" value="Calculate" />
+10 </form>
+11
+12 <?php
+13 }
+14 function allowed($age) {
+15 if($age <= 16) $message = "You need permission";
+16 else if($age > 30) $message = "You are too old";
+17 else $message = "Allowed";
+18 return $message;
+19 }
+20 ?>
+(a) Name two identifiers used in the PHP code.
+1 ___
+2 ___
+[2]
+(b) Write the value assigned to $message if the user types 30 in the text box.
+___ [1]
+(c) Explain the purpose of the code in line 18.
+___ [2]
+Q12
+(d) The PHP code in a web page uses server-side scripting.
+List the sequence of events that take place when a user requests a web page containing PHP
+code.
+___ [4]
+Q13
+Question 7 begins on the next page.
+Q14
+7 A movie theatre has a relational database that stores the movie schedule, and information about
+the movies. The theatre has several screens that play movies at the same time.
+The database has three tables to store information about the movies, the screens and the movie
+schedule.
+MOVIE(MovieID, Title, Length, Rating)
+SCREEN(ScreenNumber, NumberSeats)
+MOVIESCHEDULE(ScheduleID, MovieID, ScreenNumber, Time)
+(a) Complete the entity-relationship (E-R) diagram to show the relationships between these
+tables.
+MOVIE SCREEN
+MOVIESCHEDULE
+[2]
+(b) Explain how primary and foreign keys are used to link the tables in the movie theatre
+database.
+___ [4]
+Q15
+(c) The database needs to store the name of the company that produced each movie, for
+example, Rocking Movies.
+Write an SQL script to add the attribute ProductionCompany to the MOVIE table.
+___ [2]
+(d) Write an SQL script to display the title and rating of all movies scheduled to play on screen
+number 3.
+___ [4]
+M3
+1(a) 1 mark per bullet point to max 3 3
+• The microphone has a diaphragm
+• The incoming sound waves cause vibrations
+• « causing a coil to move past a magnet (dynamic microphone) //
+changing the capacitance (condenser microphone)
+• An electric current is generated / changed
+1(b) 1 mark per bullet point 3
+• The sampling resolution number of bits used to store each sample
+• Increasing the (sampling) resolution means a larger file size //
+Decreasing the (sampling) resolution means a smaller file size
+• Increasing the (sampling) resolution gives a more accurate
+representation of the analogue sound // Decreasing the (sampling)
+resolution gives a less accurate representation of the analogue sound
+• Increasing the (sampling) resolution means a greater range of values
+can be stored // Decreasing the (sampling) resolution gives a smaller
+range of values that can be stored
+• Increasing the (sampling) resolution reduces the quantization errors //
+Decreasing the (sampling) resolution causes greater quantization errors
+1(c) For 2 features 4
+1 mark for identifying feature, 1 mark for describing what it does.
+For example:
+• Cut/delete
+• ... Remove part of the sound file
+• Copy and paste
+• ... Replicate part of the sound
+• Amplify
+• ... Increase the volume of a section of sound
+1(d)(i) 60 images are recorded per second 1
+1(d)(ii) 1 mark per bullet point to max 2 2
+• Each frame contains (all the lines for) the complete image
+• All the frame data is recorded at the same time
+• Each frame contains all the scan lines
+• The number of images stored is the same as the frame rate
+1(e) 1 mark per bullet point to max 1 1
+• A meta file / wrapper
+• Contains various different types of data
+M4
+2(a) Use the IP address instead of the URL 1
+2(b)(i) 1 mark per correct answer 4
+IP Address Valid or invalid
+21E5:69AA:FFFF:1:E100:B691:1285:F56E Valid
+::255.255.255.255 Valid
+59FB::1005:CC57:6571 Valid
+56FE::2159:5BBC::6594 Invalid
+2(b)(ii) 1 mark per correct row 4
+Statement Public Private
+192.168.2.1 is an example of this type of address 3
+Assigned by the Internet Service Provider (ISP) 3
+IP address cannot be duplicated in different 3
+networks
+Network Address Translation (NAT) is necessary 3
+to access the Internet directly
+2(c) 1 mark per example to max 2 2
+• Fibre-optic
+• Wi-Fi / Radio waves
+• Microwave
+• Infrared
+M5
+3(a) 1 mark per bullet point, max 2 marks per licence 4
+Open Source
+• The source code is released with program
+• Users can edit the source code to suit their needs
+• Users re-release their version under the same terms
+• Can be cost-free but may also need payment
+Shareware
+• Users get a free trial of the software
+• « which may be limited in features
+• No access to source code // Program cannot be edited
+• Then they have to pay / sign-up after the expiry date // Then they have
+to pay / sign-up to get full functionality // Then they have to pay / sign-up
+to stop unwanted pop-ups, etc.
+3(b) 1 mark per bullet point to max 2 marks for chosen licence 2
+Open Source
+For example:
+• Hugo does not have to set up ways to take funds
+• Others may enhance / improve the program
+• Hugo can charge a fee for the App
+Or
+Shareware
+For example:
+• Hugo can charge for the App
+• Not giving away the code/people can't copy the code
+• « Hugo gets the sole recognition for the program
+• Possible legal consequences if someone does copy the code
+• If users need to sign up, their data can be used for marketing etc.
+• Customers have peace of mind that the software hasn’t been
+maliciously edited / bugs introduced
+4(a)(i) 1 mark for each type of addressing 2
+Direct addressing
+• The operand is the address where the data is stored
+Indirect addressing
+• The operand is an address, that address holds another address where
+the data is stored
+M6
+4(a)(ii) 1 mark per bullet point 2
+Direct addressing:
+• 20 is the address of the data
+Indirect addressing:
+• 20 is an address which holds the address where the data is stored
+4(b) 1 mark for 1 correct tick 2
+2 marks for 3 correct ticks
+Instruction Symbolic Absolute
+ADD 90 9
+CMP found 9
+STO 20 9
+4(c)(i) 186 1
+4(c)(ii) BA 1
+4(c)(iii) –70 1
+4(d) 1 mark per bullet point 8
+• Outputting * (instruction 71)
+• Storing 130 in 203 (instruction 72)
+• Loading, incrementing accumulator and storing in 204 (instructions 73,
+74 and 75)
+• Incrementing Index Register (instruction 76)
+• Loading 133, comparing and jumping to 81 (instructions 77, 78 and 79)
+• Loading, comparing and jumping to 74 (instructions 81, 82 and 83)
+• Incrementing accumulator, storing in 204 and incrementing index
+register, loading 130 (instructions 74–79)
+• Outputting * to end (instructions 80–84)
+M7
+Memory address Instruction IX (Index
+OUTPUT address ACC Register)
+200 201 202 203 204 205
+70 130 130 133 130 0 0 2 0
+71 *
+72 130
+73 0
+74 1
+75 1
+76 1
+77 133
+78
+79
+81 1
+82
+83
+74 2
+75 2
+76 2
+77 130
+78
+79
+80 *
+81 2
+82
+83
+84
+M8
+5(a) 1 mark per bullet point for each justification, to max 2 2
+Either Unethical
+• Work belongs to the company it was created for // copyright
+• « Kevin cannot use it without permission
+• It reduces the integrity of the person / profession / new company
+• Reference to IEEE standards in context
+Or Ethical
+• The program code could be open source
+• Kevin might own the copyright of code
+• Kevin may have permission to use the code
+• Reference to IEEE standards in context
+5(b) 1 mark per bullet point for each justification, to max 2 2
+Either Unethical
+• Nadya has accepted a role / work she knows she cannot do
+• This reduces the integrity of the person
+• She may let down the new organisation who are expecting her to be
+able to do the work
+• Reference to IEEE standards in context
+Or Ethical
+• She is taking steps to prepare for the role
+• « Without expecting the company to do it
+• Nadya may have told the company that she didn’t know the languages
+but that she would learn them
+• Reference to IEEE standards in context
+5(c) 1 mark per bullet point for each justification, to max 2 2
+Either Ethical
+• The individual works as part of the team «
+• « therefore, the team should / will get the credit
+• Maria is not lying about who produced it
+• Reference to IEEE standards in context
+Or Unethical
+• Maria should identify who / where the idea originated
+• It prevents the individual getting recognition
+• Maria is not being supportive of the individual
+• Reference to IEEE standards in context
+M9
+6(a) 1 mark per bullet point to max 2 2
+• $age
+• $message
+• allowed
+6(b) Allowed 1
+6(c) 1 mark per bullet point 2
+• Passes the value in $message / message variable «
+• « back to the code that called it // « to replace the function call
+6(d) 1 mark per bullet point to max 4 4
+• The (client web) browser requests the web page from the web server
+• The web server accesses the page (from its hard drive)
+• The web server processes / executes the PHP code «
+• « and produces the HTML for the web page // « the web server
+creates the web page
+• The web server returns the (HTML) web page to the client web browser
+7(a) 1 mark for each correct join 2
+MOVIE SCREEN
+MOVIESCHEDULE
+7(b) 1 mark per bullet point 4
+• MovieID is the Primary Key in MOVIE
+• « links to MovieID which is the Foreign Key in MOVIESCHEDULE
+• ScreenNumber is the Primary Key in SCREEN
+• « links to ScreenNumber which is the Foreign Key in
+MOVIESCHEDULE
+7(c) 1 mark per bullet point 2
+• ALTER TABLE MOVIE
+• ADD (COLUMN)ProductionCompany VARCHAR(25);
+M10
+7(d) 1 mark per bullet point 4
+Answer 1:
+• SELECT Title, Rating
+• FROM MOVIE, MOVIESCHEDULE
+• WHERE MOVIE.MovieID = MOVIESCHEDULE.MovieID
+• AND MOVIESCHEDULE.ScreenNumber = 3;
+Or
+Answer 2:
+• SELECT Title, Rating
+• FROM MOVIE INNER JOIN MOVIESCHEDULE
+• ON MOVIE.MovieID = MOVIESCHEDULE.MovieID
+• WHERE MOVIESCHEDULE.ScreenNumber = 3;

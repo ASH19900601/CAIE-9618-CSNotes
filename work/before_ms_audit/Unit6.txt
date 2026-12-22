@@ -1,0 +1,350 @@
+﻿# 6.1-A|Data security, privacy and integrity|安全、隐私和完整性|主记|01
+L 675 681 678 693 694|先看题目把哪两个词放在一起。保护资料不丢失、限制谁能看到资料、保证内容准确一致，分别对应下面三行。
+## Distinguishing the terms · 各自保护什么
+@ 27 73|Term§Meaning
+: Data security↵安全§Protecting data against **loss** or **corruption**. [[675 681 678 686]]
+: Data privacy↵隐私§Ensuring that data can only be **accessed by** or **disclosed to authorised persons**. [[675 681 693]]
+: Data integrity↵完整性§Ensuring that data is **accurate**, **complete** and **consistent**. [[678 694]]↵• Keeping the data up to date. [[694]]
+n [[675]] Q8(a) [2] 和 [[681]] Q3(a) [1] 都用第一行的 loss 对第二行的 unauthorised access。前者各 1 分，后者两边对照共 1 分。[[678]] Q2(a) [2] 改用第一行对第三行。
+M 686|Give one reason for keeping employees’ data secure.
+- Prevent the data from being lost, corrupted or amended.
+- Make sure the data can be recovered.
+- Prevent unauthorised access.
+> 单独问 security 的用途时，防止越权也能写。对比 privacy 时，两边都写 unauthorised access 就没有区分。
+## Data and the computer system · 分清题目给的两个对象
+? 683|1 mark for each, max 1 per object|A school stores personal data about staff and students. Explain why both the data and the computer system need protection from unauthorised access.
+@ pair 50 50|Data§Computer system
+: Prevent someone from **amending**, **deleting** or **taking** personal data.§Prevent someone from **installing malware** or **damaging the system**.
+## Matching measures to their purpose · 连线
+M 680|1 mark for each complete group
+@ 36 64|Purpose§Connect only these measures
+: Data security↵控制访问§**Firewall** · **Access rights** · **Password**
+: Data integrity↵检查输入§**Double entry** · **Presence check**
+! 这题每组线条全对且没有多连才得 1 分。Double entry 核对两次输入，presence check 要求必填，二者都连 integrity。
+# 6.1-B|Viruses, spyware, phishing and pharming|两组威胁怎样比较|主记|02 03
+L 679 695 697 707 677|先分恶意程序和骗取资料的方式。比较题按同一行写两边，描述题按动作和后果写。
+## Virus and spyware · 两同一异
+M 679|1 mark per similarity, max 2. 1 mark for a difference
+S Similarities · 相同点
+- Both are **malicious software**.
+- Both can be downloaded or run without the user’s knowledge.|679 695
+- Both can run in the background.
+- Both can be embedded in apparently legitimate software.
+~ Both may try to avoid a firewall.
+S Differences · 差异
+@ 23 38 39|Feature§Virus§Spyware
+: Replication↵复制§A virus **replicates itself**. [[679 684 707 710]]§Spyware does not replicate itself in this example. [[679]]
+: Effect↵主要行为§It can **delete or alter files** or corrupt data. [[682 684 707 708 710]]↵• It can fill the available storage. [[710]]§It secretly **records the user’s actions**, such as keystrokes. [[679 682 695 708]]↵• It sends the recorded data to a **third party**. [[679 682 695 708]]
+~ 本卷也接受用“病毒不外发资料，间谍软件会外发记录”作对照。此处只用作该题备选。|679
+! [[707]] Q8(a) 的 virus 只有 1 分，但须把 malicious software、replicates itself 和对文件的影响连起来。[[710]] 只写 **cause harm** 是 NE。
+## Phishing and pharming · 诱导操作和自动跳转
+M 697|1 mark for a difference and 1 mark for a similarity
+@ 22 39 39|Feature§Phishing§Pharming
+: How it starts↵怎样开始§An **email** appears to come from an official organisation. [[695 697 708]]§**Malicious code** on the computer redirects the user to a fake website. [[688 697 707 708]]
+: User action↵是否需要操作§It **persuades** the user to disclose private details or click a link to log in. [[695 697 708]]§The redirection is **automatic**. [[697]]
+S Similarities · 相同点
+- Both aim to obtain **personal or financial information**.|697 707 708
+- Both can impersonate an official organisation such as a bank.|697
+- Both can use a fake website.|697
+n [[695]] Q5(c) [4] 问 phishing email 和 spyware，每项最多 2 分。前者写冒充机构、诱交信息，后者写暗中记录按键、向第三方发送。
+! [[677]] Q8(c) [2] 列两类威胁时，从 malware、hacking、phishing、pharming 中选两项。该卷把 virus 和 spyware 都放在 malware 一点下。
+# 6.1-C|Matching threats to safeguards|威胁、影响和不同防护|应用|07 06
+L 682 684 708 710 711|先看题目有没有给出威胁名称。已经给出名称时，要多写一步防护措施如何起作用。
+## Name the threat · 自选两种威胁
+? 682|2 × (threat 1 + description 1 + measure 1)|A teacher writes examination papers on a networked laptop. Describe two threats to the papers and give a different security measure for each.
+@ 20 50 30|Threat§What happens to the papers§Protection
+: Malware↵恶意软件§A virus replicates itself and can corrupt or delete the examination papers. [[682 684 708]]§Install and run **anti-malware software**. [[682 684 708]]
+: Hacker↵越权者§A person gains **unauthorised access** to the laptop to delete or damage the papers. [[682 684 708 711]]§Use a **firewall**. [[682 684 708]]↵• Use strong passwords. [[682 684]]
+: Spyware↵间谍软件§Software installed without the teacher’s knowledge records keystrokes and sends details of the papers to a third party. [[682 708]]§Install and run **anti-spyware**. [[682 708]]
+~ Spyware 可用屏幕键盘或防火墙。[[708]] 也列 anti-malware。|682
+~ [[684]] 学校表格还接受用 biometric passwords 或 user permissions 防越权。[[708]] 也列 authentication。两卷都把 firewall 列为病毒题备选。
+n [[684]] Q4(b) [6] 学校表格用前两行，第一行写 **Virus**。[[708]] Q5(e) [3] 只需一组。还可选下列两种互联网威胁，描述接 6.1-B 的相应动作和目的。
+@ 25 75|Threat§Prevention
+: Phishing↵诱导泄密§Use a **spam filter** or avoid opening emails from unknown senders. [[708]]
+: Pharming↵自动跳转§Use **anti-malware software**. [[708]]
+~ Pharming 的该卷备选还有 use a VPN、避免打开可疑链接或下载附件。|708
+## Describe the protection · 已指定威胁
+? 710|description 1 + method 1 + how it works 1|Describe a virus. Name a method of protection and explain how it protects the computer.
+- A **virus** is malicious software that replicates itself and can delete files.
+- Use **anti-virus software**.
+- It scans files, compares them with a database of known viruses and **quarantines** a file if there is a match.
+M 711|同一题的 hacker 小问，给分结构相同
+- A **hacker** is a person who gains **unauthorised access** to a computer system.
+- Use **multi-factor authentication**.
+- Require a second form of verification, such as an authenticator app, before allowing access.
+! [[711]] 只写 **malicious intent** 没有说明越权。只写 **authentication** 没有说明多重因素。上一问已用 firewall 时，这一问不能再用。方法和解释必须相配。
+# 6.1-D|Authentication and access rights|身份认证与访问权限|主记|04
+L 676 696 711 847 865|认证先确认身份，权限再决定这个账号能看哪些记录、能做哪些操作。数据库题只取与本单元相接的考法。
+## Authentication · 谁能登录
+@ 31 69|Method§How it works
+: Password↵密码§Only users who supply the **correct password** can access the resources. [[696 865]]
+: Strong password↵强密码§Use a mixture of character types and a set minimum length. Avoid personal information such as a date of birth. [[711]]
+: Multi-factor authentication↵多因素认证§Require another factor as well as a password, e.g. a code from an **authenticator app** or a biometric check. [[676 711 865]]
+: Biometrics↵生物特征§Use a **unique feature** of the individual which is very difficult to duplicate. [[711]]
+n [[711]] Q2(c)(ii) 可写 two-factor authentication。若选 biometrics，就解释个人特征的独特性。[[778]] 银行用 AI 认脸的过程见第七单元 7.1-K。
+? 676|1 mark for another measure|A company already uses usernames, passwords and read-only or read/write permissions. Give one other software-based way to restrict access.
+- **Two-factor authentication** or biometric authentication.
+~ Key card access or a firewall.
+## Access rights and views · 账号能做什么、能看到什么
+? 847|Unit 8 关联题，1 mark per point, max 3|Each manager is responsible for one or more car shops. Explain how access rights restrict the data each manager can access.
+- Give the owner and each manager **different accounts**.
+- Give them access to different parts of the database.|847 857
++ set **access rights** such as no access, read only or read/write for particular tables.|847 857 865
+- Assign **specific views** to different users.|847 857 865
++ a manager sees only the records for the shops they manage.
+> 权限例子写“能读但不能改”，视图例子写“只能看到自己门店的记录”。两句回答的是不同问题。
+n [[857]] Q2(b) [4] 排除 authentication，只列方法最多 2 分。[[865]] Q5(d) [4] 要两种方法，每种再解释怎样保护顾客数据。其余数据库措施见第八单元对应原题。
+# 6.1-E|Firewalls and proxy servers|防火墙与代理服务器|主记|05
+L 690 699 700 692 696|防火墙题顺着“检查哪些流量 → 依据什么规则 → 如何处理”写。代理服务器题顺着请求和返回数据的方向写。
+## Firewall · 双向检查与放行
+M 690|1 mark per point. [[699]] 银行客户资料题最多 3 分
+- Monitor **incoming and outgoing** packets.|690 699 688 692 696 711
+- Compare them with a set of **rules**, e.g. an allow list or deny list of IP addresses, or rules for ports.|690 699 700 688 692 711
+- **Block** transmissions that fail the rules and allow those that meet them.|690 699 700 688 692 696 711
+S Other controls · 具体拦什么
+- Block data entering through specified ports.|699 700
+- Stop unauthorised software inside the system from transmitting data.|699
+n [[696]] Q3(a)(iii) 中 firewall 只占 1 分，写完整的“监视进出流量，拦截不合规则的传输”。[[700]] 保护服务器可从检查 incoming connections 写起。
+## Proxy server · 服务器与访问者之间的中介
+? 700|method 1 + how it works max 2|Scanned examination papers are stored on a web server. Apart from authentication, name and describe one security measure.
+B Proxy server
+- Prevents devices from accessing the web server **directly**.
+- Intercepts requests to the server.
+- Forwards the requests using **its own IP address**.
+- Screens the returning data before sending it to the user.
+> 这道题也可以选上面的 firewall。只选一种，再跟两条属于这种措施的工作原理。
+## Matching descriptions · 连线题的干扰项
+M 688|1 mark per correct line
+@ 36 64|Term§Description to match
+: Firewall§Accepts or rejects packets according to criteria.
+: Pharming§Redirects the user to a false website.
+: Anti-virus software§Scans files on the hard drive for malicious software.
+: Encryption§Converts data to another form.
+! “Verifies the authenticity of data” 在这题没有对应项。验证真实性要想到 **digital signature**。
+# 6.1-F|Anti-malware software and prevention|查杀、预防与恢复|主记|06
+L 692 698 710 688|按“发现 → 处置 → 保持有效”写软件原理。问怎样降低风险时，还要考虑来源、权限和事后恢复。
+## Identifying and describing software · 软件名和对应说明
+? 692|1 mark for each correct name with its matching description|Identify and describe two types of software that protect a computer from network threats.
+@ 31 69|Software§What to write
+: Anti-virus software↵查病毒§Scan files for **viruses**, compare them with a database of known viruses and quarantine infected files. [[692 710 688]]
+: Firewall↵筛流量§Check incoming and outgoing traffic against rules and block traffic that fails them. [[692 690 711]]
+S Applying the same process · 同一查杀过程换对象
+- **Anti-spyware** checks for spyware. **Anti-malware** checks for malware.|692
+- Compare a file being downloaded with the database and prevent the download from continuing if a match is found.|692
+~ A matching file can be deleted, or the user can be alerted.|710
+> 这道题两组共 2 分，每组都要有软件名和功能。把扫描对象和软件名配准，避免两行都只写 removes viruses。
+## Reducing the risks from malware · 措施和原因
+M 698|1 mark per point, max 3
+B Install and run anti-malware software.
++ Carry out regular scans for known malware.
++ Quarantine or remove any malware found.
++ Keep the malware **definitions** up to date.|692 698
+@ pair 47 53|Other measures§Why they help
+: Download software from **reputable sources**.§It is less likely to contain malware.
+: Use a firewall to **block unused ports**.§This prevents malware entering through those ports.
+: Deny everyday users **administrator privileges**.§This helps prevent unauthorised software downloads and installations.
+: Restrict access to **removable devices**.§Malware cannot be installed from those devices.
+: **Back up** the computer system.§Lost data can be restored after a malware infection.
+n [[698]] 同一列举措施后的原因可另得 1 分。备份保护的是恢复能力。[[687]] Q5(a)(ii) 题干已给 back-up software，不能再选。
+# 6.1-G|Encryption and stored data|传输中的资料和本机文件|主记|08
+L 704 701 703 702 685 706|机密资料被截获时，得分重点是旁人拿到的内容为什么读不懂。先答措施，再说明转换和密钥的作用。
+## Encryption · 从明文到密文
+? 704|method 1 + description max 2|A bank employee sends confidential data over the internet. Give and describe one way to protect the contents if intercepted.
+B Encryption
+- Encode the data using a **key** to create **ciphertext**.|704 703 701 702 685 688 711
+- If the data is **intercepted**, it cannot be understood.|704 703 701 702 685 696 706 711
++ the **decryption key** is needed to recover the original data.|704 703 701 702 685 696 706 711
+@ 32 68|Question§How the marks are awarded
+: [[703]] Q4(c) [3]↵邮件发代码§Encryption 1 分。文件转成密文 1 分。被截获也须有解密密钥才能读懂 1 分。
+: [[701]] Q3(a)(ii) [3]↵阅卷数据§措施 1 分，原理最多 2 分，和银行题相同。
+: [[685]] Q4(c) [2]↵学校内外传输§说明什么是加密，再解释为什么有用。最后两行合为一个意思。
+: [[702]] Q7(f)(ii) [2]↵已给加密§直接写原理，最多 2 分。[[696]] Q3(a)(iii) 中只需写截获后没有密钥也读不懂。
+! 不要写 encryption prevents interception。加密保护内容的机密性。
+## During transmission and on the computer · 两处选不同办法
+? 706|1 mark for each method + 1 for each matching description|Other than passwords, use different methods to protect program files in transit and on the computer.
+@ 27 26 47|Where§Method§How it protects the files
+: In transit↵传输中§**Encryption**§The contents are encoded so that they cannot be understood without the key.
+: On the computer↵本机§**Anti-malware**§Quarantine or delete malware that could delete the program files.
+S Other ways to protect stored files · 替代方案
+- A **firewall** or **proxy** filters incoming traffic and blocks attempted unauthorised access.
+- Use a **physical restriction**, e.g. lock the room containing the computer so that a key is needed.
+~ A VPN is accepted as an example of protecting data in transit. Stored files may also be encrypted if the two methods are different.
+n [[687]] Q5(a)(ii) [2] 保护已存员工资料，排除 backup。任选 firewall、up-to-date anti-virus software、strong passwords、encryption 或 access rights 中两种。
+# 6.1-H|Digital signatures|签名、验签和两种结论|理解|09
+L 691 705 689 709|两道 5 分题共用一个流程。发件人用自己的私钥签名，收件人用发件人的公钥验证。结尾根据题目换成“来源可信”或“内容未改”。
+## Sender and receiver · 按 MS 的摘要模型理解
+M 705|1 mark per point, max 5. [[691]] Q6(a) 同样最多 5 分
+S Sender · 发件人
+- The sender **hashes the document**.|691 705
++ to produce a **digest**.|691 705
+- The sender encrypts the digest with the **sender’s private key** to create the **digital signature**.|689 691 705
+- The document and its signature are sent to the receiver.|691 705
+S Receiver · 收件人
+- In the MS model, the receiver decrypts the signature using the **sender’s matching public key** to recover the digest.|689 691 705
+- The receiver applies the **same hashing algorithm** to the received document to produce a second digest.|691 705
+- The receiver **compares** the new digest with the digest from the signature.|691 705
+@ pair 50 50|Authenticity · 来源真实性§Integrity · 内容完整性
+: If the digests match, the document is **authentic**. [[691]]§If the digests match, the document **has not changed** in transit. [[705]]
+> 收到的签名提供一个摘要，收到的原文重新计算出另一个摘要。答案要交代两个值分别从哪里来。
+## Short questions · 只问 1 分和 2 分
+M 689|Email authenticity, max 2
+= 邮件题只列三个可选点。**Hash the email to produce a digest** 算 1 分，接发件人的私钥签名或对应公钥验证，各为另一个可选点。
+? 709|1 mark|What should accompany a downloaded program to let the user check that it is authentic?
+B Digital signature
+& encrypt / decrypt the digest 是这些试卷用来解释签名的简化模型。通用术语用 sign / verify。核对签名可以验证来源和完整性，要隐藏文件内容还需加密。{{NIST}}
+# 6.2-A|Validation and verification|符合规则、符合原件与符合事实|理解|10
+L 721 738 715 716 720 739|Validation 看输入是否符合规则，verification 看输入是否忠实于原件。原件本身写错，两项检查仍可能通过。
+## Keeping data consistent · 两种检查怎样保护完整性
+M 738|1 mark per point, max 4
+@ 21 39 40|Aspect§Validation§Verification
+: Test↵检查依据§Checks that data is **reasonable** and meets specified criteria. [[715 721 729 738]]§Checks that the data entered **matches the original**. [[716 721 738]]
+: Purpose↵防什么错§Prevents **inappropriate data** from being accepted. [[729 738]]§Prevents **accidental changes** when the data is copied. [[738]]
+: Example↵举例§Check that a code contains the required number of characters. [[715]]§Use **double entry**, e.g. enter a password twice and compare the entries. [[716 738]]
+n [[721]] Q4(a) [1] 用 whereas 连接 Test 两格。[[715 716]] Q2(b) 两小问各 2 分，各写定义和例子。[[729]] Q8(a) [2] 已排除 verification，写 validation 及其怎样阻止越界输入。
+! [[738]] 直接写出两种检查各自的作用。该卷对只报具体方法名的宽给只用一次，不能靠两个名称同时取得两个定义分。
+## Why errors can remain · 为什么两种检查都通过仍可能有错
+M 720|1 mark per point, max 2
+- **Validation** checks that a value is within the allowed bounds. It may still be the wrong value.
+- **Verification** checks that the value matches the source. The **source itself may be wrong**.|720 739
+- The same **wrong but valid** value may have been entered twice.|739
+? 727|1 mark|A car registration number has passed both checks. Why might it still be wrong?
+- The number on the original document may have the **correct format** but belong to a **different car**.
+! [[739]] Q4(d)(ii) [1] 只写 user error 太笼统。明确是原件错误，或同一个合规的错误值被输入了两遍。
+## Database integrity · 数据库中的对应问法
+M 855|Unit 8 关联题，definition 1 + example 1
+- Maintain **consistency** between related data.
+- Enforce **referential integrity**, e.g. use a cascading update to keep related records consistent.
+~ A cascading delete or a validation or verification rule is also accepted.
+# 6.2-B|Recognising validation checks|从条件识别检查类型|理解|11
+L 712 713 714 737 723 742|读算法先找输出 Invalid 的条件，再反推哪些输入能通过。题目用到 LENGTH，不一定在做长度检查。
+## Which rule is being tested? · 按实际限制判断
+@ 26 36 38|Validation check§What is checked§Example of the test
+: Range check↵上下界§A value must fall between **two bounds**. [[712 737 741]]§Reject ⟨x < 0 OR x > 10⟩. [[712]]↵• Reject ⟨x < 1 OR x > 26⟩. [[737]]
+: Limit check↵单边界§A value is tested against **one bound**. [[741]]§A date of birth must be before a specified date. [[741]]
+: Presence check↵非空§A value **must be entered**. [[713 719 741]]§Reject ⟨x = ""⟩. [[713]]
+: Existence check↵允许值或查表§The value must be on a **list of possible values** or already in the system. [[714 724 737 742 723]]§Only Red, Yellow or Blue is allowed. [[714]]↵• Reject ⟨x <> 'R' AND x <> 'G' AND x <> 'B'⟩. [[737]]
+: Format check↵字符组合§The value must follow a specified **pattern** of letters, digits or symbols. [[723 725 742]]§Two capital letters, one digit and one symbol. [[742]]↵• Use ⟨MID⟩ to look for ⟨@⟩. Reject the string if it is missing. [[737]]
+: Length check↵字符个数§Check the **number of characters**. [[715 723 742]]§A name must have more than 1 and at most 100 characters. [[742]]
+: Type check↵数据类型§The value must be of the required data type. [[717 723 741]]§An **integer** mark or a **DATE** field. [[717 741]]
+: Check digit↵校验位§A digit is calculated from the other digits of an identifier. [[o35]]§Patient ID · 具体演算见 6.2-G。{{S6}}
+n [[723]] Q4(c) [2] 非数值数据，排除 presence check。可写限定字符格式、在系统中已有该值、限制字符数或检查输入是非数值数据。要写出检查动作。
+M 737|1 mark per method. Each method must be different.
+= 三段算法依次填 **Range check** → **Existence check** → **Format check**。
+> 第三段的 LENGTH 决定循环次数。MID 逐个字符找 @，找不到才报错。判断依据是字符串里的符号，presence check 只看整个字段是否留空。
+## Fill in the terms · 混合填空
+M 742|1 mark for each term, in order
+= 人工对原件 → **Visual check**　·　传输后重算再比较 → **Checksum**
+= 允许值清单 → **Existence check**　·　字符组合 → **Format check**　·　字符数量 → **Length check**
+# 6.2-C|Dates, registration numbers and levels|把规则落实到字段|应用|12
+L 741 719 725 724|选方法后把题里的字段名、格式或边界写进去。日期用不用斜杠，直接影响长度答案。
+## Date of birth · 两道日期题分开读
+? 741|two correct names together 1 + each matching use 1|The date of birth is entered as 05/07/2010. Identify two validation methods and state how each is used.
+@ 29 71|Method§Use for this date of birth
+: Format check↵格式§The date must be in the format **dd/mm/yyyy**.
+: Length check↵长度§The date must have **exactly 10 characters**, including both slashes.
+: Presence check↵非空§The date of birth must not be left blank.
+: Range check↵两端§The date of birth must be between two specified dates, e.g. 01/01/1900 and today. [[719 741]]
+: Limit check↵一端§The date of birth must not be later than today.
+: Type check↵类型§The data type must be **DATE** or **DATE/TIME**.
+! [[741]] 每格只评第一个答案。**Range** 与 **limit** 不能合算两种方法。本题也接受 mm/dd/yyyy。只写 check the format 没有应用到日期。
+M 719|3 named methods, 1 mark for each use
+- **Range** · The month must be from 1 to 12, or the day from 1 to the last day of that month.
+- **Presence** · A date of birth must be entered.
+- **Length** · If entered as DDMMYYYY, it must contain **8 characters**.
+~ 该卷还允许按各部分的位数说明，日和月至少各 1 位，年份 2 位或 4 位。
+> s22·13 没有给定日期样式。s26·12 明确写了 05/07/2010，照搬 8 会漏掉两个斜杠。
+## Applying checks to text fields · 车牌和骑手等级
+@ 24 38 38|Method§CarRegistration · A123AA§RiderLevel
+: Format / List↵模式或清单§**Format** · One letter, three digits, then two letters. [[725]]§**Existence** / look-up · Only Beginner, Intermediate or Advanced. [[724]]
+: Length↵个数§Exactly **6 characters**. [[725]]§Either **8 or 12 characters**. [[724]]
+: Presence↵非空§题干已给，不能再选。 [[725]]§A rider level must be entered. [[724]]
+- **Type check** · For either field, check that the value is alphanumeric.|724 725
+n [[725]] Q4(d)(i) 与 [[724]] Q2(c)(i) 都各选两种，每种连同具体规则 1 分。RiderLevel 的三个合法值只有两种长度。
+# 6.2-D|Verification during data entry|输入时谁与谁比较|应用|13
+L 740 728 718 726 717|人眼核对时，人拿输入值对原件。重复输入时，系统拿第二次输入对第一次。把比较者和比较对象写全。
+## Two methods · 两种核对方法
+? 740|2 × (method 1 + matching description 1)|A user enters personal data using a keyboard. Describe two methods of verification during data entry.
+@ 23 38 39|Aspect§Visual check§Double entry
+: Input↵准备§A person checks the entered data **by eye**. [[740 728 718 726 742]]§Enter the **same data twice**, possibly using a second person. [[740 728 718 726]]
+: Comparison↵怎么核对§The person **manually compares** the entry with the **original document**. [[740 728 718 726 742]]§The **computer automatically compares** the two entries to see if they match. [[740 728 718 726]]
+~ A printout can be compared with the original document. [[740]]
+! [[740]] 只写 data as intended 是 NE，必须明确和原件比。第二种只写输入两次，遗漏了系统比较。
+## Applying the methods · 同一做法，分值不同
+@ 29 71|Field§What the question requires
+: TutorID · NK16C6↵[[728]] Q3(c) [4]§Visual check 加上拿 TutorID 对原件。Double entry 加上系统比较两次 TutorID。每组 2 分。
+: Registration number↵[[726]] Q4(d)(ii) [2]§把上面的对象换成车牌。两种完整方法各 1 分。
+: Employee details↵[[718]] Q5(b)(i) [2]§纸本员工资料转录。任选一种，名称 1 分，匹配描述 1 分。
+## Validation and verification together · 两种检查合问
+? 717|validation max 3, verification max 2, overall max 4|A test mark must be a whole number from 0 to the maximum for that test, inclusive. Explain how it can be validated and verified.
+S Validation · 三项规则
+- **Range** · Check that ⟨0 ≤ mark ≤ maximum mark for this test⟩.
+- **Type** · Check that the mark is an **integer**.
+- **Presence** · Check that a mark has been entered.
+S Verification · 两种方法
+- **Double entry** · Enter the mark twice and let the computer compare the entries.
+- **Visual check** · Manually compare the mark entered with the mark on the input document.
+> 可写 3＋1 或 2＋2。0 是允许输入的分数，不能把 0 当作没填。
+# 6.2-E|Verification during transfer and checksum|接收端怎样复核|主记|14
+L 733 731 736 722 732|先确定相同的数据在哪里出现两次。录入题比较原件或两次输入，传输题用发送端附带的校验信息在接收端重查。
+## Data entry or data transfer? · 配对
+M 733|2–3 correct links for 1 mark, all 4 for 2 marks
+@ pair 42 58|Data entry§Data transfer
+: **Visual check**§**Parity byte check**↵• **Parity block check**↵• **Checksum**
+n 本题只给以上四项。Double entry 也属于 data entry。[[718 740]]
+## Checksum · 按发送和接收顺序写
+M 732|1 mark per point, max 3. [[722]] Q4(b) 同样最多 3 分
+S Sender · 发送端
+- Apply an algorithm to the data to calculate a **checksum** before transmission.|722 732 731 736 742
+- Send the **checksum with the data**.|722 732 731 736 742
+S Receiver · 接收端
+- Use the **same algorithm** on the received data to recalculate the checksum.|722 732 731 736 742
+- **Compare** the two checksums. A mismatch indicates an error. If they match, the data passes the check.|722 732 731 736 742
+> 收到的 checksum 和本地重算的值相比较。判断相符或不符在本题合算一点。两值相同表示这次检查没有检出差错。
+## Choosing a method · 一种写深，两种写全
+@ 31 69|Question§Marks and answer
+: Robot↵[[731]] Q7(f)(i) [4]§从 checksum、parity byte、parity block 中选两种，**方法名和对应过程**各 1 分。不同方法的描述不能混用。
+: Video camera↵[[736]] Q7(c) [3]§只选一种。写 checksum 得 1 分。发送端算好随数据发出 1 分，接收端重算并比较 1 分。
+n [[742]] Q1 填空看到“从数据计算一个数值、随数据传输、接收方重算后比较”，填 **checksum**。
+# 6.2-F|Byte parity and block parity|奇偶校验与单比特定位|理解|15 16
+L 730 731 736 734 735|只数 1。符合约定的奇偶性就补 0，否则补 1。补在哪一端看题目箭头。整块校验再对每一列做同样的事。
+## Parity byte check and parity block check · 先横后竖
+@ 20 40 40|Stage§Byte check§Block check
+: Send↵发送§Add a **parity bit** so that the total number of 1s in the byte is odd or even as agreed. [[730 731 736]]§Check each row and each column. The column parity bits form an extra **parity byte** sent with the data. [[730 731 736]]
+: Receive↵接收§Recheck each byte. If the parity is wrong, request **retransmission**. [[731 736]]§Recheck horizontal and vertical parity. The failed row and column locate a single incorrect bit. [[731 736]]
+M 730|1 mark for each blank, in order
+= **odd or even** → **7 bits** → **odd** → **block** → **byte**
+> 第三空已知原来有偶数个 1，题目说补 1，补完变成奇数，所以约定的是 odd。最后一空是校验位按列组成的整个字节。
+## Even parity · 补位与圈错位
+M 734|Add the least significant bit on the right.
+= ⟨0 1 0 1 1 1 0⟩　已有 4 个 1 → 补 **0** → ⟨01011100⟩
+? 735|Circle the changed bit.|Four data bytes and a parity byte are received using even parity. Exactly one bit has changed.
+% parity
+> 第 2 行有 3 个 1，第 5 列有 1 个 1，均为奇数。圈出交点处原来的 **0**。题目若要求修正才改为 **1**。
+## Undetected errors · 为什么有时查不出来
+M o49|1 mark per point, max 2
+- An **even number of bits** can change in the same row or column.
+- The parity of that row or column is unchanged, so it can still appear correct.
+& 整块要完全漏检，每个受影响的行和列都要保持原奇偶性。在网页版先点“修正原题”，再翻转同一个矩形的四个角，每行每列都变化两位。只改同一行的两位，列检查仍能发现。
+# 6.2-G|Check digit and modulus 11|按给定权重算校验位|理解|17
+L o35 o51|9618 考纲把 check digit 列入 validation。用一题旧卷学习怎样按给定规则算，不用背题里的号码、权重或结果。
+## What is checked? · 区分编号和传输数据
+@ pair 50 50|Check digit · 编号校验位§Checksum · 传输校验和
+: Calculate a digit from the other digits of an identifier and append it to the identifier. [[o35]]§A value calculated from the data is sent with it and compared with the receiver’s calculation. [[722 732]]
+& 核对输入的编号时，按相同规则重算校验位，与编号中已有的末位比较。不同就拒绝这次输入。
+## Worked example · Patient ID
+? o35|products 1 + total and remainder 1 + subtraction 1 + complete ID 1|Use the first six digits 786531 with weights 6 to 1, starting at the left. Calculate the modulus-11 check digit and write the complete ID.
+% MS/mod11
+- Add the products. ⟨42 + 40 + 24 + 15 + 6 + 1 = 128⟩
+- Find the remainder. ⟨128 MOD 11 = 7⟩
+- Subtract the remainder from 11. ⟨11 − 7 = 4⟩
+- Complete Patient ID　⟨786531⟩**4**
+! 旧卷题干同时写了 seven digit、eighth digit 和 first six digits。按给出的六位数、六个权重和 MS，答案为 **7865314**。本题的减法按该题算法使用。
+## Validation or verification? · 五项分类
+M o51|1 mark per correct row, max 5
+@ t 46 27 27|Method§Validation§Verification
+: Checksum§—§✓
+: Format check§✓§—
+: Range check§✓§—
+: Double entry§—§✓
+: Check digit§✓§—
+n 这道旧题与 {{S6}} 的分类一致。输入编号时检验它是否符合校验位规则，选 **validation**。传输后重算 checksum，选 **verification**。

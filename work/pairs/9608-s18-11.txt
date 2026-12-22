@@ -1,0 +1,380 @@
+Q2
+Question 1 begins on the next page.
+Q3
+1 Four communication media and five features are shown.
+Draw one or more lines from each communication media to the appropriate feature(s).
+Communication media Feature
+Can be twisted pair or co-axial
+Fibre-optic cable
+Transmits light pulses
+Radio waves
+Large range of wavelengths
+Copper cable
+Least likely to have interference
+Satellite
+Wireless transmission
+[6]
+Q4
+2 A logo is designed as a bitmap image.
+(a) Describe what is meant by a bitmap image.
+___ [2]
+(b) A black and white bitmap image is shown.
+(i) Explain how a computer can store this bitmap image.
+___ [2]
+(ii) The image is compressed before it is attached to an email.
+Explain how run-length encoding (RLE) will compress the image.
+___ [2]
+Q5
+(c) The finished logo is 500 pixels by 1000 pixels and uses 35 different colours.
+Estimate the file size for the logo. Give your answer in kilobytes. Show your working.
+Working ___
+Answer ___
+[4]
+(d) The logo is redesigned as a vector graphic.
+State two benefits of a vector graphic compared to a bitmap image. Give a reason for each
+benefit.
+Benefit 1 ___
+Reason 1 ___
+Benefit 2 ___
+Reason 2 ___
+[4]
+Q6
+3 An operating system (OS) is usually pre-installed on a new computer.
+(a) The OS performs a number of different tasks such as memory management and security
+management.
+(i) State three memory management tasks the OS performs.
+1 ___
+2 ___
+3 ___
+[3]
+(ii) State three security management tasks the OS performs.
+1 ___
+2 ___
+3 ___
+[3]
+(iii) State two tasks, other than memory management and security management that are
+carried out by an OS.
+1 ___
+2 ___
+[2]
+Q7
+(b) Utility software is usually pre-installed on a new computer.
+The following table lists four programs. Put one tick (✓) in each row to indicate whether or not
+the program is utility software.
+Program True False
+Disk Defragmenter
+Word Processor
+Library Program
+Compression Software
+[4]
+Q8
+4 (a) An alarm system (X) is enabled and disabled using either a switch (A) or a remote control (B).
+There are two infra-red sensors (C, D) and one door pressure sensor (E).
+Description of Parameter Binary value Condition parameter
+1 Switch enabled
+A Switch
+0 Switch disabled
+1 Remote enabled
+B Remote control
+0 Remote disabled
+1 Activated
+C Infra-red sensor
+0 Not activated
+1 Activated
+D Infra-red sensor
+0 Not activated
+1 Activated Door pressure E sensor 0 Not activated
+The alarm sounds (X = 1) if the alarm is enabled and any one or more of the sensors is
+activated.
+Draw a logic circuit to represent the alarm system.
+A
+B
+C X
+D
+E
+[3]
+Q9
+(b) Complete the truth table for the logic expression: X = A OR (B XOR C)
+Working space A B C X
+0 0 0
+0 0 1
+0 1 0
+0 1 1
+1 0 0
+1 0 1
+1 1 0
+1 1 1
+[4]
+Q10
+5 A college has a client-server network.
+(a) The college has a file server and other servers.
+State the purpose of two other servers in the college network.
+Server 1 ___
+Server 2 ___
+[2]
+(b) The students use the network to access the Internet.
+One student stated, ‘The Internet and the World Wide Web are the same thing’.
+Tick (✓) one box to indicate whether this statement is true or false.
+True False
+Justify your choice.
+___ [5]
+Q11
+(c) Students use the college’s learning resource website. Several of the web pages include PHP
+script.
+Describe the sequence of events when a student requests a web page with embedded
+server-side code.
+___ [4]
+Q12
+6 Parity bits can be used to verify data.
+(a) The following binary number is transmitted using even parity.
+Add the missing parity bit.
+Parity
+bit
+1 0 1 1 0 1 0
+[1]
+(b) In the following parity block, the first column contains the parity bits, and the last row contains
+the parity byte. A device transmits the data using even parity.
+(i) Circle the error in the data transmitted.
+Parity Data bit
+1 1 0 1 0 1 1 1
+1 0 0 0 1 1 1 0
+0 1 0 0 1 0 1 1
+1 1 1 0 1 1 1 1
+Parity 1 1 1 1 1 0 0 1 byte
+[1]
+(ii) Explain how you identified the error.
+___ [2]
+(c) The data received can contain errors that are not detected using parity bits.
+Explain how this can happen.
+___ [2]
+Q13
+(d) Parity is not the only method to verify the data has been sent correctly.
+Name and describe one other method of data verification during data transfer.
+Name ___
+Description ___
+[3]
+Q14
+7 A student plays computer games on a games console.
+(a) Identify two input devices and one output device used in a games console.
+Input device 1 ___
+Input device 2 ___
+Output device ___
+[3]
+(b) The games console has random access memory (RAM) and read only memory (ROM).
+(i) State two differences between RAM and ROM.
+Difference 1 ___
+Difference 2 ___
+[2]
+(ii) Give one use for RAM in the games console.
+___ [1]
+(iii) Give one use for ROM in the games console.
+___ [1]
+Q15
+8 The Von Neumann model uses a series of registers.
+(a) Explain what is meant by the term register.
+___ [2]
+(b) (i) Explain the purpose of the Memory Data Register (MDR).
+___ [2]
+(ii) Name two registers, other than the MDR, that are used in the fetch-execute cycle.
+Register 1 ___
+Register 2 ___
+[2]
+(c) X is a register. The current contents of X are:
+1 0 0 0 0 1 1 1
+(i) The current contents of register X represent an unsigned binary integer.
+Convert the value in X into denary.
+___ [1]
+(ii) The current contents of register X represent a Binary Coded Decimal.
+Convert the value in X into denary.
+___ [1]
+(iii) The current contents of register X stores a two’s complement binary integer.
+Convert the value in X into denary.
+___ [1]
+M3
+1 1 mark for a correct line from each communication media, max 6 6
+Can be twisted pair or co-axial Fibre-optic
+cable
+Transmits light pulses
+Radio
+waves Large range of wavelengths
+Least likely to have
+Copper interference
+cable
+Wireless transmission
+Satellite
+2(a) 1 mark per bullet, max 2 2
+• Made up of pixels
+• Each pixel has one colour
+• Colour of each pixel stored as a binary number
+2(b)(i) 1 mark per bullet, max 2 2
+• Each pixel requires only one bit (as there are only two colours)
+• Black represented by 1 and white by 0 (or vice versa)
+• Bits are stored for each pixel in sequence
+• 11111 01010 01010 01010 01010
+2(b)(ii) 1 mark for the explanation 2
+• Stores the colour and the number of times it occurs
+1 mark for example from
+• An example from the bitmap given e.g. B5, W1, B1 and so on
+2(c) 1 mark per bullet 4
+• Number of pixels 500*1000 (= 500 000)
+• 35 colours require 6 bits per pixel
+• Number of bytes (500 000 * 6) / 8 = 3 000 000 / 8 (= 375 000)
+• = 375 Kb
+M4
+2(d) 1 mark per bullet to max 2 marks per benefit 4
+• Can resize it without pixilation
+• Image is redrawn/recalculated with each adjustment
+• Smaller file size
+• Storing points/equations/commands etc., not individual pixels
+3(a)(i) 1 mark per bullet to max 3 3
+• Allocates / deallocates RAM to programs/tasks/processes
+• Keeps track of allocated and free memory locations
+• Swaps data to and from the hard drive
+• Handles virtual memory
+• Paging // segmentation
+• Memory protection, preventing a process accessing memory not
+allocated to it
+3(a)(ii) 1 mark per bullet to max 3 3
+• Sets up user accounts
+• Checks usernames, passwords // Authentication
+• Implements access rights
+• Automatic backup
+• System restore / roll back (to previous stable state)
+3(a)(iii) 1 mark per bullet to max 2 2
+• Device / peripheral management
+• File management
+• Process management
+• Input / output management
+• Error detection / recovery
+• Provides a user interface
+• Facilitates communication between hardware and software / hardware
+devices
+3(b) 1 mark for each correct box ticked 4
+Programs True False
+Disk Defragmenter 9
+Word Processor 9
+Library program 9
+Compression Software 9
+M5
+4(a) 1 mark per bullet:
+• A OR B 3
+• C OR D OR E
+• Final AND
+4(b) 1 mark for each correct pair of rows 4
+A B C Working space X
+0 0 0 0
+0 0 1 1
+0 1 0 1
+0 1 1 0
+1 0 0 1
+1 0 1 1
+1 1 0 1
+1 1 1 1
+M6
+5(a) 1 mark per server 2
+e.g.
+• E-mail
+• Print
+• Web
+5(b) 1 mark for the indicating the statement is false: 5
+True False
+9
+1 mark per bullet for justification to max 4.
+• Internet is the infrastructure / global collection of networks
+• World Wide Web is the (multimedia web) pages / content
+• The World Wide Web is accessed over the Internet
+• Webpages are written in HTML
+• HTTP protocol used to transfer web pages
+• Internet uses IP protocol
+5(c) 1 mark per bullet to max 4 4
+• The browser requests the web page
+• The web server accesses the page
+• The web server processes / executes the code
+• The web server produces the HTML for the web page / generates the
+web page
+• The web server returns the web page to the client
+• The client browser displays this web page
+6(a) 1 mark for the correct parity 1
+Parity bit
+0 0 1 0 0 0 0 0
+M7
+6(b)(i) 1 mark for the correct bit circled 1
+Parity
+Data
+bit
+1 1 0 1 0 1 1 1
+1 0 0 0 1 1 1 0
+0 1 0 0 1 0 1 1
+1 1 1 0 1 1 1 1
+Parity
+1 1 1 1 1 0 0 1
+byte
+6(b)(ii) 1 mark for each bullet point 2
+• row and column has incorrect parity (odd instead of even)
+• the intersection identifies the error
+6(c) 1 mark per bullet to max 2 2
+• Errors in an even number of bits (in the same row or column)
+• Prevents error being identified
+• Could appear to be correct
+6(d) 1 mark for the name and max 2 marks for description 3
+• Check sum
+• A calculation is done on a block of data
+• The result is transmitted with the data
+• Calculation repeated at receiving end
+• Results compared
+• If different an error has occurred
+• Hash total
+• Total of several fields of data
+• Including fields not usually used in calculations
+• The result is transmitted with the data
+• Calculation repeated at receiving end
+• Results compared
+• If different an error has occurred
+M8
+7(a) 1 mark for each input device to max 2 3
+e.g.
+• (Handheld) remote controller
+• Joystick / Games pad / joypad
+• Accelerometer
+• Microphone
+• Suitable sensor
+1 mark for output
+e.g.
+• Motor/vibrator in joystick
+• Speaker
+• Screen/monitor /TV
+7(b)(i) 1 mark for each difference to max 2 2
+• RAM is volatile and ROM is non-volatile
+• RAM can change and ROM (usually) can't be changed
+• ROM is read only, RAM is read/write
+7(b)(ii) 1 mark for example 1
+e.g.
+• Current game
+• Currently running processes
+• Current graphics/sound
+7(b)(iii) 1 mark for an example 1
+e.g.
+• Start-up instructions / boot program
+• Kernel of Operating System
+8(a) 1 mark per bullet to max 2 2
+• Small piece / word of (fast) memory
+• Part of the processor
+• Temporary storage of data
+• Data is about to be / has been processed
+8(b)(i) 1 mark per bullet to max 2 2
+• Stores / holds data / instruction when fetched from memory
+• Stores / holds data which is being written to memory
+• The location accessed is the address held in the Memory Address
+Register (MAR)
+M9
+8(b)(ii) 1 mark per bullet to max 2 2
+• Current Instruction Register (CIR)
+• Memory Address Register (MAR)
+• Program Counter (PC)
+• Accumulator (ACC)
+• Index Register (IX)
+• Status Register
+• Interrupt Register
+8(c)(i) 135 1
+8(c)(ii) 87 1
+8(c)(iii) –121 1

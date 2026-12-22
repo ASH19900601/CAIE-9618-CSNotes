@@ -1,0 +1,28 @@
+661 s21-12 7(b)(ii) [2] 描述 列举典型 IDE 提供的两种调试工具
+1 mark per correct tool to max 2 e.g. • Breakpoints • Single stepping • Report windows Answer
+662 w21-11 4(b)(ii) [3] 描述 除调试工具外，列出 IDE 中三项辅助编写程序的工具或功能
+1 mark for each correct tool e.g. • Colour coding // pretty printing • Auto-complete • Auto-correct • Context sensitive prompts • Expand and collapse code blocks
+663 s22-11 5(a) [4] 配对 把 IDE 中上下文提示、动态语法检查、断点、单步执行和报告窗口连到相应功能
+1 mark for 1 correct line, 2 marks for 2 correct lines, 3 marks for 3 or 4 correct lines, 4 marks for all 5 correct lines IDE feature Description Context-sensitive Executes one line of the prompt program and then stops Underlines or highlights Dynamic syntax statements that do not meet check the rules of the language Outputs the contents of Breakpoint variables and data structures Stops the code executing at Single stepping a set line Displays predictions of the Report window code being entered
+664 s22-12 6(c) [4] 解释 分别解释编写与测试程序时如何使用 IDE
+1 mark per point, max 2 for writing, max 2 for testing Writing e.g.  Enter code into an editor  Pretty printing to identify key terms  Context-sensitive prompts to help complete statements  Expand and collapse code blocks  Auto-complete to suggest what to type next  Auto-formatting to indent code blocks  Dynamic syntax checking Testing e.g.  Single stepping to run the code line by line  Breakpoints to stop the code at set points to check values  Report window to see how variables change
+665 s23-12 7(c) [4] 填表 描述断点、动态语法检查、上下文提示、单步执行
+1 mark each Breakpoints:  Stop the code at a specific line to check the current progress / values Dynamic syntax checks:  Highlight / underline / colour syntax errors as the code is entered Context-sensitive prompts:  Suggest the code to add // automatically complete statements Single stepping:  Run the code one line at a time so the values can be checked
+666 w23-11 6(c)(i) [2] 描述 列举 IDE 中两项辅助代码呈现的功能
+1 mark for each bullet point (max 2) • Prettyprint • Expand/collapse code blocks • Auto indentation / formatting
+667 w23-11 6(c)(ii) [2] 描述 列举 IDE 中两种调试功能
+1 mark for each bullet point (max 2) • Single stepping • Breakpoints • Report window • Variable expressions
+668 w23-13 5(a) [4] 描述 描述 context-sensitive prompts 与 single stepping
+1 mark for each bullet point (max 2 for each feature). Context-sensitive prompts: • As the code is being written • …the options to complete the statement are shown Single stepping: • allows the programmer to execute the program one line at a time • …so that the effects of each statement can be seen
+669 s24-12 8(b) [6] 填表 为编码、呈现和调试各选不同 IDE 特性并描述，不含翻译器
+1 mark for identification of each feature and 1 mark for matching description: e.g. For coding: IDE feature Description Context-sensitive Gives suggestions for code as the user prompts types instead of having to write/remember the code Auto-correct Corrects spelling mistakes so that user has fewer errors to correct For presentation: IDE feature Description Pretty-printing Colour code keywords so the user can identify any errors Expand/collapse (code) The user can hide code that they are not blocks currently working on For debugging: IDE feature Description Single stepping Run the code one line at a time // shows the effect of each line of code Breakpoints Stop the code running at a set point to check the flow/variable contents
+670 w24-11 4(d)(i) [2] 描述 除 prettyprint 外举一项 IDE 呈现功能并描述
+1 mark for correct name, 1 mark for matching description • Expand/collapse code blocks… • … sections of source code that are part of the same block can be expanded to see the content or collapsed so that the overall code is seen • Auto-indentation // auto-formatting... • ... automatically indents/formats code as the user types so that the structure is clear // aids readability
+671 w24-11 4(d)(ii) [2] 描述 除 single stepping 外举一项调试功能并描述
+1 mark for correct name, 1 mark for matching description • Breakpoints … • … stops the code running on a set line to view the current status/variable contents/program flow • Report window // variable watch window … • … shows the values in variables/data structures and how they change when each line is run Answer
+672 w24-12 4(a) [4] 应用 团队开发时怎样利用 IDE 的调试功能
+1 mark for each bullet point (max 4) e.g. • Single stepping • Run the program one line at a time • … and check the variable contents / program flow // show the effect of each line of code • Set breakpoints • … run the code up to a set line • ... and then check the status • Variable/report watch window • … view how the data changes as the program is running
+673 w25-11 5(c) [2] 描述 列举两项 IDE 代码呈现功能
+1 mark per bullet point, max 2 marks • Prettyprint • Expanding and collapsing code blocks • Automatic / smart indentation / formatting
+674 s26-12 7(b)(i) [4] 解释 说明如何使用 IDE 的调试工具
+1 mark for each correct point to max 4, mark in pairs • (Single) Stepping • …the student runs one line of code at a time and looks at the output/results/flow before moving to run the next line • Breakpoints • …These are inserted in the code to stop the code at a specific point so that the student can check the flow/values / test sub-sections of the code • (Variable) Watch window • …the student can view how/when the variables change during execution GUIDE Take care that the answer says how the student uses the tools and doesn’t just describe each tool Award a maximum of two marks for names of debugging tools with no further suitable explanation Just check for errors is not enough for an explanation, that is what debugging means
